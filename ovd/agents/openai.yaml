@@ -1,0 +1,14 @@
+interface:
+  display_name: OVD — Omni Video Director
+  short_description: Turn a rough idea into a Gemini Omni 1.2 video prompt
+  default_prompt: با $ovd ایده‌ام را با پرسش‌های مرحله‌ای به پرومپت ویدئو برای Omni
+    1.2 تبدیل کن.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
