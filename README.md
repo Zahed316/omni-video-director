@@ -1,0 +1,45 @@
+# OVD — Omni Video Director
+
+OVD turns a rough idea or an image into a copy-ready Gemini Omni 1.2 Flash video prompt. It asks one question at a time in your language. You can pick one of three tailored suggestions, combine them, or write your own answer. OVD writes prompts only.
+
+## شروع سریع
+
+پس از نصب، در یک گفت‌وگوی تازه بنویسید
+
+> $ovd یک فانوس وسط دریا خاموش می‌شود. ویدئو عمودی و کاملاً بی‌صدا باشد.
+
+اسکیل دربارهٔ تصمیم‌های باقی‌مانده سؤال می‌پرسد. برای نمونه، می‌توانید مشخص کنید که پس از خاموش شدن فانوس، نور یک قایق دوردست دیده شود.
+
+| فرمان | کاربرد |
+| --- | --- |
+| مرور | نمایش انتخاب‌ها تا این لحظه |
+| برگرد | بازنگری آخرین انتخاب |
+| خودت انتخاب کن | واگذاری انتخاب فعلی |
+| اصلاح نور به نور صبح | تغییر یک جزئیات و حفظ بقیه |
+| پایان | دریافت فوری پرومپت با اعلام فرض‌های باقی‌مانده |
+
+خروجی پیش‌فرض شامل خلاصهٔ فارسی، مدت و نسبت تصویر و یک پرومپت انگلیسی برای هر کلیپ است. گفت‌وگوی شخصیت‌ها به زبان اصلی حفظ می‌شود. برای دریافت متن تنها، بنویسید «فقط پرومپت».
+
+## Skill files
+
+Use the [ovd](./ovd) directory as the skill root in a compatible skill loader. Keep its folder structure intact. For manual use, paste the instructions from [SKILL.md](./ovd/SKILL.md) into a new conversation and append your idea.
+
+- [SKILL.md](./ovd/SKILL.md) contains the interview, defaults, example and final checks.
+- [agents/openai.yaml](./ovd/agents/openai.yaml) defines the display name and starter prompt.
+- [assets/icon.svg](./ovd/assets/icon.svg) supplies the interface icon.
+
+## How it works
+
+The eleven checks cover subject, action, setting, angle and framing, camera movement, optics, visual style, timing, audio, editing and exclusions. These guide the interview. Details already supplied are skipped. For longer ideas, OVD plans linked clips. Timing cues are approximate.
+
+## Try it
+
+> $ovd A paper boat drifts through a flooded kitchen. Ask me one question at a time.
+
+Then try “Keep the camera fixed, make it silent, and finish.” Check that the result preserves the boat, fixed viewpoint and silence.
+
+## References
+
+[Google video prompt guide](https://docs.cloud.google.com/gemini/platform/models/video/video-gen-prompt-guide) · [Best practices](https://docs.cloud.google.com/gemini/platform/models/video/best-practice) · [Gemini Omni 1.2 Flash](https://docs.cloud.google.com/gemini/platform/models/gemini/omni-1-2-flash)
+
+The interview format and shortcuts are OVD design choices. This is an independent skill.
