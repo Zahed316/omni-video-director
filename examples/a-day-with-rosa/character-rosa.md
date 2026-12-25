@@ -44,3 +44,11 @@ A private native Character was created with v4 Portrait, v6 candidate Body, appr
 
 ## Motion test T01
 Generated a short private 6-second exploratory character clip before the low-quality policy. Compared actual frame samples: strong turn, recognizable identity and neutral cheeks; failed instruction to stay in turned pose while speaking, returned to front. Audio signal measured in expected interval; semantic Persian fidelity still requires listening/transcription. No acceptance. Use 360p for subsequent approval-gated tests; actual settings quote verified.
+
+## Director review after T01
+Director found the protruding rear shape of v6 distracting; do not approve v6 as the second master. Keep approved v4 front and test a uniformly smooth, balanced rear with no added bump during a complete body rotation. The director heard T01 and praised the Persian voice. Production language changes to English, with Persian dubbing by the director; exact original Persian utterances retained. English voice not yet approved.
+
+## T02 — low-cost full-turn test (partial)
+Actual original MP4 360×640 H264 24fps for 6.000s; 12 sampled frames show frontal start, right side, face-free rear at about 3–4s, left profile, then near-front oblique ending. Smooth rear without conspicuous added hump; side is visibly thinner and lower lobe shape varies; exact complete 360° and exact return not demonstrated. Faint AAC audio signal despite silent instruction (mean −35.6 dB, max −25.2 dB); no semantic audio verification; delivered video-only copy. Director review pending. Quote: 6 credits, 360p, 6 s, x1, vertical Ingredients, single approved v4 reference. No billed line item verified. No automatic rerender or second master approval.
+
+Director approved the T02 preview after viewing on 2026-12-25: retain its smoother rear direction and v4 front unchanged. Technical motion evaluation remains partial (slightly oblique end); no new final side master accepted.

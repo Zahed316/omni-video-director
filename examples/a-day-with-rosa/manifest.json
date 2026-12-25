@@ -2,7 +2,7 @@
   "schema_version": 1,
   "title": "A Day with Rosa",
   "status": "planning",
-  "revision": 12,
+  "revision": 14,
   "profile": {
     "surface": "Google Flow",
     "model": "Omni 1.2 Flash",
@@ -15,7 +15,7 @@
       "max": 15
     },
     "credit_quote": 30,
-    "mode_policy": "Ingredients selected; 9:16, 720p, 10s, x1 verified in current UI. Voice picker is present; simultaneous reference capacity, speaker assignment and actual Persian speech remain untested. C03→C04 intentional match cut. Recheck before rendering.",
+    "mode_policy": "Ingredients; 9:16, 10s, x1. 360p first-pass; 720p only after approval. Recheck English voice references, speaker assignment and price before rendering. C03→C04 intentional match cut.",
     "credit_quote_basis": "30 Flow credits per one 10s vertical 720p Ingredients output; 180 credits for six first attempts, excluding retakes. Observed in UI 2026-12-25; actual charges unverified; recheck before every render.",
     "prototype_policy": "Director requires lowest supported video settings for first pass: 360p where supported, x1, shortest adequate duration; check displayed quote and preserve ratio/model. Increase quality only after approval. Existing 720p is target final setting, not prototype default.",
     "prototype": {
@@ -23,18 +23,20 @@
       "duration_seconds": 6,
       "output_count": 1,
       "displayed_credit_quote": 6,
-      "evidence": "6s 720p quote 18; selecting 360p displayed 6, same Omni Ingredients 9:16 x1. Left 360p selected. Not yet rendered at that quality; actual test setting may vary."
+      "evidence": "6s 720p quote 18; selecting 360p displayed 6, same Omni Ingredients 9:16 x1. T02 actual original inspected at 360×640, 24fps, 6s. Recheck quote."
     }
   },
   "constraints": {
-    "language": "fa",
+    "language": "en",
     "music": false,
     "subtitles": true,
     "privacy": "Fictional non-identifiable protagonist; no account details or actual financial claims",
     "feature_titles": true,
-    "text_policy": "No generated readable UI/private data or subtitles; add exact Persian captions and short feature titles in post.",
+    "text_policy": "No generated readable UI/private data or subtitles; director dubs into Persian in post. Retain the approved Persian lines for dub/subtitles and short feature titles.",
     "rosa_pronunciation": "رُزا",
-    "blush_policy": "Neutral white cheeks in C01–C05 and C06 opening; distinct pink glow on both cheeks only after protagonist's compliment in C06."
+    "blush_policy": "Neutral white cheeks in C01–C05 and C06 opening; distinct pink glow on both cheeks only after protagonist's compliment in C06.",
+    "dub_language": "fa",
+    "dub_owner": "director"
   },
   "stages": {
     "brief": {
@@ -48,12 +50,12 @@
     "assets": {
       "status": "pending",
       "evidence": null,
-      "note": "Director approved v4 neutral front. v6 Shot Explorer side/oblique candidate generated, saved and inspected, clearly stronger depth than v5; alternate approval pending, praise still and other assets/voice pending. Private reusable test Character created from v4 and unapproved v6 with provisional Despina custom voice; actual binding in Ingredients observed, final approvals still pending."
+      "note": "Director approved v4 neutral front; identified distracting rear protrusion on v6; v6 not approved. Persian T01 voice approved by director as heard, but production switches to English speech and director-led Persian dub. English production voices and praise still pending. T02 rendered and inspected: rear smoother; near-complete turn, end slightly oblique; director approved T02 visual result and softer rear direction; v6 still not approved, revised second still pending."
     },
     "storyboard": {
       "status": "pending",
       "evidence": null,
-      "note": "Written boards and six prompts refreshed with approved v4 character identity; actual visual boards, alternate angle, voice and reference attachments still pending."
+      "note": "Written boards retained; English production dialogue draft with exact original Persian dub lines; assets and actual visual boards pending."
     },
     "audit": {
       "status": "pending",
@@ -119,14 +121,14 @@
     {
       "id": "@RosaVoice",
       "role": "voice",
-      "description": "Calm warm Persian female voice, reference to be confirmed. Provisional Despina custom attached to private test character with Persian sample and warm calm conversational instruction; not director-approved.",
-      "status": "generated",
-      "evidence": "Visible custom voice entry and assignment; audio not independently assessed."
+      "description": "Warm calm adult feminine English speaking reference, suitable for later Persian dub; English voice not selected. Historical Despina custom Persian voice test T01 approved as heard by director, not the English production voice.",
+      "status": "planned",
+      "evidence": "Director praised actual Persian T01 voice; independently untranscribed. English production voice still needs pilot."
     },
     {
       "id": "@NarratorVoice",
       "role": "voice",
-      "description": "Natural Persian adult male voice, reference to be confirmed.",
+      "description": "Natural English-speaking adult male protagonist voice; reference to be confirmed.",
       "status": "planned"
     },
     {
@@ -146,10 +148,10 @@
     {
       "id": "@RosaTurn",
       "role": "neutral alternate view",
-      "status": "generated",
-      "version": "v6-shot-explorer-side",
-      "description": "Candidate neutral oblique/side view from approved v4; stronger visibly volumetric turn with both eyes still visible, glossy white lobed body, faint violet halo, unblushed cheeks, small faint mouth. Landscape 1344×756.",
-      "evidence": "Shot Explorer Pro selected; UI states legacy Nano Banana Pro requests map to Nano Banana 3. Selected v4, clicked Perspective > side once, observed output and Saved to gallery, downloaded original 1344×756 JPEG. Greater side depth than v5; exact angle not verified; visually approved by director still pending. v5 retained as history."
+      "status": "planned",
+      "version": "next-side-reference (planned)",
+      "description": "Revised neutral side/oblique still planned; use director-approved T02 softer rear/turnaround direction with v4 unchanged. V6 has distracting protrusion and is not approved. Do not equate 360p video frame with approved full-resolution second master.",
+      "evidence": "Director approved T02 preview after viewing; v4 unchanged; no revised second still created yet."
     }
   ],
   "clips": [
@@ -172,11 +174,13 @@
       "dialogue": [
         {
           "speaker": "Protagonist",
-          "text": "رُزا، امروز از کجا شروع کنیم؟"
+          "text": "Rosa, where should we start today?",
+          "dub_fa": "رُزا، امروز از کجا شروع کنیم؟"
         },
         {
           "speaker": "Rosa",
-          "text": "هر کاری داری، بسپار به من."
+          "text": "Whatever you need, leave it to me.",
+          "dub_fa": "هر کاری داری، بسپار به من."
         }
       ],
       "title_fa": "شروع روز",
@@ -189,7 +193,7 @@
         {
           "start": 2,
           "end": 8,
-          "description": "two short Persian lines, natural pause, focus shifts as appropriate"
+          "description": "two short English lines, natural gap; preserve duration and space for director's Persian dub"
         },
         {
           "start": 8,
@@ -217,11 +221,13 @@
       "dialogue": [
         {
           "speaker": "Protagonist",
-          "text": "کل بازار اختیار معامله رو بررسی کن."
+          "text": "Check the whole options market.",
+          "dub_fa": "کل بازار اختیار معامله رو بررسی کن."
         },
         {
           "speaker": "Rosa",
-          "text": "چشم، داده‌ها و ریسک‌ها رو بررسی می‌کنم."
+          "text": "Sure. I'll review the data and risks.",
+          "dub_fa": "چشم، داده‌ها و ریسک‌ها رو بررسی می‌کنم."
         }
       ],
       "title_fa": "تحلیل بازار",
@@ -234,7 +240,7 @@
         {
           "start": 2,
           "end": 8,
-          "description": "two short Persian lines, natural pause, focus shifts as appropriate"
+          "description": "two short English lines, natural gap; preserve duration and space for director's Persian dub"
         },
         {
           "start": 8,
@@ -262,11 +268,13 @@
       "dialogue": [
         {
           "speaker": "Protagonist",
-          "text": "به گیت‌هاب و گوگل درایوم وصلی؟"
+          "text": "Are you connected to GitHub and Google Drive?",
+          "dub_fa": "به گیت‌هاب و گوگل درایوم وصلی؟"
         },
         {
           "speaker": "Rosa",
-          "text": "بله، هر دو وصل هستن."
+          "text": "Yes, both are connected.",
+          "dub_fa": "بله، هر دو وصل هستن."
         }
       ],
       "title_fa": "اتصال به گیت‌هاب و گوگل درایو",
@@ -279,7 +287,7 @@
         {
           "start": 2,
           "end": 8,
-          "description": "two short Persian lines, natural pause, focus shifts as appropriate"
+          "description": "two short English lines, natural gap; preserve duration and space for director's Persian dub"
         },
         {
           "start": 8,
@@ -307,11 +315,13 @@
       "dialogue": [
         {
           "speaker": "Protagonist",
-          "text": "رُزا، یه ایده رو کارگردانی کنیم؟"
+          "text": "Rosa, shall we direct an idea together?",
+          "dub_fa": "رُزا، یه ایده رو کارگردانی کنیم؟"
         },
         {
           "speaker": "Rosa",
-          "text": "حتماً، ایده‌ات رو بگو."
+          "text": "Of course. Tell me your idea.",
+          "dub_fa": "حتماً، ایده‌ات رو بگو."
         }
       ],
       "title_fa": "کارگردانی و خلاقیت",
@@ -324,7 +334,7 @@
         {
           "start": 2,
           "end": 8,
-          "description": "two short Persian lines, natural pause, focus shifts as appropriate"
+          "description": "two short English lines, natural gap; preserve duration and space for director's Persian dub"
         },
         {
           "start": 8,
@@ -352,11 +362,13 @@
       "dialogue": [
         {
           "speaker": "Protagonist",
-          "text": "سرور آزمایشی حذف شد؟"
+          "text": "Was the test server deleted?",
+          "dub_fa": "سرور آزمایشی حذف شد؟"
         },
         {
           "speaker": "Rosa",
-          "text": "بله، حذف شد. دیگه هزینه‌ای کم نمی‌شه."
+          "text": "Yes, it's deleted. No more charges.",
+          "dub_fa": "بله، حذف شد. دیگه هزینه‌ای کم نمی‌شه."
         }
       ],
       "title_fa": "مدیریت سرور",
@@ -369,7 +381,7 @@
         {
           "start": 2,
           "end": 8,
-          "description": "two short Persian lines, natural pause, focus shifts as appropriate"
+          "description": "two short English lines, natural gap; preserve duration and space for director's Persian dub"
         },
         {
           "start": 8,
@@ -398,11 +410,13 @@
       "dialogue": [
         {
           "speaker": "Protagonist",
-          "text": "مرسی رُزا، امروز خیلی کمکم کردی."
+          "text": "Thanks, Rosa. You really helped me today.",
+          "dub_fa": "مرسی رُزا، امروز خیلی کمکم کردی."
         },
         {
           "speaker": "Rosa",
-          "text": "من همین‌جام، کنار تو."
+          "text": "I'm right here, beside you.",
+          "dub_fa": "من همین‌جام، کنار تو."
         }
       ],
       "title_fa": "همراهی در زندگی",
@@ -415,7 +429,7 @@
         {
           "start": 2,
           "end": 8,
-          "description": "two short Persian lines, natural pause, focus shifts as appropriate"
+          "description": "two short English lines, natural gap; preserve duration and space for director's Persian dub"
         },
         {
           "start": 8,
@@ -441,8 +455,23 @@
       "credits_displayed": 18,
       "credit_balance_change_observed": -18,
       "visual": "Identity and white cheeks retained, oblique turn at ~1.5s but returns front before speech, failed hold angle.",
-      "audio": "Stereo AAC, non-silence ~3.52–5.50s, exact Persian speech/voice not verified by independent listening.",
+      "audio": "Stereo AAC, non-silence ~3.52–5.50s, exact Persian speech/voice not verified by independent listening. Director independently listened and said Persian voice was excellent; exact transcript not independently verified. Production now English.",
       "evidence": "Original MP4 decoded, 720x1280 H264 @24fps, 6s video track, audio track ~6.037s. Private test media delivered. No production clip accepted."
+    },
+    {
+      "id": "T02-full-turn-v4",
+      "status": "partial",
+      "model": "Omni 1.2 Flash",
+      "resolution": "360p",
+      "seconds": 6,
+      "aspect_ratio": "9:16",
+      "mode": "Ingredients",
+      "credits_displayed": 6,
+      "credit_balance_change_observed": null,
+      "visual": "Actual original MP4 360×640 H264 24fps for 6.000s; 12 sampled frames show frontal start, right side, face-free rear at about 3–4s, left profile, then near-front oblique ending. Smooth rear without conspicuous added hump; side is visibly thinner and lower lobe shape varies; exact complete 360° and exact return not demonstrated. Faint AAC audio signal despite silent instruction (mean −35.6 dB, max −25.2 dB); no semantic audio verification; delivered video-only copy. Director review pending.",
+      "audio": "Original AAC stereo signal measured; delivered silent track-only version.",
+      "evidence": "12 sample frames plus near-end frame, decoded original. Approved front-only ingredient, no candidate v6 or provisional voice. Not a production clip.",
+      "director_visual_review": "Approved as exploration/softer rear direction; measured full-turn and silent-source test remains partial."
     }
   ]
 }

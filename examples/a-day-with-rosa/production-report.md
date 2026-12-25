@@ -1,12 +1,12 @@
 # Production report — A Day with Rosa
 
-**Current status:** creative design and video production profile verified; written storyboard and video prompt package prepared. No clip has been rendered. Historical sphere images v2/v3 were generated and reviewed; the director has changed the form to Dot-like Blossie. Neutral frontal v4 approved by director; v6 Shot Explorer side/oblique candidate generated, review pending.
+**Current status:** creative design and video production profile verified; written storyboard and video prompt package prepared. No production clip has been rendered; exploratory character tests are documented below. Historical sphere images v2/v3 were generated and reviewed; the director has changed the form to Dot-like Blossie. Neutral frontal v4 approved by director; v6 Shot Explorer side/oblique candidate generated, director requested rear-contour revision.
 
 ## Approved creative result
 - 60 seconds, 9:16, six ten-second clips; home → cafe → evening walk.
 - Rosa: approx. 8 cm white glossy Dot-like Blossie, stable violet halo; simple plum oval eyes and subtle dynamic brows/mouth; distinct pink cheek glow ONLY after protagonist praise. See [current Character Lab spec](character-rosa.md).
 - Predominantly behind-shoulder, gentle push-in, focus shifts between screen and speaker; warm day and blue dusk.
-- Persian natural two-speaker dialogue, fixed voice intent, deliberate cuts. Subtitles and feature labels in post; no music or private information.
+- English natural two-speaker production dialogue (draft translations), director-led Persian dub, fixed voice intent, deliberate cuts. Subtitles and feature labels in post; no music or private information.
 
 ## Verified artifacts
 [Director decisions](director-decisions.md), [manifest](manifest.json), [reference plan](asset-plan.md), [written storyboard](storyboard.md), [six prompts](video-prompts.md), [captions](captions.md), [decision and event history](production-log.jsonl).
@@ -24,12 +24,12 @@
 Five successful standard-composer reference still generations/edits (plus one separate Shot Explorer output) in Google Flow via Nano Banana 3, at 1K. Each displayed 0 Flow credits. Actual monetary debit and remaining image quota were not independently verified. Video generation has not started. The displayed quote for one 10-second clip is 30 credits; six first attempts would be 180 credits before retakes. The voice picker is available; actual speaker assignment and Persian pronunciation remain untested. No private login details, personal images or sensitive project account identifiers are retained in this public sample.
 
 ## Next
-Review v6 Shot Explorer side candidate; then separate praise and reusable character setup, then ask which selected reference/scene direction to refine or create. Build approved storyboard stills in small batches, test one authorized pilot after checking displayed credit cost, review voice/identity/continuity, and only then produce remaining clips. User may independently revisit a character or story branch without restarting every dimension.
+Test complete rotation from v4 to inspect and refine the rear shape; then separate praise and reusable character setup, then ask which selected reference/scene direction to refine or create. Build approved storyboard stills in small batches, test one authorized pilot after checking displayed credit cost, review voice/identity/continuity, and only then produce remaining clips. User may independently revisit a character or story branch without restarting every dimension.
 
 ## Independent director's review — proposals (not approved changes)
 - On a small vertical phone display an 8 cm mascot may become too small to read. In the first board/pilot, review facial expression, device context and subtitle safe area at phone size; preserve the approved physical scale through composition rather than enlargement.
 - Product-demo comprehension: ensure the first two seconds visually convey a useful assistant, not simply a decorative fantasy orb. Keep exact approved dialogue; evaluate visual hook before proposing a change.
-- Voice consistency and two-speaker Persian speech are high-risk; verify pronunciation, timing and speaker assignment in one pilot before committing the remaining clips. Prefer available built-in voice references if suitable.
+- Voice consistency, two-speaker English speech and Persian dub synchronization are high-risk; verify pronunciation, timing and speaker assignment in one pilot before committing the remaining clips. Prefer available built-in voice references if suitable.
 
 ## Flow tool integration (verified UI, 2026-12-25)
 - Character editor accepts a description and image upload/project reference; create reusable Rosa after the two neutral multi-angle references and voice are reviewed. Director confirmed that her body rotates and appears volumetric/3D. A 3D appearance is not an editable 3D asset.
@@ -50,3 +50,11 @@ Created a private test Character with the approved v4 Portrait, candidate v6 Bod
 
 ## T01 character motion pilot — partial
 Completed 6s Omni 720p vertical with attached two-view native Character. Actual MP4 720×1280, H264, 24 fps, AAC stereo 48 kHz. Frame sample: face-on → strong oblique turn → faces camera before speaking, not the instructed hold; visual face and neutral cheeks retained. Audio non-silent from ~3.52 to ~5.50 seconds with a brief pause; exact utterance, correct voice and music absence could not be independently heard/transcribed. Observed account balance change is consistent with the displayed 18-credit quote; no line-item billing inspected. Not a production clip or final acceptance. Actual 360p selection and quote now verified: same 6s x1 vertical Ingredients, 6 credits instead of 18, left selected. No additional generation run at 360p.
+
+## Latest director decisions
+The director praised the actual Persian T01 voice, but requests English-first production with a self-recorded Persian dub. Preserve exact original Persian lines and captions. The v6 rear protrusion is distracting; v6 remains unapproved. T02 is a separate motion-only test from v4 at 360p/6s/x1, expected six credits; no production clip accepted.
+
+## T02 — low-cost full-turn test (partial)
+Actual original MP4 360×640 H264 24fps for 6.000s; 12 sampled frames show frontal start, right side, face-free rear at about 3–4s, left profile, then near-front oblique ending. Smooth rear without conspicuous added hump; side is visibly thinner and lower lobe shape varies; exact complete 360° and exact return not demonstrated. Faint AAC audio signal despite silent instruction (mean −35.6 dB, max −25.2 dB); no semantic audio verification; delivered video-only copy. Director review pending. Quote: 6 credits, 360p, 6 s, x1, vertical Ingredients, single approved v4 reference. No billed line item verified. No automatic rerender or second master approval.
+
+Director approved the T02 preview after viewing on 2026-12-25: retain its smoother rear direction and v4 front unchanged. Technical motion evaluation remains partial (slightly oblique end); no new final side master accepted.
