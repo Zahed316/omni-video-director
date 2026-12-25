@@ -76,3 +76,6 @@ Director selected Lipar Stone Park waterfront. Use paved walkway, palms, ornamen
 Director approved all four delivered references (cafe v1, Lipar v1, extracted phone and laptop v1), and selected visual storyboard preparation. Existing masters locked. Generate one four-panel contact sheet per planned scene for review, not production clips.
 
 Director explicitly accepted the limited side profile of the fictional protagonist after v2 and tests, superseding strict no-visible-profile correction. Continue behind-shoulder with no direct/frontal view or identifiable real likeness. V2 composition approved, size and prop state are still acceptance criteria in actual pilot. One low-cost C01 pilot proposed; await explicit authorization.
+
+## Male wardrobe correction
+Director requested authentic Chabahar Balochi attire before pilot, then selected simple ivory-white fabric and no head covering. Preserve original hair/build, limited fictional profile, T07 voice. Research and design in [wardrobe notes](wardrobe-research.md). Supersedes only old charcoal clothing, not narrative/framing/other references. V2 sheets accepted as composition guides but visually outdated for wardrobe; pilot paused until revised reference accepted.

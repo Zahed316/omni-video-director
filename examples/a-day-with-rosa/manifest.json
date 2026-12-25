@@ -2,7 +2,7 @@
   "schema_version": 1,
   "title": "A Day with Rosa",
   "status": "planning",
-  "revision": 45,
+  "revision": 46,
   "profile": {
     "surface": "Google Flow",
     "model": "Omni 1.2 Flash",
@@ -49,19 +49,19 @@
       "evidence": "Current Flow UI confirmed Omni 1.2 Flash, Ingredients, 9:16, 720p, x1, 10s, selectable maximum 15s, displayed quote 30 credits and voice picker. This validates the production profile, not generation permission or speech quality."
     },
     "assets": {
-      "status": "approved",
-      "evidence": "Director explicitly approved all four batch images after delivery; all required character, voice, home, cafe, waterfront and prop references now accepted. This does not establish integration fidelity.",
-      "note": "All reference versions locked and approved; board composition accepted."
+      "status": "pending",
+      "evidence": null,
+      "note": "Only protagonist wardrobe reopened; all other visual assets and both voices retain approval. Native Character still old wardrobe until new image approved and attached; pilot paused."
     },
     "storyboard": {
-      "status": "approved",
-      "evidence": "Director explicitly accepted limited side profile of fictional protagonist after reviewing all six v2 contact sheets and framing tests; prior choice retained overall composition with reduced Rosa and C01 closed laptop.",
-      "note": "V2 boards approved as composition guides, not pixel-exact physical size, video or speech proof. C01 closed lid, neutral cheeks, C06 praise-only reaction; limited rear-three-quarter profile allowed, no direct/front-facing face."
+      "status": "pending",
+      "evidence": null,
+      "note": "V2 composition and limited non-identifiable profile decisions remain accepted; wardrobe appearance is stale across all six sheets. Do not attach charcoal-shirt boards as image ingredients for revised character. After wardrobe master approved use clean approved location masters; check one C01 scene and later C06 full-body silhouette, not mandatory regeneration of all 24 panels."
     },
     "audit": {
-      "status": "in_progress",
+      "status": "pending",
       "evidence": null,
-      "note": "Written 11-dimension preflight completed; 6×10s, all refs approved, exact Persian Unicode text and turn order verified against manifest, intentional cuts and C03/C04 match anchors, C01 closed laptop. Before pilot gate: verify live Omni Ingredients / 9:16 / 360p / 10s / x1, both attached native voice references, actual displayed credit quote, director authorization. No production output yet."
+      "note": "Earlier written audit passed, reopened wardrobe dependency. Verify new character binding, prompts, relevant board and actual mode/cost before pilot authorization."
     },
     "pilot": {
       "status": "pending",
@@ -84,10 +84,10 @@
     {
       "id": "@Protagonist",
       "role": "identity",
-      "description": "Fictional non-identifiable young adult Iranian man, balanced build and simple natural appearance, charcoal long-sleeve shirt and dark trousers; rear, hands or obscured profile only. Energetic, quick and eager body language, with purposeful natural gestures and responsive posture; avoid frantic exaggerated movements. Visual direction selected; v1 reference produced, director approved.",
-      "status": "approved",
-      "version": "v1-rear-three-quarter",
-      "evidence": "Nano Banana 3 Image, 9:16, 1K, Low thinking, x1, displayed 0 credits; original JPEG inspected 756×1344. Single full-body rear three-quarter man with short natural dark hair, charcoal long-sleeve crewneck, dark trousers and shoes, muted studio backdrop. Small sliver of obscured profile visible, no frontal face; motion and shot-level privacy still require validation. Named Protagonist v1 — Rear Three Quarter in private project, delivered privately for director approval. Director explicitly approved v1 rear-three-quarter reference after delivery and selected Voice Lab for the male voice; not proof of motion or privacy across generated shots.",
+      "description": "Fictional non-identifiable young adult Iranian man, balanced build and simple natural appearance; same hair, no headwear, plain ivory/off-white everyday Balochi outfit inspired by Chabahar/Makran: loosely tailored long-sleeve jamag tunic extending to around or below knee, modest modern collar and buttoned opening, full pleated loose matching trousers tapering at ankles, neutral plain shoes. No ceremonial vest, turban or ornate embroidery. Preserve original v1 hair, build and energetic natural gestures, limited rear-three-quarter fictional profile accepted, no frontal view. Wardrobe correction selected; revised image pending director review.",
+      "status": "planned",
+      "version": "v2-balochi-ivory-pending",
+      "evidence": "Earlier v1 charcoal-shirt identity and T07 Persian voice accepted; old wardrobe superseded only. Director requested Balochi clothing, selected ivory-white simple style and no headwear on 2026-12-25. Original v1 preserved as history, revised outfit reference not yet generated. Source-informed garments, not actual person likeness or copied photo.",
       "image_credit_cost_displayed": 0
     },
     {

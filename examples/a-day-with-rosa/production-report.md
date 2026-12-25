@@ -155,3 +155,5 @@ Targeted revision of all six v1 sheets using only respective original board as i
 C01 v3 was deliberately labeled partial, not promoted. Continue only after director's framing decision; no pilot yet.
 
 Director accepted existing limited rear-three-quarter fictional profile and v2 composition; no direct face/real likeness. All 12 Persian utterances in six prompt blocks verified in exact sequence against manifest, approved asset refs resolved, 60s total (6×10s), intentional cuts and C03/C04 matched anchors; C01 closed lid, C06 selective praise glow, no generated captions/music/private data. Written audit complete; live mode, voice binding and exact quote verification and explicit pilot authorization still pending. No new generation.
+
+Director paused pilot and changed protagonist wardrobe to simple off-white Balochi clothing without headwear. Chabahar documentary photo study and Iranica garment construction documented in wardrobe-research.md. Existing hair, fictional identity, T07 voice, all other masters and v2 composition choices preserved; native reference and dependent wardrobe still review pending. No new video or pilot authorized.
