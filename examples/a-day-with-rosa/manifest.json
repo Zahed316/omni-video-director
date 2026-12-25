@@ -2,7 +2,7 @@
   "schema_version": 1,
   "title": "A Day with Rosa",
   "status": "planning",
-  "revision": 16,
+  "revision": 17,
   "profile": {
     "surface": "Google Flow",
     "model": "Omni 1.2 Flash",
@@ -50,7 +50,7 @@
     "assets": {
       "status": "pending",
       "evidence": null,
-      "note": "Director approved v4 front and v7 alternate; v8 praise-only expression still created and separated from neutral master, pending approval. Native test Character still v4/v6, needs Body v7 and English voice before use; English speaking voices, additional scene/prop references pending."
+      "note": "v4/v7 neutral pair approved. v9 stronger praise expression generated after director requested higher pink intensity; awaiting review. Native test Character still v4/v6, must replace Body with v7 and test English voice; other scene assets pending."
     },
     "storyboard": {
       "status": "pending",
@@ -140,10 +140,10 @@
     {
       "id": "@RosaBlush",
       "role": "expression reference",
-      "description": "Separate v8 front-view expression candidate edited from approved neutral v4: two distinct warm pink diffuse cheek spots, small closed-mouth smile, raised softened eyebrows, same white glossy lobed silhouette, plum eyes, subtle violet halo and dark studio background. Use only after protagonist praise in C06. 1024×1024 JPEG. Director review pending.",
+      "description": "v9 praise-only expression candidate edited from v8 at director request: distinctly stronger rose-pink cheek glows with soft edges, same small smile, dark plum eyes, softened brows, white lobed form, halo and background. 1024×1024 JPEG. v8 history retained. Only after explicit praise; director review pending.",
       "status": "generated",
-      "version": "v8-praise-blush",
-      "evidence": "Opened v4 editor, selected Edit, entered expression-only prompt. Nano Banana 3, 1K, original 1:1, displayed 0 credits; downloaded original and inspected. Editing created retained version history; Save to projects separated v8 as named asset, selected back original neutral v4 and verified neutral thumbnail, duplicate saved copy labeled. Not a timing/trigger test."
+      "version": "v9-vivid-praise-blush",
+      "evidence": "Director requested stronger cheek pink, not changes to identity or expression shape. Native Edit from v8 with Nano Banana 3, 1K original square, displayed 0 credits; original downloaded and inspected at 1024×1024. v9 visibly increases localized rose-pink glow with soft edges; face, smile, lobes, camera and halo visually consistent (not pixel-identical). Approximate measured red-minus-green average in 61×61 pixel cheek-center patches at (380,535) and (642,533) in the two original 1024² images rose from 30.6/32.0 to 86.6/88.0 RGB code units, confirming direction not a calibrated measure of perceptual strength. v8 retained in history; separate blush asset renamed v9, neutral v4/v7 untouched. No animation trigger tested; director approval pending."
     },
     {
       "id": "@RosaTurn",

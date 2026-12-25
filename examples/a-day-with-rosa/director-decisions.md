@@ -21,3 +21,5 @@ Date: 2026-12-25. Detailed OVD interview approved; character-only revision 9 ref
 Director approved the T02 preview after viewing on 2026-12-25: retain its smoother rear direction and v4 front unchanged. Technical motion evaluation remains partial (slightly oblique end); no new final side master accepted.
 
 Director accepted v7 alternate reference. The v8 blush still is a separate candidate for C06 only; no new final expression approval yet.
+
+Director requested stronger pink cheeks within the existing v8 expression; v9 candidate generated without changing approved neutral masters. Await approval.
