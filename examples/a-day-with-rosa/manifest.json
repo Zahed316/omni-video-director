@@ -2,7 +2,7 @@
   "schema_version": 1,
   "title": "A Day with Rosa",
   "status": "planning",
-  "revision": 33,
+  "revision": 34,
   "profile": {
     "surface": "Google Flow",
     "model": "Omni 1.2 Flash",
@@ -51,7 +51,7 @@
     "assets": {
       "status": "pending",
       "evidence": null,
-      "note": "Director-approved Rosa v4/v7/v9/T04 and protagonist v1/T07 male Persian voice. Home v1 master generated pending review; cafe/street/props and boards pending."
+      "note": "Director-approved Rosa v4/v7/v9/T04 and protagonist v1/T07 male Persian voice. Home v1 master layout approved. Next cafe design, evening street, prop continuity and boards."
     },
     "storyboard": {
       "status": "pending",
@@ -101,11 +101,11 @@
     {
       "id": "@HomeDesk",
       "role": "location",
-      "description": "Modest realistic contemporary home in southeastern Iran, warm morning window light from left, simple wooden desk, generic laptop and phone. Single small matte-framed Balochi-inspired embroidered cotton swatch on wall beside desk, original stitched stepped diamonds and triangular bands, brick-red/burnt-orange and dark accents; small and off-side, not competing with Rosa screen-right. Contemporary set styling, not a claim about traditional wall displays. Restrained uncluttered composition, exact location layout to be approved. v1 reference generated; director review pending. Open laptop in candidate, C01 closed state to be handled separately.",
-      "status": "generated",
+      "description": "Modest realistic contemporary home in southeastern Iran, warm morning window light from left, simple wooden desk, generic laptop and phone. Single small matte-framed Balochi-inspired embroidered cotton swatch on wall beside desk, original stitched stepped diamonds and triangular bands, brick-red/burnt-orange and dark accents; small and off-side, not competing with Rosa screen-right. Contemporary set styling, not a claim about traditional wall displays. Restrained uncluttered composition, exact location layout to be approved. v1 reference generated; director approved. Open laptop in candidate, C01 closed state to be handled separately.",
+      "status": "approved",
       "version": "v1-balochi-accent",
       "image_credit_cost_displayed": 0,
-      "evidence": "Director authorized one home reference. Nano Banana 3 Image, 9:16, 1K, Low thinking, x1, displayed 0 credits; original JPEG 756×1344 inspected. Named Home Desk v1 — Balochi Accent in private project. Left window and sheer curtain, cream walls, warm sunlight, wooden desk, black office chair, small geometric stitched-style framed accent left beside desk, muted rug, small shelf, blank dark phone and ceramic cup. Space clear on center/right above desk. Laptop is open rather than closed as requested; room layout suitable as candidate but set dressing/prop state control partial. Correct in C01 plate or shot-specific prompt, keep master layout. Actual material/hand stitch authenticity not inferred from generated image. No people, logo or legible private information observed. Original delivered; director acceptance pending. Segmentation controls observed for laptop, smartphone, wall, floor, desk, chair, frame, rug, curtain, shelf, mug; no edit or extraction run."
+      "evidence": "Director authorized one home reference. Nano Banana 3 Image, 9:16, 1K, Low thinking, x1, displayed 0 credits; original JPEG 756×1344 inspected. Named Home Desk v1 — Balochi Accent in private project. Left window and sheer curtain, cream walls, warm sunlight, wooden desk, black office chair, small geometric stitched-style framed accent left beside desk, muted rug, small shelf, blank dark phone and ceramic cup. Space clear on center/right above desk. Laptop is open rather than closed as requested; room layout suitable as candidate but set dressing/prop state control partial. Correct in C01 plate or shot-specific prompt, keep master layout. Actual material/hand stitch authenticity not inferred from generated image. No people, logo or legible private information observed. Original delivered; director acceptance pending. Segmentation controls observed for laptop, smartphone, wall, floor, desk, chair, frame, rug, curtain, shelf, mug; no edit or extraction run. Director explicitly approved v1 room layout and chose cafe design after delivery. Open laptop is part of approved master layout; C01-specific closed state remains planned not approved as an actual isolated still."
     },
     {
       "id": "@Phone",
