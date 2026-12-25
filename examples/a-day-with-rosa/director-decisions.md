@@ -67,3 +67,6 @@ Director chose traditional Balochi architecture and details, rather than modern 
 Director corrected cafe style: make it more modern, with only a palm tree in the courtyard. This supersedes traditional Balochi architecture/decor; maintain warm natural daylight and continuity anchors. Proposed simple modern room and large window facing courtyard; generation pending authorization.
 
 Director approved the proposed cafe composition and creation of its reference, then requested closing remaining design decisions before producing the images together. No generation submitted. Finish street and prop/board design choices before batch production; preserve each approved master and review each resulting image separately.
+
+## Closing coastal location
+Director changed environment 3 to an evening walk alongside the sea in Chabahar; research local visual features using web photos. Lipar Stone Park, Darya Kuchak and Darya Bozorg offered as distinct source-informed options; specific location pending. Use original reconstruction, no third-party image upload, no pretend exact spatial reconstruction.

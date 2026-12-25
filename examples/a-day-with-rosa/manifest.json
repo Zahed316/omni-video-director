@@ -2,7 +2,7 @@
   "schema_version": 1,
   "title": "A Day with Rosa",
   "status": "planning",
-  "revision": 38,
+  "revision": 39,
   "profile": {
     "surface": "Google Flow",
     "model": "Omni 1.2 Flash",
@@ -122,8 +122,9 @@
     {
       "id": "@EveningStreet",
       "role": "location",
-      "description": "Quiet urban street at blue hour.",
-      "status": "planned"
+      "description": "Evening coastal walk in Chabahar, Iran, director selected. Original source-informed reconstruction of recognizable real waterfront features using publicly viewable web photo references; exact coastal section pending director choice. Blue hour, safe walking path, readable Rosa at phone scale, no unrelated landmarks or private data. No claim of survey-perfect reconstruction.",
+      "status": "planned",
+      "evidence": "Director explicitly changed setting from generic street to Chabahar seafront and requested web-photo-based reconstruction. Inspected public photo references for Lipar Stone Park, Darya Kuchak and Darya Bozorg; specific location remains open."
     },
     {
       "id": "@RosaVoice",

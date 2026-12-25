@@ -126,3 +126,5 @@ Cafe direction selected: fictional traditional Balochi-inspired architecture and
 Cafe direction revised by director: modern, simple cafe, only a courtyard palm as the local cue; supersedes earlier traditional architecture. Actual reference not generated.
 
 Cafe composition accepted for reference generation, then director requested finalizing decisions before producing image batch. No generation submitted, no credits consumed. Continue street and prop design; review each actual reference after batch.
+
+Closing location revised by director to Chabahar's seafront; three photographed settings researched and documented in asset plan. Specific place pending choice. No source photo uploaded, no reference generated.
