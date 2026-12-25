@@ -2,7 +2,7 @@
   "schema_version": 1,
   "title": "A Day with Rosa",
   "status": "planning",
-  "revision": 39,
+  "revision": 40,
   "profile": {
     "surface": "Google Flow",
     "model": "Omni 1.2 Flash",
@@ -51,7 +51,7 @@
     "assets": {
       "status": "pending",
       "evidence": null,
-      "note": "Director-approved Rosa v4/v7/v9/T04 and protagonist v1/T07 male Persian voice. Home v1 master layout approved. Next cafe design, evening street, prop continuity and boards. Director requests completing remaining design choices first, then generating the agreed images together; cafe reference approved for generation but deferred until batch decisions are locked."
+      "note": "Director-approved Rosa v4/v7/v9/T04 and protagonist v1/T07 male Persian voice; home v1 master approved; cafe modern courtyard palm, Lipar Stone Park and separate existing phone/laptop references selected for image batch. No remaining asset design decision; actual stills pending generation and approval."
     },
     "storyboard": {
       "status": "pending",
@@ -110,21 +110,21 @@
     {
       "id": "@Phone",
       "role": "prop",
-      "description": "Generic smartphone; no private data.",
+      "description": "Unbranded black smartphone matching Home Desk v1, separate clean prop reference retaining physical silhouette, matte/dark body and blank screen; no private data. Director selected.",
       "status": "planned"
     },
     {
       "id": "@Laptop",
       "role": "prop",
-      "description": "Generic laptop; no account or credential data.",
+      "description": "Unbranded gray laptop matching Home Desk v1, separate clean prop reference retaining physical silhouette and finish. Closed C01, open C02–C04; do not make a new design. No account data. Director selected.",
       "status": "planned"
     },
     {
       "id": "@EveningStreet",
       "role": "location",
-      "description": "Evening coastal walk in Chabahar, Iran, director selected. Original source-informed reconstruction of recognizable real waterfront features using publicly viewable web photo references; exact coastal section pending director choice. Blue hour, safe walking path, readable Rosa at phone scale, no unrelated landmarks or private data. No claim of survey-perfect reconstruction.",
+      "description": "Lipar Stone Park waterfront in Chabahar, Iran, blue hour: source-informed original reconstruction of a paved walkway with ornamental metal seafront railings, palms, globe-topped lamps, stone bench and glimpses of rocky coast and sea. Calm walking pace, safe path behind railing; keep sea and horizon visible, no unrelated landmarks or private data. Exact generated layout pending review.",
       "status": "planned",
-      "evidence": "Director explicitly changed setting from generic street to Chabahar seafront and requested web-photo-based reconstruction. Inspected public photo references for Lipar Stone Park, Darya Kuchak and Darya Bozorg; specific location remains open."
+      "evidence": "Director explicitly changed setting from generic street to Chabahar seafront and requested web-photo-based reconstruction. Inspected public photo references for Lipar Stone Park, Darya Kuchak and Darya Bozorg; specific location remains open. Director selected Lipar Stone Park; reference authorized for image batch, not yet generated."
     },
     {
       "id": "@RosaVoice",
@@ -417,7 +417,7 @@
         "@RosaBlush"
       ],
       "boundary": "intentional time/location cut",
-      "start": "Blue hour street, protagonist shown from behind holding phone in right hand, Rosa neutral and floating near phone at his right.",
+      "start": "Blue-hour Lipar Stone Park walkway beside the sea, protagonist shown from behind holding phone in right hand, neutral Rosa floating near phone at his right.",
       "end": "After compliment, Rosa blushes softly, smiles, and continues hovering beside protagonist as they walk; fade out in post.",
       "dialogue": [
         {

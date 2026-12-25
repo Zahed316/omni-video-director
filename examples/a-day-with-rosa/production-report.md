@@ -128,3 +128,5 @@ Cafe direction revised by director: modern, simple cafe, only a courtyard palm a
 Cafe composition accepted for reference generation, then director requested finalizing decisions before producing image batch. No generation submitted, no credits consumed. Continue street and prop design; review each actual reference after batch.
 
 Closing location revised by director to Chabahar's seafront; three photographed settings researched and documented in asset plan. Specific place pending choice. No source photo uploaded, no reference generated.
+
+Director selected the Lipar Stone Park waterfront and the existing home's black phone/gray laptop as separate references. Updated written C03–C06 scenes; four pending images authorized as one batch. Actual outputs and continuity still need director review.

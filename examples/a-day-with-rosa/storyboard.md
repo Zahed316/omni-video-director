@@ -41,7 +41,7 @@ Generate a single four-panel 2×2 storyboard contact sheet showing exactly four 
 ```
 
 ## C03 | اتصال به گیت‌هاب و گوگل درایو
-- Location: a quiet unbranded neighborhood cafe at noon, simple wood table, mug, warm daylight from left.
+- Location: a simple modern unbranded cafe at noon, wooden table and mug, large left window looking out onto a courtyard with a single palm, warm natural daylight.
 - Attach required approved references from manifest; internal handles are not UI tags.
 - Opening: Noon at cafe table with laptop and mug, protagonist seated, behind-shoulder view, Rosa neutral beside screen.
 - Ending: Right hand approaches touchpad, Rosa neutral on screen-right.
@@ -60,7 +60,7 @@ Generate a single four-panel 2×2 storyboard contact sheet showing exactly four 
 ```
 
 ## C04 | کارگردانی و خلاقیت
-- Location: the same unbranded cafe and wooden table, warm daylight from left.
+- Location: the same modern cafe, wooden table and left window toward the courtyard palm, warm daylight from left.
 - Attach required approved references from manifest; internal handles are not UI tags.
 - Opening: Intentional match cut at cafe; a new related view shows right hand near touchpad and Rosa neutral beside screen.
 - Ending: Rosa and laptop storyboard visible, hand relaxes beside touchpad; neutral cheeks.
@@ -79,7 +79,7 @@ Generate a single four-panel 2×2 storyboard contact sheet showing exactly four 
 ```
 
 ## C05 | مدیریت سرور
-- Location: same cafe later in the afternoon, warmer light, wooden table and mug.
+- Location: same modern cafe later in the afternoon, warmer light through the same courtyard-palm window, wooden table and mug.
 - Attach required approved references from manifest; internal handles are not UI tags.
 - Opening: Late afternoon at the cafe, right hand holding phone, neutral Rosa beside it.
 - Ending: Phone lowers to table with neutral Rosa giving relaxed small smile.
@@ -98,20 +98,20 @@ Generate a single four-panel 2×2 storyboard contact sheet showing exactly four 
 ```
 
 ## C06 | همراهی در زندگی
-- Location: a peaceful ordinary urban street at blue hour, softly glowing storefronts without legible names.
+- Location: the Lipar Stone Park waterfront in Chabahar at blue hour: paved path, ornamental metal railing, palms, globe lamps, glimpses of rocky coast and sea.
 - Attach required approved references from manifest; internal handles are not UI tags.
-- Opening: Blue hour street, protagonist shown from behind holding phone in right hand, Rosa neutral and floating near phone at his right.
+- Opening: Blue-hour Lipar Stone Park walkway beside the sea, protagonist shown from behind holding phone in right hand, Rosa neutral and floating near phone at his right.
 - Ending: After compliment, Rosa blushes softly, smiles, and continues hovering beside protagonist as they walk; fade out in post.
-- Panel A (0s): blue-hour street, rear three-quarter view, phone at side, Rosa neutral cheeks.
+- Panel A (0s): blue-hour waterfront path, rear three-quarter view, phone at side, Rosa neutral cheeks.
 - Panel B (2s): protagonist begins compliment while Rosa listens, still neutral.
 - Panel C (5–7s): after compliment, distinct pink cheek glow appears and Rosa replies.
 - Panel D (9–10s): Rosa smiling with blush, both keep walking; clean ending for post fade.
 - Camera: over-the-shoulder / rear view, slowly closer. Begin on the phone and surrounding context, shift to Rosa's readable face during the compliment and reply.
-- Sound: gentle footsteps and distant evening street ambience. Dialogue from manifest, no speech in still-generation prompt.
+- Sound: gentle footsteps, soft shore waves and light coastal breeze. Dialogue from manifest, no speech in still-generation prompt.
 - Cut: intentional time/location cut. Confirm identity, face visibility, props, lighting and cheek state before accepting board.
 
 **Copyable still-board prompt — only after reference images are approved:**
 
 ```text
-Generate a single four-panel 2×2 storyboard contact sheet showing exactly four authored moments of a vertical cinematic scene in a peaceful ordinary urban street at blue hour, softly glowing storefronts without legible names. Each panel is a separate 9:16 composition and must preserve the attached character and prop references. Camera behind an adult man in a charcoal shirt; his face is not visible. The 8 cm hovering Rosa mascot matches the approved v4: glossy white softly six-lobed 3D Dot-like body, fixed violet halo, two simple dark-plum oval eyes at close spacing, faint brows and mouth visible during speech or smiles. No limbs. Her facial features stay attached during gentle body rotation. Panel A: blue-hour street, rear three-quarter view, phone at side, Rosa neutral cheeks. Panel B: protagonist begins compliment while Rosa listens, still neutral. Panel C: after compliment, distinct pink cheek glow appears and Rosa replies. Panel D: Rosa smiling with blush, both keep walking; clean ending for post fade. Neutral cheeks in A and B; distinct pink cheek glow after the compliment only in C and D. No extra actions, extra subjects, generated speech, text, captions, labels or private data. Output only the finished four-panel image, no extra frames.
+Generate a single four-panel 2×2 storyboard contact sheet showing exactly four authored moments of a vertical cinematic scene in a peaceful ordinary urban street at blue hour, softly glowing storefronts without legible names. Each panel is a separate 9:16 composition and must preserve the attached character and prop references. Camera behind an adult man in a charcoal shirt; his face is not visible. The 8 cm hovering Rosa mascot matches the approved v4: glossy white softly six-lobed 3D Dot-like body, fixed violet halo, two simple dark-plum oval eyes at close spacing, faint brows and mouth visible during speech or smiles. No limbs. Her facial features stay attached during gentle body rotation. Panel A: blue-hour waterfront path, rear three-quarter view, phone at side, Rosa neutral cheeks. Panel B: protagonist begins compliment while Rosa listens, still neutral. Panel C: after compliment, distinct pink cheek glow appears and Rosa replies. Panel D: Rosa smiling with blush, both keep walking; clean ending for post fade. Neutral cheeks in A and B; distinct pink cheek glow after the compliment only in C and D. No extra actions, extra subjects, generated speech, text, captions, labels or private data. Output only the finished four-panel image, no extra frames.
 ```
