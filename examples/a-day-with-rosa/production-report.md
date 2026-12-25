@@ -87,3 +87,7 @@ Director explicitly approved T04 Persian playful voice after receiving actual cl
 Director chose fictional young adult Iranian man, balanced build, natural simple appearance. Preserve charcoal shirt, dark trousers and non-identifiable angle. Actual reference still and Persian voice pending. C01 is the intended first low-cost two-speaker production pilot after both characters and storyboard are approved; confirm both voice bindings, 360p/10s/x1 quote and exact Persian speech before any batch. If binding fails, propose off-camera male dialogue rather than repeating identical costly takes.
 
 Director selected energetic, quick and eager body language. Next step: a clean rear-three-quarter protagonist reference, with actual still approval before native Character use.
+
+## Protagonist v1 reference
+Nano Banana 3 Image, 9:16, 1K, Low thinking, x1, displayed 0 credits; original JPEG inspected 756×1344. Single full-body rear three-quarter man with short natural dark hair, charcoal long-sleeve crewneck, dark trousers and shoes, muted studio backdrop. Small sliver of obscured profile visible, no frontal face; motion and shot-level privacy still require validation. Named Protagonist v1 — Rear Three Quarter in private project, delivered privately for director approval.
+No animation, real likeness, or actual voice generated. Native image editor exposed segmentation controls for person, long-sleeve shirt, pants, shoes and hair; observed only, no segment edit attempted. Use for a targeted edit only if required. Original retained privately.
