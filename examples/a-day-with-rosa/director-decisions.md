@@ -19,3 +19,5 @@ Date: 2026-12-25. Detailed OVD interview approved; character-only revision 9 ref
 2026-12-25 update: produce in English and let the director dub into Persian. Retain exact previously approved Persian lines in captions and manifest as dub script; translations are short drafts for production. Director identified distracting rear protrusion on v6 and asked for full 360-degree test, so v6 is not accepted. User approved design and neutral v4 front reference; alternate view, praise image and rendered video remain unapproved. Scope: a fictionalized, privacy-preserving illustrative video sample, not proof of executed brokerage trades.
 
 Director approved the T02 preview after viewing on 2026-12-25: retain its smoother rear direction and v4 front unchanged. Technical motion evaluation remains partial (slightly oblique end); no new final side master accepted.
+
+Director accepted v7 alternate reference. The v8 blush still is a separate candidate for C06 only; no new final expression approval yet.

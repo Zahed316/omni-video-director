@@ -2,7 +2,7 @@
   "schema_version": 1,
   "title": "A Day with Rosa",
   "status": "planning",
-  "revision": 15,
+  "revision": 16,
   "profile": {
     "surface": "Google Flow",
     "model": "Omni 1.2 Flash",
@@ -50,7 +50,7 @@
     "assets": {
       "status": "pending",
       "evidence": null,
-      "note": "Director approved v4 neutral front and T02 smoother rear direction; v7 candidate new neutral 3/4 reference generated using actual saved turnaround frame plus v4. Director acceptance pending. English production voices and praise still pending. V6 remains historical unapproved."
+      "note": "Director approved v4 front and v7 alternate; v8 praise-only expression still created and separated from neutral master, pending approval. Native test Character still v4/v6, needs Body v7 and English voice before use; English speaking voices, additional scene/prop references pending."
     },
     "storyboard": {
       "status": "pending",
@@ -140,18 +140,18 @@
     {
       "id": "@RosaBlush",
       "role": "expression reference",
-      "description": "Same Dot-like master silhouette and face; distinct rose-pink glow on both cheeks triggered only by protagonist's praise. v3 sphere draft superseded.",
-      "status": "planned",
-      "version": "next-praise-reference (planned)",
-      "evidence": "New expression still not generated; prior v3 spherical reference retained as history."
+      "description": "Separate v8 front-view expression candidate edited from approved neutral v4: two distinct warm pink diffuse cheek spots, small closed-mouth smile, raised softened eyebrows, same white glossy lobed silhouette, plum eyes, subtle violet halo and dark studio background. Use only after protagonist praise in C06. 1024×1024 JPEG. Director review pending.",
+      "status": "generated",
+      "version": "v8-praise-blush",
+      "evidence": "Opened v4 editor, selected Edit, entered expression-only prompt. Nano Banana 3, 1K, original 1:1, displayed 0 credits; downloaded original and inspected. Editing created retained version history; Save to projects separated v8 as named asset, selected back original neutral v4 and verified neutral thumbnail, duplicate saved copy labeled. Not a timing/trigger test."
     },
     {
       "id": "@RosaTurn",
       "role": "neutral alternate view",
-      "status": "generated",
+      "status": "approved",
       "version": "v7-soft-rear-three-quarter",
       "description": "New square neutral oblique candidate from approved v4 identity and director-approved T02 turnaround frame: glossy softly lobed white body, smoother rounded visible side/rear transition, dark plum eyes, faint brows, no visible mouth, neutral cheeks, subtle violet rim. 1024×1024 JPEG. Not accepted until director confirms.",
-      "evidence": "T02 video editor playhead at 00:01:16, Save frame confirmed, new saved image in project; attached saved angle frame + approved v4 in Nano Banana 3 image composer, 1:1, 1K, one output, 0 displayed credits. Actual 1024×1024 downloaded and inspected. Both history ingredients visible. Overlapping image references may weaken exact rotation; candidate oblique, not true 90° profile. v6 intentionally excluded."
+      "evidence": "T02 video editor playhead at 00:01:16, Save frame confirmed, new saved image in project; attached saved angle frame + approved v4 in Nano Banana 3 image composer, 1:1, 1K, one output, 0 displayed credits. Actual 1024×1024 downloaded and inspected. Both history ingredients visible. Overlapping image references may weaken exact rotation; candidate oblique, not true 90° profile. v6 intentionally excluded. Director explicitly approved v7 as alternate and selected praise expression next. Preserve v4 plus v7 as neutral pair; old v6 superseded. Test Character still contains v6 until updated."
     }
   ],
   "clips": [

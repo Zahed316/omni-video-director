@@ -351,6 +351,22 @@
         "result": "partial"
       },
       "limitations": "Generated new image, not lossless upscale or measured matching; director approval required."
+    },
+    {
+      "id": "flow-expression-history-save",
+      "kind": "provider-capability",
+      "owner": "flow-production",
+      "status": "verified",
+      "eligible_scope": "Edit an existing approved still as a new version, select original history tile to restore neutral, and save a chosen variant as independently named project image.",
+      "source": "examples/a-day-with-rosa/production-report.md",
+      "checked_on": "2026-12-25",
+      "test": {
+        "procedure": "Open neutral v4 > Edit expression-only; original ratio 1K one output; inspect generated version. Select original history tile. Hover generated history tile > Save to projects; wait for toast, inspect library and rename saved image, check original neutral and v8 tiles.",
+        "expected": "Original neutral accessible, edited expression as separately named image, no new generation during save.",
+        "actual": "Separate v8 tile and v4 neutral tile with two history versions visibly verified; two saved copies caused by repeat click after asynchronous first completion, duplicate label applied. One original 1024×1024 generated image.",
+        "result": "pass"
+      },
+      "limitations": "Save action can create a copy even if toast is delayed; do not retry before checking gallery, title inherited from parent. Static expression not timing or animation proof. Director approval still required."
     }
   ]
 }

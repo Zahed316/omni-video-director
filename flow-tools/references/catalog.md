@@ -12,7 +12,7 @@ Use this offline for planning and prerequisite selection. It records controls se
 | Images | Nano Banana scene/ref/repair | Image 1K x1 as standard start; square character reference or scene ratio; Nano Banana 3 available in checked UI; 0 image credits with separate model quota | Standard generations and reference insertion tested |
 | Video | Omni 1.2 Flash, Ingredients or Frames | 9:16 or 16:9; observed 360p and 720p, x1; length 10s and selectable max 15s on checked account; each actual mode/quote recheck. Voice refs only Ingredients per docs | Profile checked; one 6s 720p character test rendered and assessed as partial (motion hold failed; audio track non-silent, exact speech unverified) |
 | Scenebuilder | Arrange, trim, preview and download clips | Requires accepted clips; captions/titles may need separate editing or subtitle tool | Documented, not rendered here |
-| History & saved frames | Retain versions, extract reusable frame from approved output | Actual inspected output; frame and image roles separate | Image history/download and native Save frame from T02 tested; saved frame appeared as selectable image, reused alongside master v4; output history confirmed both ingredients. Exact angle/shape still requires review. |
+| History & saved frames | Retain versions, extract reusable frame from approved output | Actual inspected output; frame and image roles separate | Image history/download, Edit / Save to projects independent variant and native Save frame from T02 tested; saved frame appeared as selectable image, reused alongside master v4; output history confirmed both ingredients. Exact angle/shape still requires review. |
 
 ## Image tools
 | Tool | Purpose and prerequisite | Status |
