@@ -184,3 +184,6 @@ The director listened and approved both voices and dialogue. Requested only a sm
 
 ## P02 targeted native edit — actual result
 [Full P02 review](pilot-review-P02.md). Ring removed across 20 sampled frames but body size remains nearly the same. Original approved AAC track was remuxed and SHA-256 verified identical; sampled mouth animation broadly follows source, exact sync needs review. No further paid render without director decision.
+
+## P03 size-only edit and batch review
+[Actual result](pilot-review-P03.md): scale unchanged and unwanted blush introduced. Prefer P02 with original P01 audio and no ring. Director requests all decisions consolidated and one complete draft review. Batch production selection pending; no further paid edit authorized.

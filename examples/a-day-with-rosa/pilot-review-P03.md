@@ -1,0 +1,5 @@
+# C01 P03 — one size-only edit
+
+Director authorized one additional low-cost test: use P02 video in native editor (Omni 1.2 Flash), keep the approved scene and exact source sound; scale character alone to 45% of previous width/height (13–14% frame width at opening), no ring above head, keep white cheeks. Numeric quote not exposed; actual charge unverified.
+
+Output: 360×640 H264 24fps 10.000s, AAC stereo 48 kHz 10.026667s. Twenty half-second sampled frames: character apparent size effectively unchanged; from about 2.5s, model adds pink cheeks and pronounced eyebrows, contrary to no-praise design. Ring remains absent. Native audio hash differs from P01/P02. No need to remux or deliver this worse output. No full pilot approval. P02 exact original-audio candidate is preferred for combined preview; report scale failure honestly. No further paid retry without director decision. If fresh clips are authorized, anchor scale in source composition and explicitly compare against phone short edge and frame percentage. Do not rely on video-edit wording to numerically shrink the character.
