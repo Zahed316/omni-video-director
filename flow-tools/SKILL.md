@@ -13,7 +13,7 @@ This is the provider capability layer, not a creative decision maker. Use the of
 - Refine personality, visuals or prompt → Character X-Ray, or OVD Character Lab; only the director can accept suggested changes.
 - Need a scene layout or alternate image view → Scene Explorer, then Shot Explorer; do not auto-generate variations without purpose.
 - Previsualization → Storyboard Studio/Story Sketch; Grid Architect for extracting individual panels; written boards remain the decision source.
-- Small correction/asset separation → Image Editor, Mask Magic, Image Extract; avoid unnecessary complete regeneration.
+- Small correction/asset separation → prefer native editor detected-object Extract NB3 for isolated transparent prop candidates (verified workflow); Mask Magic and standalone Image Extract are separate observed tools. Avoid unnecessary complete regeneration; inspect alpha, original preservation and identity; no automatic pixel-fidelity claim.
 - Shot review → OVD Shot Inspector text-only tool (registered scoped test), plus repo validator. Use Prompt Tree for selected branching; preserve verbatim dialogue.
 - Animation / clip generation → standard Omni composer; Ingredients for image/character/voice references, Frames for frame-led continuity. Do not mix incompatible modes. See flow-production.
 - Assembly → Scenebuilder; Stringout Creator only if useful. Test RTL titles before adopting Type Overlays.

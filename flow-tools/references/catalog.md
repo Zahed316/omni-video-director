@@ -19,7 +19,7 @@ Use this offline for planning and prerequisite selection. It records controls se
 |---|---|---|
 | Shot Explorer (Google template) | Approved input still; select Fast/Pro; presets Perspective overhead/side/back, Pan left/right/up/down, Zoom in/out/extreme detail, surprise; Save to gallery; exact degree slider not seen | Verified Pro side preset, independent alternate still and gallery download; 1344×756 returned |
 | Scene Explorer | Starting location image; related scene views; use for consistency not independent location rebuild | Observed |
-| Image Editor | Input image and targeted edits, text, dimensions | Observed |
+| Native Image Editor: detected object Extract NB3 | Existing still with detected object overlay; select object > Extract > Extract NB3 > Done, wait toast and separate result; rename and inspect alpha, then attach as ingredient | Verified on two home devices, separate 756×1344 RGBA PNGs, both attached to cafe and visible in history; no numeric extraction quote shown; exact geometry and video continuity not guaranteed |
 | Mask Magic | Input + selected region segmentation for localized repair | Observed |
 | Image Extract (Nano Banana 3) | Input image; separate into up to 6 transparent layers; Google AI Plus/Pro/Ultra; dedicated quota | Observed/docs; not executed |
 | SVG Editor (Nano Banana 3) | Input image; editable vector layers/export SVG; specialized quota | Observed/docs; not executed |

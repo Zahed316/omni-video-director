@@ -12,7 +12,7 @@ Observed in the project's web UI 2026-12-25. Availability, model versions and cr
 | Grid Architect | Extract individual frames from a review storyboard grid. | Listed; not tested. |
 | Prompt Tree / Style Writer | Branch selective edits, or turn visual reference into style prompt. OVD's repo remains decision source. | Listed; not tested. |
 | 3D Model Visualizer | Guide image generation using an actual 3D model if one is available. Does not itself establish that Flow produces an editable mesh. | Experimental template listed; not tested. |
-| Image Extract / Mask Magic / Image Editor | Isolate elements or repair selected regions without redoing the whole image. | Listed; not tested. |
+| Image Extract / Mask Magic / Image Editor | Isolate elements or repair selected regions without redoing the whole image. | Standalone tools listed; native editor segment Extract NB3 verified for phone/laptop (separate transparent PNGs reused as cafe ingredients). Mask Magic and standalone Image Extract not executed. |
 | Stringout Creator / Scenebuilder | Arrange and trim accepted video clips. Prefer existing scene editor unless another tool solves a concrete issue. | Template listed; no clips yet. |
 | Type Overlays | Potential titles; test Persian RTL rendering before using. Captions added in post. | Listed; not tested. |
 | Flow Agent | Project-scoped instructions, brainstorming, safe asset preparation; leave generation confirmation on; never authorize broad paid batch operations. | Available per docs and project UI. |

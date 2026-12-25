@@ -463,6 +463,22 @@
         "result": "partial"
       },
       "limitations": "Pitch estimate heuristic and prone to harmonic errors; naturalness, words and speaker attribution need listening, later final two-speaker speech requires validation. One sample pair only; do not generalize to all presets."
+    },
+    {
+      "id": "flow-native-segment-extract-nb3",
+      "kind": "provider-capability",
+      "owner": "flow-production",
+      "status": "verified",
+      "eligible_scope": "From a generated still in native image editor, select a detected object and use Extract > Extract NB3 > Done to create a separate transparent PNG in project; reuse it as image ingredient after review.",
+      "source": "examples/a-day-with-rosa/production-report.md",
+      "checked_on": "2026-12-25",
+      "test": {
+        "procedure": "Open approved Home Desk v1. Select Laptop segment, Extract > Extract NB3 > Done; repeat Smartphone from same unchanged original. Wait for named toasts; open new Untitled results, rename, download original and inspect RGBA. Attach both to 1K vertical cafe master and inspect history and visible objects.",
+        "expected": "Two separate alpha-bearing image references of selected devices; source unchanged; references selectable and visibly inserted into new cafe image.",
+        "actual": "Extracted Laptop and Extracted Smartphone toasts; two separate 756×1344 RGBA PNGs with alpha extrema 0–255, 827364 and 911925 pixels at alpha zero respectively. Both history ingredients present in generated cafe image showing analogous gray laptop and black phone. Source original still retained.",
+        "result": "pass"
+      },
+      "limitations": "Verified selected native image editor segment action for two props, not standalone Image Extract template, Mask Magic, arbitrary masks or lossless segmentation. Reconstruction/shape may drift, near-transparent edge specks present; inspect each. No numeric extraction quote shown; standard cafe image quote 0; actual debits unverified. Director approval and video continuity still pending."
     }
   ]
 }
