@@ -218,12 +218,17 @@
       "id": "two-neutral-views",
       "kind": "hypothesis",
       "owner": "ovd-character-lab",
-      "status": "discovered",
+      "status": "tested",
       "eligible_scope": null,
       "source": "https://support.google.com/flow/answer/16935308",
       "checked_on": "2026-12-25",
-      "test": null,
-      "limitations": "Proposed neutral front + 3/4 visual references and separate conditional blush. Actual multi-angle and facial-state consistency untested."
+      "test": {
+        "procedure": "Approve a neutral front reference, use it as sole ingredient to generate a separate neutral 35–45 degree turn still, visually compare identity and depth.",
+        "expected": "Same recognizable mascot with full three-quarter foreshortening, neutral cheeks.",
+        "actual": "v5 preserves recognizable form/face, white cheeks and halo; rotation and visible side depth weaker than requested.",
+        "result": "partial"
+      },
+      "limitations": "One static alternate still; actual character binding, strong alternate angle and animated rotation remain untested. Do not mark complete or generalize. Consider a targeted subsequent test if needed."
     },
     {
       "id": "reference-quantitative-proportions",
@@ -239,7 +244,7 @@
         "actual": "Form and neutral expression retained, approximate eye height 15%, center spacing 20% (not 32%).",
         "result": "partial"
       },
-      "limitations": "One image; do not treat numeric instructions as guarantees. Ask director before retaining a visible deviation; do not automatically rerender."
+      "limitations": "One image; do not treat numeric instructions as guarantees. Ask director before retaining a visible deviation; do not automatically rerender. Director accepted actual ~20% in this specific character; original quantitative test remains partial."
     }
   ]
 }

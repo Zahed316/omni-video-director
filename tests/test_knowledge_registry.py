@@ -25,7 +25,11 @@ class EvidenceGate(unittest.TestCase):
         entry["test"]["result"]="fail"
         self.assertTrue(module.validate(self.data))
     def test_unverified_not_eligible(self):
-        entry=next(e for e in self.data["entries"] if e["status"]=="discovered")
+        entry=copy.deepcopy(self.data["entries"][0])
+        entry["id"]="unverified-fixture"
+        entry["status"]="discovered"
+        entry["test"]=None
+        self.data["entries"].append(entry)
         entry["eligible_scope"]="test"
         self.assertTrue(module.validate(self.data))
     def test_duplicate_ids(self):

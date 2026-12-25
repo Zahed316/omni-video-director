@@ -3,7 +3,7 @@
 Use Nano Banana 3 if supported in Flow. Verify the active image model and quota. Review each master before storyboard variations. Internal IDs are not necessarily UI tags.
 
 ## Master character: @Rosa
-Current identity is the director-selected Dot-like Blossie, not a sphere. Read [Character Lab reference specification](character-rosa.md). The earlier v2 neutral and v3 blush sphere images are superseded; they remain historical media, not approved anchors. Generate a new neutral anchor first, then a targeted pink-cheek expression variation after neutral review. Use the private source reference without publishing the screenshot or private UI. New visual approval pending.
+Current identity is the director-selected Dot-like Blossie, not a sphere. Read [Character Lab reference specification](character-rosa.md). The earlier v2 neutral and v3 blush sphere images are superseded; they remain historical media, not approved anchors. Generate a new neutral anchor first, then a targeted pink-cheek expression variation after neutral review. Use the private source reference without publishing the screenshot or private UI. v4 neutral front approved with actual source-faithful ~20% eye spacing; v5 neutral turn draft generated but is too close to front for a strong 3/4 angle. Review before selecting second master; praise image still pending.
 
 ## Master protagonist: @Protagonist
 A fictional non-identifiable adult Iranian man wearing a charcoal long-sleeve shirt and dark trousers, relaxed natural posture, a clean rear three-quarter view with face outside frame. Plain neutral background, soft realistic studio daylight. No accessible resemblance to a real user is assumed. Do not add a name badge, recognizable identity or personal data.
