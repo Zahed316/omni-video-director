@@ -60,3 +60,6 @@ Director chose one small framed Balochi embroidery swatch on the wall as the cul
 Director authorized one home reference; v1 delivered for review. Actual open laptop differs from requested closed state; review layout independently and ensure C01/C02 prop state continuity.
 
 Director approved home v1 room layout and moved to cafe design; preserve fixed home setting for C01/C02. No automatic need to remake whole room over laptop state.
+
+## Cafe location style
+Director chose traditional Balochi architecture and details, rather than modern local or industrial styling. Specific material and seating layout await the director's next choice; maintain the previously agreed continuity anchors.

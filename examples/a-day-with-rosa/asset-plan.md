@@ -12,7 +12,7 @@ A fictional non-identifiable young adult Iranian man of balanced build and simpl
 Photorealistic quiet contemporary home office with subtle Balochi-inspired detail, modest wooden desk, unbranded closed-to-open laptop concept, smartphone and ceramic tea cup, window on the left providing warm daylight, consistent layout and neutral palette. One 9:16 composition, no readable private information. Generate later-in-day lighting variations using this approved master, not independent set reconstructions.
 
 ## Set: @CafeDesk
-An unbranded warm neighborhood cafe with window light from the left, a simple wooden table with a mug, same laptop and smartphone, generic background with no legible private information. Use in clips C03–C05. Preserve layout and lighting direction across time cuts.
+Director selected a fictional traditional Balochi-inspired neighborhood cafe; precise architecture and decor remain open. Use the same warm window light from the left, a simple wooden table with a mug, same laptop and smartphone, generic background with no legible private information. Use in clips C03–C05. Preserve layout and lighting direction across time cuts. For the next architecture choice, source-informed materials include earthen walls and palm-leaf matting or a kapar-inspired shade structure; see [Encyclopaedia Iranica, Baluchistan i. Geography, History and Ethnography](https://www.iranicaonline.org/articles/baluchistan-index/baluchistan-i/). These are creative adaptations for a contemporary fictional cafe, not a reconstruction or a specific real business.
 
 ## Set: @EveningStreet
 A quiet everyday urban street at blue hour, warm storefront lights without legible business names; realistic scale and restrained evening palette.

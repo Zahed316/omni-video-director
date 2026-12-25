@@ -120,3 +120,5 @@ Director accepted home v1 reference layout after delivery and selected cafe next
 
 ## Written continuity preflight
 C01 now explicitly keeps the same laptop closed at opening, ending and throughout the shot; C02 opens it without changing the home layout. If a visible lid is wrong in the first board, propose a laptop-only variation from the accepted master; no edit performed. For the deliberate cafe match cut, compare C03 final and C04 first board panels for right hand near same touchpad, neutral Rosa on screen-right, same mug and left window light; the camera angle may change. C05 retains the cafe with warmer light and phone action. This is a written preflight, not a rendered or approved board. Exact Persian dialogue, Ingredients and existing approvals unchanged. A 2×2 contact sheet is a review aid; use a standalone vertical still when a detailed video reference is needed.
+
+Cafe direction selected: fictional traditional Balochi-inspired architecture and decor. Specific architectural details and actual master still pending.

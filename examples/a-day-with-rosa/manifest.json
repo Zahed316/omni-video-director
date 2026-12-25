@@ -2,7 +2,7 @@
   "schema_version": 1,
   "title": "A Day with Rosa",
   "status": "planning",
-  "revision": 35,
+  "revision": 36,
   "profile": {
     "surface": "Google Flow",
     "model": "Omni 1.2 Flash",
@@ -143,7 +143,7 @@
     {
       "id": "@CafeDesk",
       "role": "location",
-      "description": "Unbranded neighborhood cafe at noon/afternoon, warm window daylight, simple wooden table with an unbranded mug, laptop and phone; no legible private information.",
+      "description": "Fictional unbranded traditional Balochi-inspired neighborhood cafe, director-selected; architectural materials and specific decor pending further director choice. Warm left window daylight, simple wooden table with an unbranded mug, same laptop and phone from approved home set; no legible private information. Same master for C03–C05, later warmer light in C05.",
       "status": "planned"
     },
     {
