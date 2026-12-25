@@ -37,6 +37,9 @@ class TestNextStage(unittest.TestCase):
         self.assertTrue(any("duration" in e for e in r["errors"]))
 
     def test_continuous_boundary(self):
+        self.m["clips"][3]["boundary"]="continuous"
+        self.m["clips"][3]["start"]=self.m["clips"][2]["end"]
+        self.assertTrue(module.inspect(self.m)["ok"])
         self.m["clips"][3]["start"]="Left hand holds phone."
         self.assertTrue(any("boundary state mismatch" in e for e in module.inspect(self.m)["errors"]))
 
