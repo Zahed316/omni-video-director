@@ -2,7 +2,7 @@
   "schema_version": 1,
   "title": "A Day with Rosa",
   "status": "planning",
-  "revision": 5,
+  "revision": 6,
   "profile": {
     "surface": "Google Flow",
     "model": "Omni 1.2 Flash",
@@ -26,7 +26,7 @@
     "feature_titles": true,
     "text_policy": "No generated readable UI/private data or subtitles; add exact Persian captions and short feature titles in post.",
     "rosa_pronunciation": "رُزا",
-    "blush_policy": "Neutral unblushed cheeks in C01–C05 and C06 opening; soft rose blush appears only upon protagonist's compliment in C06."
+    "blush_policy": "Neutral white cheeks in C01–C05 and C06 opening; distinct pink glow on both cheeks only after protagonist's compliment in C06."
   },
   "stages": {
     "brief": {
@@ -40,12 +40,12 @@
     "assets": {
       "status": "pending",
       "evidence": null,
-      "note": "Rosa v2 neutral face and v3 blushing expression were generated and visually reviewed. Use as paired appearance/expression references; explicit visual approval and actual attachment verification are still pending. Other master references planned."
+      "note": "Character Lab reopened identity. New Dot-like form and face selected; previous spherical image drafts superseded. Current neutral/praise references and other assets still pending. No new generation."
     },
     "storyboard": {
       "status": "pending",
       "evidence": null,
-      "note": "Four authored storyboard panels per shot, written; rendered visual boards not yet generated or approved."
+      "note": "Written boards and six prompts are historic drafts pending character-identity handoff; replace outdated sphere/face descriptions after Character Lab approval, preserve approved dialogue, other direction and timing. No rendered boards."
     },
     "audit": {
       "status": "pending",
@@ -78,11 +78,10 @@
     {
       "id": "@Rosa",
       "role": "recurring object",
-      "description": "8cm pearl-white hovering luminous sphere, stable violet halo, dark plum oval eyes, expressive arched brows, small curved mouth. No nose, ears, limbs, or text. Neutral cheeks except a soft diffused warm rose blush ONLY on praise from protagonist; emotionally expressive through eyes, brows and mouth.",
-      "status": "generated",
-      "version": "v2-neutral + v3-praise",
-      "evidence": "Nano Banana 3 neutral expressive face v2 and blush v3 generated and inspected, 1024x1024. v1 faceless is superseded. Only use blush reference as emotional end state in C06; visual asset approval pending.",
-      "image_credit_cost_displayed": 0
+      "description": "Dot-inspired compact white blossie form, exact reference silhouette with softly rounded flower-like lobes and gentle cinematic depth/light; approximately 8 cm across, floating, restrained violet halo. Two simple dark plum vertical oval eyes, target height 15% of body width, center spacing 32%; gaze through eye direction and gentle body rotation, no separate pupils. Subtle brows become more apparent with emotion; small mouth appears only for speech or smiling, nearly invisible at rest. No nose, ears, limbs or accessories. Distinct rose-pink glow on both cheeks ONLY upon protagonist praise; otherwise neutral white cheeks.",
+      "status": "planned",
+      "version": "v4-neutral (planned)",
+      "evidence": "Earlier v2 and v3 spherical drafts generated, now superseded by director's explicit Dot-like silhouette. Current v4 neutral design not generated or approved visually."
     },
     {
       "id": "@HomeDesk",
@@ -129,10 +128,10 @@
     {
       "id": "@RosaBlush",
       "role": "expression reference",
-      "description": "Rosa reference v3 with rosy cheeks; apply blush only following a compliment from the protagonist, not in other clips.",
-      "status": "generated",
-      "version": "v3",
-      "evidence": "Nano Banana 3 v3 visually verified, 1024x1024; approval pending."
+      "description": "Same Dot-like master silhouette and face; distinct rose-pink glow on both cheeks triggered only by protagonist's praise. v3 sphere draft superseded.",
+      "status": "planned",
+      "version": "v5-praise (planned)",
+      "evidence": "New expression still not generated; prior v3 spherical reference retained as history."
     }
   ],
   "clips": [
@@ -410,5 +409,6 @@
   ],
   "director_decisions": "director-decisions.md",
   "storyboard_plan": "storyboard.md",
-  "prompt_package": "video-prompts.md"
+  "prompt_package": "video-prompts.md",
+  "character_spec": "character-rosa.md"
 }

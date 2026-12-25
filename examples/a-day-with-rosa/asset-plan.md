@@ -2,8 +2,8 @@
 
 Use Nano Banana 3 if supported in Flow. Verify the active image model and quota. Review each master before storyboard variations. Internal IDs are not necessarily UI tags.
 
-## Master orb: @Rosa
-Create a single photorealistic pearl-white luminous sphere, palm-size, softly translucent outer shell, a thin soft violet halo, gentle white center, floating above a matte dark neutral background. A restrained practical light reflection beneath; no face, limbs, text, logo, or other objects. Clean shape, centered, sharp contour. Rosa's master v2 is the neutral face: dark plum eyes, brows and small curved mouth, unblushed cheeks; v3 is the same character with warm rose blush. Both generated and visually reviewed. The blush version is only a reaction to the protagonist's compliment in C06, not the normal identity across shots. Maintain exactly the same 8cm sphere, constant violet halo and emotional expression through facial features. Attach real approved references in the UI when appropriate. Both visual master variants remain pending explicit asset approval.
+## Master character: @Rosa
+Current identity is the director-selected Dot-like Blossie, not a sphere. Read [Character Lab reference specification](character-rosa.md). The earlier v2 neutral and v3 blush sphere images are superseded; they remain historical media, not approved anchors. Generate a new neutral anchor first, then a targeted pink-cheek expression variation after neutral review. Use the private source reference without publishing the screenshot or private UI. New visual approval pending.
 
 ## Master protagonist: @Protagonist
 A fictional non-identifiable adult Iranian man wearing a charcoal long-sleeve shirt and dark trousers, relaxed natural posture, a clean rear three-quarter view with face outside frame. Plain neutral background, soft realistic studio daylight. No accessible resemblance to a real user is assumed. Do not add a name badge, recognizable identity or personal data.
