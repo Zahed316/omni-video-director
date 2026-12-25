@@ -37,3 +37,5 @@ Director selected a fictional young adult Iranian man with balanced build and si
 Director chose energetic, quick, eager body language for the protagonist; contrast with Rosa's calm, lightly playful manner. Preserve natural purposeful gestures, established attire and privacy framing.
 
 Director authorized generation of one v1 rear-three-quarter reference from selected visual direction. Actual still delivered for approval; not yet accepted.
+
+Director approved the v1 visual reference and moved to male Voice Lab. Original design remains private and real-user likeness is not used.

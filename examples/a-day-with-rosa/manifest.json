@@ -2,7 +2,7 @@
   "schema_version": 1,
   "title": "A Day with Rosa",
   "status": "planning",
-  "revision": 23,
+  "revision": 24,
   "profile": {
     "surface": "Google Flow",
     "model": "Omni 1.2 Flash",
@@ -51,7 +51,7 @@
     "assets": {
       "status": "pending",
       "evidence": null,
-      "note": "Director-approved Rosa v4/v7/v9 and T04 Persian playful voice. Male protagonist v1 rear-three-quarter reference generated and awaiting director approval; male Persian voice and location/prop references also pending."
+      "note": "Director-approved Rosa v4/v7/v9 and T04 Persian playful voice; protagonist v1 approved. Next: natural Persian male voice, attach approved protagonist reference and voice, then environment/prop references and boards."
     },
     "storyboard": {
       "status": "pending",
@@ -83,10 +83,10 @@
     {
       "id": "@Protagonist",
       "role": "identity",
-      "description": "Fictional non-identifiable young adult Iranian man, balanced build and simple natural appearance, charcoal long-sleeve shirt and dark trousers; rear, hands or obscured profile only. Energetic, quick and eager body language, with purposeful natural gestures and responsive posture; avoid frantic exaggerated movements. Visual direction selected; v1 reference produced, awaiting director approval.",
-      "status": "generated",
+      "description": "Fictional non-identifiable young adult Iranian man, balanced build and simple natural appearance, charcoal long-sleeve shirt and dark trousers; rear, hands or obscured profile only. Energetic, quick and eager body language, with purposeful natural gestures and responsive posture; avoid frantic exaggerated movements. Visual direction selected; v1 reference produced, director approved.",
+      "status": "approved",
       "version": "v1-rear-three-quarter",
-      "evidence": "Nano Banana 3 Image, 9:16, 1K, Low thinking, x1, displayed 0 credits; original JPEG inspected 756×1344. Single full-body rear three-quarter man with short natural dark hair, charcoal long-sleeve crewneck, dark trousers and shoes, muted studio backdrop. Small sliver of obscured profile visible, no frontal face; motion and shot-level privacy still require validation. Named Protagonist v1 — Rear Three Quarter in private project, delivered privately for director approval.",
+      "evidence": "Nano Banana 3 Image, 9:16, 1K, Low thinking, x1, displayed 0 credits; original JPEG inspected 756×1344. Single full-body rear three-quarter man with short natural dark hair, charcoal long-sleeve crewneck, dark trousers and shoes, muted studio backdrop. Small sliver of obscured profile visible, no frontal face; motion and shot-level privacy still require validation. Named Protagonist v1 — Rear Three Quarter in private project, delivered privately for director approval. Director explicitly approved v1 rear-three-quarter reference after delivery and selected Voice Lab for the male voice; not proof of motion or privacy across generated shots.",
       "image_credit_cost_displayed": 0
     },
     {

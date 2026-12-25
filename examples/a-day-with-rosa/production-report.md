@@ -91,3 +91,5 @@ Director selected energetic, quick and eager body language. Next step: a clean r
 ## Protagonist v1 reference
 Nano Banana 3 Image, 9:16, 1K, Low thinking, x1, displayed 0 credits; original JPEG inspected 756×1344. Single full-body rear three-quarter man with short natural dark hair, charcoal long-sleeve crewneck, dark trousers and shoes, muted studio backdrop. Small sliver of obscured profile visible, no frontal face; motion and shot-level privacy still require validation. Named Protagonist v1 — Rear Three Quarter in private project, delivered privately for director approval.
 No animation, real likeness, or actual voice generated. Native image editor exposed segmentation controls for person, long-sleeve shirt, pants, shoes and hair; observed only, no segment edit attempted. Use for a targeted edit only if required. Original retained privately.
+
+Director accepted protagonist v1 after reviewing the actual image; male Voice Lab next. Actual animation and dialogue not yet tested.

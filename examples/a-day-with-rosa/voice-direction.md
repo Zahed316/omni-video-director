@@ -24,3 +24,6 @@ T04 original MP4: 360×640 H264 24fps for 6.000s, AAC stereo 48 kHz 6.037s. Twel
 
 ## Director acceptance
 Director explicitly approved T04 Persian playful voice after receiving actual clip on 2026-12-25. Voice signature accepted for production: Rosa Persian — Playful; keep v4/v7 neutral character identity and v9 only after praise. Do not equate this with validated exact final two-speaker dialogue or dub lip sync. Next: character design for fictional non-identifiable male protagonist, previously confirmed rear/hands/obscured profile, charcoal shirt; preserve Rosa approvals.
+
+## Male protagonist — separate Voice Lab
+Approved visual v1 and energetic, eager natural body language. Adult male native conversational Iranian Persian; select stable timbre/register and delivery independently. Avoid rushing exact Persian lines or mimicking a real user. Build and verify a separately named Character voice only after style selection; C01 two-speaker audition after storyboard approval. If visible speech/voice assignment fails, propose off-camera male dialogue with the same exact words.
