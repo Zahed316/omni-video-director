@@ -2,7 +2,7 @@
   "schema_version": 1,
   "title": "A Day with Rosa",
   "status": "planning",
-  "revision": 2,
+  "revision": 3,
   "profile": {
     "surface": "Google Flow",
     "model": "Omni Flash 1.2",
@@ -24,8 +24,8 @@
   },
   "stages": {
     "brief": {
-      "status": "approved",
-      "evidence": "User selected concept, length, orb, cinematic realism, Persian dialogue and portrait frame."
+      "status": "in_progress",
+      "evidence": "Previously chosen concept, 60s, 9:16, sphere, cinematic realism and two Persian speakers retained. User requested detailed criterion-by-criterion decisions; brief reopened for creative refinement."
     },
     "profile": {
       "status": "pending",
@@ -34,7 +34,7 @@
     "assets": {
       "status": "pending",
       "evidence": null,
-      "note": "Rosa reference v2 generated pending approval; remaining assets planned. Video profile remains provisional."
+      "note": "Rosa reference v3 generated, awaiting detailed design approval. Remaining assets planned. Video profile remains provisional."
     },
     "storyboard": {
       "status": "pending",
@@ -71,10 +71,10 @@
     {
       "id": "@Rosa",
       "role": "recurring object",
-      "description": "Pearl-white luminous hovering orb with thin violet halo, two dark plum oval eyes, expressive arched brows and small curved mouth; expressive minimalist digital face. No nose, ears, limbs, or text.",
+      "description": "Pearl-white hovering luminous sphere, violet halo, dark plum oval eyes, expressive arched brows, small curved mouth and soft diffused warm rose blush on both cheeks (can intensify on emotion); no nose, ears, limbs, or text.",
       "status": "generated",
-      "version": "v2",
-      "evidence": "Generated and visually inspected Nano Banana 3 still in Flow, 1024x1024. v1 face-free orb retained as superseded; v2 pending user approval.",
+      "version": "v3",
+      "evidence": "Nano Banana 3 image v3 generated and visually inspected at 1024x1024; retains v2 face with soft pink blush. User review pending; v1 and v2 superseded. No video generated.",
       "image_credit_cost_displayed": 0
     },
     {

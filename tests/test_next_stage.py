@@ -11,7 +11,18 @@ spec.loader.exec_module(module)
 
 class TestNextStage(unittest.TestCase):
     def setUp(self):
-        self.m = json.loads((ROOT/"examples"/"a-day-with-rosa"/"manifest.json").read_text(encoding="utf-8"))
+        self.live = json.loads((ROOT/"examples"/"a-day-with-rosa"/"manifest.json").read_text(encoding="utf-8"))
+        self.m = copy.deepcopy(self.live)
+        # Independent baseline: do not make test expectations depend on live production stage.
+        self.m["stages"] = {s:{"status":"approved" if s=="brief" else "pending","evidence":"fixture" if s=="brief" else None} for s in module.STAGES}
+        self.m["profile"]["capabilities_verified"] = False
+        self.m["profile"]["credit_quote"] = None
+        for asset in self.m["assets"]: asset["status"] = "planned"
+        for clip in self.m["clips"]: clip["status"] = "planned"
+
+    def test_live_manifest(self):
+        r=module.inspect(self.live)
+        self.assertTrue(r["ok"],r["errors"])
 
     def test_sample(self):
         r=module.inspect(self.m)

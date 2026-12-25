@@ -47,6 +47,7 @@ The interview format and shortcuts are OVD design choices. This is an independen
 ## Multi-skill production pipeline
 
 - [OVD](ovd/SKILL.md) — creative direction, text-only prompts and 11 dimensions.
+- [OVD Deep Director](ovd-deep-director/SKILL.md) — deliberate, user-led design decisions for character and all eleven dimensions.
 - [Flow Production](flow-production/SKILL.md) — reference assets, storyboard, image/video production and reviewing accepted takes.
 - [Flow Orchestrator](flow-orchestrator/SKILL.md) — staged handoffs, resume, approvals, and next-step routing.
 - [Upstream reference archive](upstream/README.md) — pinned and licensed selected materials from three projects with explicit reconciliation against official documentation.

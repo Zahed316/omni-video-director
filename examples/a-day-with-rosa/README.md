@@ -1,6 +1,6 @@
 # A Day with Rosa — video example
 
-**Status: initial orb reference v2 generated, pending approval. No generated video clip or finished video yet.** This public sample uses a fictional non-identifiable protagonist and an abstract visual representation of a personal assistant. No private accounts, credentials, actual market values or IP addresses.
+**Status: Rosa orb reference v3 generated, with expressive face and blush; detailed direction and reference approval pending. No video generated yet.** This public sample uses a fictional non-identifiable protagonist and an abstract visual representation of a personal assistant. No private accounts, credentials, actual market values or IP addresses.
 
 - Concept: a day with a personal AI assistant, real-world work illustrated by fictionalized UI visuals.
 - Format: vertical 9:16, 60s total, six 10s clips, cinematic realism, natural Persian dialogue, no music/subtitles.

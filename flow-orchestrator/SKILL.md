@@ -9,7 +9,7 @@ Use this skill when the user asks to start or resume an entire video project, au
 
 ## Route by stage, not by guessing
 
-Read the existing project manifest and existing approved outputs first. Load the repository's `ovd/SKILL.md` for creative direction and `flow-production/SKILL.md` for preproduction/production. If installed skills are available, invoke their documented interfaces; otherwise read the files and act on their procedures within this conversation. Do not invent a skill invocation or start a separate worker unless it is available and authorized.
+Read the existing project manifest and existing approved outputs first. If the user requests maximum creative control or criterion-by-criterion questions, load `ovd-deep-director/SKILL.md` instead of the fast interview mode; it extends OVD, not the production authorization. Record the chosen interview mode and resume its unresolved decision. Load the repository's `ovd/SKILL.md` for creative direction and `flow-production/SKILL.md` for preproduction/production. If installed skills are available, invoke their documented interfaces; otherwise read the files and act on their procedures within this conversation. Do not invent a skill invocation or start a separate worker unless it is available and authorized.
 
 | Stage | Owner | Required output | Exit condition |
 |---|---|---|---|
