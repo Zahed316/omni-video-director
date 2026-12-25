@@ -40,3 +40,5 @@ Batch generated (pending actual review): modern cafe v1 with two extracted devic
 Director approved all four delivered batch references. All required master images and voice identities locked. Build visual boards next with location, character and prop identity references; do not generate video until later pilot authorization.
 
 Director reopened protagonist wardrobe alone. Research in [wardrobe notes](wardrobe-research.md). Old charcoal v1 still is historical identity source, not approved for current outfit. New photo-guided rear-three-quarter wardrobe reference v5 accepted; original v1 historical, native Character now v5. T07 voice and all other assets remain approved. Do not attach old charcoal boards to video; recheck only directly affected composition/wardrobe, not blanket rerender.
+
+C01 preflight used one targeted closed-lid derivative of Home Desk v1, standard image quote 0, visually inspected; named Home Desk C01 — Closed Laptop. Original room with open laptop untouched for C02. Native v5 Protagonist/T07 and neutral Rosa/T04 plus closed-lid plate and isolated phone attached to C01 Ingredients. No charcoal boards or separate old open-lid prop attached.

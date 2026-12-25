@@ -2,7 +2,7 @@
   "schema_version": 1,
   "title": "A Day with Rosa",
   "status": "planning",
-  "revision": 47,
+  "revision": 48,
   "profile": {
     "surface": "Google Flow",
     "model": "Omni 1.2 Flash",
@@ -20,10 +20,10 @@
     "prototype_policy": "Director requires lowest supported video settings for first pass: 360p where supported, x1, shortest adequate duration; check displayed quote and preserve ratio/model. Increase quality only after approval. Existing 720p is target final setting, not prototype default.",
     "prototype": {
       "resolution": "360p",
-      "duration_seconds": 6,
+      "duration_seconds": 10,
       "output_count": 1,
-      "displayed_credit_quote": 6,
-      "evidence": "6s 720p quote 18; selecting 360p displayed 6, same Omni Ingredients 9:16 x1. T02 actual original inspected at 360×640, 24fps, 6s. Recheck quote."
+      "displayed_credit_quote": 10,
+      "evidence": "Live final composer selected Omni 1.2 Flash Ingredients 9:16, 360p, 10 Sec, x1, displayed 10 credits before submission. Four ingredients verified. Actual debit unverified."
     }
   },
   "constraints": {
@@ -59,13 +59,14 @@
       "note": "Original v2 boards are planning-only, wardrobe obsolete; use approved clean location plates and v5 native character, not charcoal boards. Check wardrobe and scale at pilot; C06 later full-body silhouette check. No full-grid regeneration by default."
     },
     "audit": {
-      "status": "in_progress",
-      "evidence": null,
-      "note": "Written prompt update and exact-dialogue/refs check after wardrobe; verify current UI Omni / Ingredients / 360p / 10s / 9:16 / x1, both voice bindings, displayed quote, and explicit pilot authorization. C01 closed lid, phone action and 8cm scale one pilot. No new video."
+      "status": "approved",
+      "evidence": "Written preflight verified six prompts, exact 12 Persian utterances, all required references approved, total 60s. Live verified Omni 1.2 Flash Ingredients, 9:16, 360p, 10s x1, displayed 10 credits. Native protagonist v5 with same T07 voice and Rosa Character with two neutral images and Playful voice verified. Four composer ingredients: two native characters, corrected shot-specific home plate, approved isolated phone. Director explicitly authorized one C01 pilot.",
+      "note": "Audit validates settings and reference bindings, not actual output or exact spoken words."
     },
     "pilot": {
-      "status": "pending",
-      "evidence": null
+      "status": "in_progress",
+      "evidence": null,
+      "note": "Director-authorized one C01 preview submitted (10s 360p x1 Omni Ingredients, displayed 10 credits), pending original output review. No subsequent clips authorized."
     },
     "clips": {
       "status": "pending",
@@ -106,7 +107,7 @@
       "status": "approved",
       "version": "v1-balochi-accent",
       "image_credit_cost_displayed": 0,
-      "evidence": "Director authorized one home reference. Nano Banana 3 Image, 9:16, 1K, Low thinking, x1, displayed 0 credits; original JPEG 756×1344 inspected. Named Home Desk v1 — Balochi Accent in private project. Left window and sheer curtain, cream walls, warm sunlight, wooden desk, black office chair, small geometric stitched-style framed accent left beside desk, muted rug, small shelf, blank dark phone and ceramic cup. Space clear on center/right above desk. Laptop is open rather than closed as requested; room layout suitable as candidate but set dressing/prop state control partial. Correct in C01 plate or shot-specific prompt, keep master layout. Actual material/hand stitch authenticity not inferred from generated image. No people, logo or legible private information observed. Original delivered; director acceptance pending. Segmentation controls observed for laptop, smartphone, wall, floor, desk, chair, frame, rug, curtain, shelf, mug; no edit or extraction run. Director explicitly approved v1 room layout and chose cafe design after delivery. Open laptop is part of approved master layout; C01-specific closed state remains planned not approved as an actual isolated still."
+      "evidence": "Director authorized one home reference. Nano Banana 3 Image, 9:16, 1K, Low thinking, x1, displayed 0 credits; original JPEG 756×1344 inspected. Named Home Desk v1 — Balochi Accent in private project. Left window and sheer curtain, cream walls, warm sunlight, wooden desk, black office chair, small geometric stitched-style framed accent left beside desk, muted rug, small shelf, blank dark phone and ceramic cup. Space clear on center/right above desk. Laptop is open rather than closed as requested; room layout suitable as candidate but set dressing/prop state control partial. Correct in C01 plate or shot-specific prompt, keep master layout. Actual material/hand stitch authenticity not inferred from generated image. No people, logo or legible private information observed. Original delivered; director acceptance pending. Segmentation controls observed for laptop, smartphone, wall, floor, desk, chair, frame, rug, curtain, shelf, mug; no edit or extraction run. Director explicitly approved v1 room layout and chose cafe design after delivery. Open laptop is part of approved master layout; C01-specific closed state remains planned not approved as an actual isolated still. For C01, created one shot-specific closed-lid location still from approved home master in Nano Banana 3 Image 9:16 1K Low x1 at displayed 0 credits; visual review shows same room anchors and phone/mug with laptop flat closed. Named Home Desk C01 — Closed Laptop in private project, used only in C01; original approved open-lid master preserved for C02. No separate wardrobe/stale boards attached."
     },
     {
       "id": "@Phone",

@@ -170,3 +170,7 @@ Four wardrobe still attempts v2–v5, 1K Low x1 standard image composer displaye
 - Shot - 📐 side
 - Rosa v8 — Praise Blush (duplicate)
 Source provenance in wardrobe-research.md. All current masters approved; previous composition boards approved for visual planning only, old clothing excluded from video refs. Live audit and new explicit pilot authorization pending.
+
+## C01 pilot submission
+Director authorized exactly one C01 pilot. Preflight: shot-specific clean home derivative closed lid verified (same window, frame, desk, chair, mug, phone; source open-lid master retained). Standard image quote 0. Actual native Character protagonist v5/T07 and Rosa v4/v7/T04 Playful; four visible attached references (two Character, closed-lid home, isolated phone). Omni 1.2 Flash Ingredients, 9:16, 360p, 10 Sec, x1, final UI quote 10 credits. Submitted once and observed rendering. No claim of actual debit or completed clip until output reviewed.
+Exact spoken line order: protagonist «رُزا، امروز از کجا شروع کنیم؟», then Rosa «هر کاری داری، بسپار به من.» Target timings 0–2 setup, 2–5 male line, 5–8 female reply, 8–10 neutral smile. Preserve drawn 8cm body width near phone, closed laptop, ivory wardrobe, native voices, no generated captions/music. Review actual original before acceptance.
