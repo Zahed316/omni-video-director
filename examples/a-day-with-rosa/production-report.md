@@ -82,3 +82,6 @@ T04 original MP4: 360×640 H264 24fps for 6.000s, AAC stereo 48 kHz 6.037s. Twel
 
 ## T04 director acceptance
 Director explicitly approved T04 Persian playful voice after receiving actual clip on 2026-12-25. Voice signature accepted for production: Rosa Persian — Playful; keep v4/v7 neutral character identity and v9 only after praise. Do not equate this with validated exact final two-speaker dialogue or dub lip sync. Next: character design for fictional non-identifiable male protagonist, previously confirmed rear/hands/obscured profile, charcoal shirt; preserve Rosa approvals.
+
+## Protagonist visual direction
+Director chose fictional young adult Iranian man, balanced build, natural simple appearance. Preserve charcoal shirt, dark trousers and non-identifiable angle. Actual reference still and Persian voice pending. C01 is the intended first low-cost two-speaker production pilot after both characters and storyboard are approved; confirm both voice bindings, 360p/10s/x1 quote and exact Persian speech before any batch. If binding fails, propose off-camera male dialogue rather than repeating identical costly takes.

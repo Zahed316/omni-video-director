@@ -4,7 +4,7 @@ Date: 2026-12-25. Detailed OVD interview approved; character-only revision 9 ref
 
 | OVD dimension | Approved direction |
 |---|---|
-| 1. Subject | Rosa (pronounced رُزا) is an 8cm floating glossy white softly six-lobed 3D Dot-like mascot with stable violet halo, two simple dark plum oval eyes at approved close spacing, subtle dynamic brows and a mouth nearly absent at rest, appearing for speech/smiles. Kind, warm, intelligent, calm. Pink cheek glow only when praised by the protagonist. Use approved v4 neutral front, a separately approved alternate view when available, and separately approved praise state, not the superseded sphere references. Protagonist shown from rear, hands or obscured profile; no identifiable face. |
+| 1. Subject | Rosa (pronounced رُزا) is an 8cm floating glossy white softly six-lobed 3D Dot-like mascot with stable violet halo, two simple dark plum oval eyes at approved close spacing, subtle dynamic brows and a mouth nearly absent at rest, appearing for speech/smiles. Kind, warm, intelligent, calm. Pink cheek glow only when praised by the protagonist. Use approved v4 neutral front, v7 neutral alternate and v9 separate praise state, not the superseded sphere references. Protagonist shown from rear, hands or obscured profile; no identifiable face. |
 | 2. Action | Rosa hovers near phone/laptop and looks toward its screen; small expressive reactions; protagonist demonstrates concrete tasks. |
 | 3. Scene | Home at sunrise/morning, cafe at noon and afternoon, evening street walk at blue hour. |
 | 4. Framing | Predominant over-the-shoulder behind the protagonist, both Rosa's face and relevant device visible. |
@@ -12,7 +12,7 @@ Date: 2026-12-25. Detailed OVD interview approved; character-only revision 9 ref
 | 6. Lens/focus | Smooth rack focus between device and Rosa; preserve readability. |
 | 7. Aesthetic | Photorealistic cinematic, warm home/cafe light and soft blue dusk; fixed violet halo. |
 | 8. Timing | 6 × 10s = 60s vertical 9:16; approximate 0–2s setting, 2–8s dialogue, 8–10s response. |
-| 9. Audio | Light, cheerful, subtly playful adult feminine Persian Rosa voice and natural Persian male protagonist. Preserve exact Persian mouth movements and pauses for optional same-language dub. Voice Lab owns baseline and performance; actual voice approval pending. Retain ambience/effects and no music. |
+| 9. Audio | Light, cheerful, subtly playful adult feminine Persian Rosa voice and natural Persian male protagonist. Preserve exact Persian mouth movements and pauses for optional same-language dub. Voice Lab owns baseline and performance; Rosa voice approved T04; male voice pending. Retain ambience/effects and no music. |
 | 10. Editing | Preserve voice continuity with planned Ingredients mode; intentional match cut between C03–C04, no exact pixel matching. Verify actual provider support and price. |
 | 11. Exclusions/text | No private details and no generated readable account UI; Persian subtitles and short capability labels added in post. No extra features or unwanted speech. |
 
@@ -30,3 +30,6 @@ Director approved the vivid v9 expression; only apply after praise. English voic
 Director explicitly reverted English-first to Persian generation for Persian mouth timing with optional same-language dubbing, and approved voice style: adult feminine, light, cheerful, subtle playfulness, not childish. Preserve previous English drafts and T03 as history only. Exact original Persian speech reinstated; no other story or visual changes. Native Character info updated; separate new custom Persian voice Rosa Persian — Playful saved from Despina and attached; original calm Persian and English voices retained. T04 360p/6s/9:16 Ingredients x1 at displayed 6 credits, fixed front, same Persian sample to compare with prior T01; pending actual review.
 
 Director accepted T04 Persian voice. Continue to protagonist; keep Rosa's approved visual/voice signature.
+
+## Protagonist visual direction
+Director selected a fictional young adult Iranian man with balanced build and simple, natural appearance; preserve previously approved charcoal shirt, dark trousers and non-identifiable framing. Actual reference and male Persian voice not yet approved.
