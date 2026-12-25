@@ -187,3 +187,6 @@ The director listened and approved both voices and dialogue. Requested only a sm
 
 ## P03 size-only edit and batch review
 [Actual result](pilot-review-P03.md): scale unchanged and unwanted blush introduced. Prefer P02 with original P01 audio and no ring. Director requests all decisions consolidated and one complete draft review. Batch production selection pending; no further paid edit authorized.
+
+## Combined R01 draft delivered
+Director authorized all five remaining clips and one joint review. Five 360p/10s originals created at displayed 10 credits each (50 aggregate; debit unverified), combined with P02. Full 60s draft decoded; Persian titles/subtitles in post with approximate timestamps. See [R01 review](batch-review-R01.md); character scale remains oversized in most scenes, C03–C04 cut imperfect, C06 praise blush observed. All six awaiting director feedback; no final quality escalation or publication.
