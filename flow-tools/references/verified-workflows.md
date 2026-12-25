@@ -14,3 +14,8 @@ For a reference with surrounding private content, minimally crop/redact the subj
 
 ## Budget and two-pass production
 Before each authorized video test, verify selected model, mode, ratio, resolution, duration, count and actual displayed quote. Use Omni 360p, x1, shortest adequate duration as first-pass default; for dialogue/timing test use full required duration. Do not sacrifice required references or switch model simply to reduce cost. Verify actual content at 360p; after director approves content, increase quality for final generation/upscale where supported and explicitly authorized. Store prototype and final quality separately. Check total cost and remaining balance; no repeated expensive attempts without a new reason. A 6-second 720p test was initiated before director's lower-quality policy and must not be used as precedent.
+
+Live quote and default verified: unchanged Omni Ingredients, vertical, x1, duration 6s, changing only resolution from 720p to 360p changed displayed quote from 18 to 6 credits. Left 360p selected. No low-resolution media render claim.
+
+## Motion pilot evidence
+A 6s vertical test using attached native Character produced a valid 720×1280 24fps video with AAC audio; at ~1.5s the character turned convincingly, but by ~2.5s it faced the camera again, contrary to requested angle hold. Character remained recognizable and cheeks unblushed. Audio non-silence measured around 3.52–5.50s, exact words and voice not independently listened/transcribed. Partial result; test a held side pose or shorter single-action low-resolution motion before accepting any final sequence. Do not equate Character binding with guaranteed identity or instruction adherence.

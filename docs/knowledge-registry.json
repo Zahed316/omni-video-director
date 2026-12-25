@@ -276,12 +276,33 @@
       "id": "flow-lowres-prototype",
       "kind": "director-policy",
       "owner": "flow-production",
-      "status": "observed",
-      "eligible_scope": null,
+      "status": "verified",
+      "eligible_scope": "Select 360p/one output/shortest adequate duration for first video preview on Omni; estimate from current visible quote; final quality requires director approval.",
       "source": "https://support.google.com/flow/answer/16352836",
       "checked_on": "2026-12-25",
-      "test": null,
-      "limitations": "User explicitly requires lowest supported video quality (360p observed available), x1, shortest adequate duration first. Actual 360p render/quote not yet tested on current project. Follow policy and verify quote at execution; approved final target can remain 720p."
+      "test": {
+        "procedure": "In Omni Ingredients x1 at 9:16 and 6s, compare 720p quote and select 360p.",
+        "expected": "360p selectable and lower quote; no rendering merely to test price.",
+        "actual": "720p quote 18 credits; setting 360p changed visible quote to 6 credits, with same 6 seconds, 9:16 and x1. Left 360p selected.",
+        "result": "pass"
+      },
+      "limitations": "Settings and quoted cost verified only; 360p visual or audio quality not tested. Recheck actual quote for each run. Director policy is binding independently of technical verification."
+    },
+    {
+      "id": "flow-character-motion-pilot",
+      "kind": "workflow",
+      "owner": "flow-production",
+      "status": "tested",
+      "eligible_scope": null,
+      "source": "examples/a-day-with-rosa/production-report.md",
+      "checked_on": "2026-12-25",
+      "test": {
+        "procedure": "Attach private two-view test Character with provisional voice in Omni 1.2 Flash Ingredients, 9:16, 720p, 6s x1. Prompt continuous hover, front→3/4 then hold facing angle during one defined Persian line. Decode original MP4 and inspect six evenly spaced frames; measure audio track/timing.",
+        "expected": "Stable identity, neutral cheeks, solid rotation and hold angle through speech, exact Persian line and assigned voice.",
+        "actual": "720×1280 H264 24fps, video duration 6s, AAC stereo 48kHz. Strong oblique rotation seen at ~1.5s, then returns front by ~2.5s and speaks facing forward; identity and neutral cheeks retained. Audio non-silent roughly 3.52–5.50s with pause. Exact speech, voice identity and music absence not independently heard. Displayed quote 18 and account balance dropped 18 across interval.",
+        "result": "partial"
+      },
+      "limitations": "Not a final approved clip. 720p run preceded director's 360p-first policy. No actual 360p video test yet. Simplify motion+speaking prompts or test held pose independently; don't automatically rerender."
     }
   ]
 }

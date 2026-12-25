@@ -2,7 +2,7 @@
   "schema_version": 1,
   "title": "A Day with Rosa",
   "status": "planning",
-  "revision": 11,
+  "revision": 12,
   "profile": {
     "surface": "Google Flow",
     "model": "Omni 1.2 Flash",
@@ -17,7 +17,14 @@
     "credit_quote": 30,
     "mode_policy": "Ingredients selected; 9:16, 720p, 10s, x1 verified in current UI. Voice picker is present; simultaneous reference capacity, speaker assignment and actual Persian speech remain untested. C03→C04 intentional match cut. Recheck before rendering.",
     "credit_quote_basis": "30 Flow credits per one 10s vertical 720p Ingredients output; 180 credits for six first attempts, excluding retakes. Observed in UI 2026-12-25; actual charges unverified; recheck before every render.",
-    "prototype_policy": "Director requires lowest supported video settings for first pass: 360p where supported, x1, shortest adequate duration; check displayed quote and preserve ratio/model. Increase quality only after approval. Existing 720p is target final setting, not prototype default."
+    "prototype_policy": "Director requires lowest supported video settings for first pass: 360p where supported, x1, shortest adequate duration; check displayed quote and preserve ratio/model. Increase quality only after approval. Existing 720p is target final setting, not prototype default.",
+    "prototype": {
+      "resolution": "360p",
+      "duration_seconds": 6,
+      "output_count": 1,
+      "displayed_credit_quote": 6,
+      "evidence": "6s 720p quote 18; selecting 360p displayed 6, same Omni Ingredients 9:16 x1. Left 360p selected. Not yet rendered at that quality; actual test setting may vary."
+    }
   },
   "constraints": {
     "language": "fa",
@@ -421,5 +428,21 @@
   "director_decisions": "director-decisions.md",
   "storyboard_plan": "storyboard.md",
   "prompt_package": "video-prompts.md",
-  "character_spec": "character-rosa.md"
+  "character_spec": "character-rosa.md",
+  "experimental_tests": [
+    {
+      "id": "T01-character-rotation-voice",
+      "status": "partial",
+      "model": "Omni 1.2 Flash",
+      "resolution": "720p",
+      "seconds": 6,
+      "aspect_ratio": "9:16",
+      "mode": "Ingredients",
+      "credits_displayed": 18,
+      "credit_balance_change_observed": -18,
+      "visual": "Identity and white cheeks retained, oblique turn at ~1.5s but returns front before speech, failed hold angle.",
+      "audio": "Stereo AAC, non-silence ~3.52–5.50s, exact Persian speech/voice not verified by independent listening.",
+      "evidence": "Original MP4 decoded, 720x1280 H264 @24fps, 6s video track, audio track ~6.037s. Private test media delivered. No production clip accepted."
+    }
+  ]
 }

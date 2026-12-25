@@ -41,3 +41,6 @@ Input: approved v4 neutral front. Flow Tools > Shot Explorer > Pro (UI states le
 
 ## Native Character test
 A private native Character was created with v4 Portrait, v6 candidate Body, approved identity description and provisional Despina custom voice with Iranian Persian sample/performance. This is a technical test, not visual or voice approval. Both references and voice were visibly attached; Ingredients picker accepted the character. Voice preview/actual Persian fidelity and animated body consistency require review of actual media.
+
+## Motion test T01
+Generated a short private 6-second exploratory character clip before the low-quality policy. Compared actual frame samples: strong turn, recognizable identity and neutral cheeks; failed instruction to stay in turned pose while speaking, returned to front. Audio signal measured in expected interval; semantic Persian fidelity still requires listening/transcription. No acceptance. Use 360p for subsequent approval-gated tests; actual settings quote verified.
