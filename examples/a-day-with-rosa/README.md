@@ -1,6 +1,6 @@
 # A Day with Rosa — video example
 
-**Status: detailed 11-dimension brief approved; written storyboard and prompt package prepared.** Historical Nano Banana 3 sphere images v2/v3 are superseded by the director-selected Dot-like character silhouette. New reference generation and visual approval pending. [Current character spec](character-rosa.md). No generated video yet.
+**Status: detailed 11-dimension brief approved; written storyboard and prompt package prepared.** Historical Nano Banana 3 sphere images v2/v3 are superseded by the director-selected Dot-like character silhouette. New neutral front v4 has been generated and inspected; visual approval and 3/4/praise views pending. [Current character spec](character-rosa.md). No generated video yet.
 
 - [Approved director decisions](director-decisions.md)
 - [Staged manifest](manifest.json)

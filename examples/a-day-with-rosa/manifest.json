@@ -2,7 +2,7 @@
   "schema_version": 1,
   "title": "A Day with Rosa",
   "status": "planning",
-  "revision": 7,
+  "revision": 8,
   "profile": {
     "surface": "Google Flow",
     "model": "Omni 1.2 Flash",
@@ -40,7 +40,7 @@
     "assets": {
       "status": "pending",
       "evidence": null,
-      "note": "Character Lab reopened identity. New Dot-like form and face selected; previous spherical image drafts superseded. Current neutral/praise references and other assets still pending. No new generation. User confirmed authentic-looking 3D rotation. Plan two neutral front and three-quarter views for reusable Flow Character, with praise state separate; voice and exact rendering still need review."
+      "note": "v4 neutral front generated and inspected; eye spacing differs from selected target (approx. 20% vs 32%). Await director decision before using as approved master. Three-quarter, praise reference, other assets and voice pending."
     },
     "storyboard": {
       "status": "pending",
@@ -79,9 +79,10 @@
       "id": "@Rosa",
       "role": "recurring object",
       "description": "Dot-inspired compact white blossie form, exact reference silhouette with softly rounded flower-like lobes and gentle cinematic depth/light; approximately 8 cm across, floating, restrained violet halo. Two simple dark plum vertical oval eyes, target height 15% of body width, center spacing 32%; gaze through eye direction and gentle body rotation, no separate pupils. Subtle brows become more apparent with emotion; small mouth appears only for speech or smiling, nearly invisible at rest. No nose, ears, limbs or accessories. Distinct rose-pink glow on both cheeks ONLY upon protagonist praise; otherwise neutral white cheeks. Volumetric 3D form, rotating naturally as one solid body; preserve silhouette, lobes and feature attachment at every angle.",
-      "status": "planned",
-      "version": "v4-neutral (planned)",
-      "evidence": "Earlier v2 and v3 spherical drafts generated, now superseded by director's explicit Dot-like silhouette. Current v4 neutral design not generated or approved visually."
+      "status": "generated",
+      "version": "v4-neutral-front",
+      "evidence": "Nano Banana 3 front neutral reference generated from an authorized minimal avatar reference, inspected and downloaded as 1024×1024 JPEG. Recognizable six-lobed volumetric shape, white glossy body, subtle violet halo, simple dark oval eyes, faint brows and mouth, no blush. Eye height approx. 15% of body width; center spacing approx. 20% (target 32%). Director visual approval/spacing decision pending; three-quarter reference not generated.",
+      "image_credit_cost_displayed": 0
     },
     {
       "id": "@HomeDesk",

@@ -27,3 +27,6 @@ Exact duration and recovery behavior remain optional refinements. Keep silhouett
 
 ## Flow character creation handoff
 Prepare neutral front and three-quarter images of the same approved shape with white cheeks, then create the reusable Character (name, description, selected voice and those neutral views). Keep pink cheeks a separate praise-triggered expression, not a persistent identity reference. Confirm actual visibility and voice before generation. The 3D rotation range is a directing choice and has not been specified numerically.
+
+## v4 neutral front reference — actual result
+Generated and reviewed 2026-12-25 with Nano Banana 3, 1:1, 1K, one output, from an explicitly rights-cleared subject-only crop. The source and generated file remain private. Visual observations: recognizable six rounded lobes, single white glossy solid body, subtle violet rim, two simple dark oval eyes, faint eyebrows and barely visible closed mouth, neutral cheeks. Approximate front-view eye height is 15% of body width; center-to-center spacing is 20%, not the selected design target of 32%. The latter is closer to the supplied avatar. Do not silently change the target; director to choose whether to retain observed spacing or revise. No three-quarter/praise image or actual video generated yet.

@@ -224,6 +224,22 @@
       "checked_on": "2026-12-25",
       "test": null,
       "limitations": "Proposed neutral front + 3/4 visual references and separate conditional blush. Actual multi-angle and facial-state consistency untested."
+    },
+    {
+      "id": "reference-quantitative-proportions",
+      "kind": "workflow",
+      "owner": "ovd-character-lab",
+      "status": "tested",
+      "eligible_scope": null,
+      "source": "examples/a-day-with-rosa/character-rosa.md",
+      "checked_on": "2026-12-25",
+      "test": {
+        "procedure": "Generate one neutral front image from a minimal authorized source with explicit eye height 15% and center spacing 32%. Inspect actual original still.",
+        "expected": "Recognizable lobed form, neutral face and selected proportions.",
+        "actual": "Form and neutral expression retained, approximate eye height 15%, center spacing 20% (not 32%).",
+        "result": "partial"
+      },
+      "limitations": "One image; do not treat numeric instructions as guarantees. Ask director before retaining a visible deviation; do not automatically rerender."
     }
   ]
 }

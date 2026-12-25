@@ -1,6 +1,6 @@
 # Production report — A Day with Rosa
 
-**Current status:** creative design and video production profile verified; written storyboard and video prompt package prepared. No clip has been rendered. Historical sphere images v2/v3 were generated and reviewed; the director has changed the form to Dot-like Blossie. New master assets remain pending.
+**Current status:** creative design and video production profile verified; written storyboard and video prompt package prepared. No clip has been rendered. Historical sphere images v2/v3 were generated and reviewed; the director has changed the form to Dot-like Blossie. New neutral frontal v4 generated and visually inspected; eye spacing decision and visual approval pending.
 
 ## Approved creative result
 - 60 seconds, 9:16, six ten-second clips; home → cafe → evening walk.
@@ -15,16 +15,16 @@
 |---|---|
 | Detailed brief | Approved |
 | Profile | Verified: Omni 1.2 Flash, Ingredients, 9:16, 720p, 10s, x1; 30 credits per clip |
-| Assets | Previous spherical references superseded; new neutral/praise references pending |
+| Assets | New neutral front v4 generated, approval pending; other views and praise state pending |
 | Boards | Written drafts need character identity refresh; no visual boards rendered or approved |
 | Pilot / clips | No video generated |
 | Assembly / public release | Pending |
 
 ## Costs and provenance
-Three successful reference still generations/edits in Google Flow via Nano Banana 3, at 1K. Each displayed 0 Flow credits. Actual monetary debit and remaining image quota were not independently verified. Video generation has not started. The displayed quote for one 10-second clip is 30 credits; six first attempts would be 180 credits before retakes. The voice picker is available; actual speaker assignment and Persian pronunciation remain untested. No private login details, personal images or sensitive project account identifiers are retained in this public sample.
+Four successful reference still generations/edits in Google Flow via Nano Banana 3, at 1K. Each displayed 0 Flow credits. Actual monetary debit and remaining image quota were not independently verified. Video generation has not started. The displayed quote for one 10-second clip is 30 credits; six first attempts would be 180 credits before retakes. The voice picker is available; actual speaker assignment and Persian pronunciation remain untested. No private login details, personal images or sensitive project account identifiers are retained in this public sample.
 
 ## Next
-Complete chosen Character Lab refinements and generate/review new neutral/praise references, then ask which selected reference/scene direction to refine or create. Build approved storyboard stills in small batches, test one authorized pilot after checking displayed credit cost, review voice/identity/continuity, and only then produce remaining clips. User may independently revisit a character or story branch without restarting every dimension.
+Approve v4 front or amend eye spacing; then derive a neutral 3/4 view and separate praise reference, then ask which selected reference/scene direction to refine or create. Build approved storyboard stills in small batches, test one authorized pilot after checking displayed credit cost, review voice/identity/continuity, and only then produce remaining clips. User may independently revisit a character or story branch without restarting every dimension.
 
 ## Independent director's review — proposals (not approved changes)
 - On a small vertical phone display an 8 cm mascot may become too small to read. In the first board/pilot, review facial expression, device context and subtitle safe area at phone size; preserve the approved physical scale through composition rather than enlargement.
@@ -35,3 +35,6 @@ Complete chosen Character Lab refinements and generate/review new neutral/praise
 - Character editor accepts a description and image upload/project reference; create reusable Rosa after the two neutral multi-angle references and voice are reviewed. Director confirmed that her body rotates and appears volumetric/3D. A 3D appearance is not an editable 3D asset.
 - Custom private **OVD Shot Inspector** built and reopened successfully in Flow; text-only Persian RTL interface, all 11 criteria, continuity fields, readiness summary, exact-dialogue prompt and JSON preview, manual quote arithmetic. Tested built-in fictional sample: 9 confirmed + 2 optional criteria, 24 × 2 = 48 displayed correctly, both exact Persian lines and half spaces preserved in prompt/JSON, sample persisted on reopening. No media output or publishing. Not a complete code/security audit; test exports and advanced validation as needed.
 - Character X-Ray template opened and copied to My Tools; not run. See [Flow feature map](flow-feature-map.md) for when to use the other observed tools and caveats.
+
+## v4 reference result (inspection, not approval)
+Nano Banana 3 produced one 1024×1024 neutral front image; uploaded reference was a subject-only crop with explicit source-rights confirmation. Closely matched the selected silhouette and neutral expression. Actual approximate eye height 15% and center spacing 20% of body width vs target 32%. This is a partial match: ask director whether to preserve the source-faithful spacing or refine it. No three-quarter or praise image generated in this step.
