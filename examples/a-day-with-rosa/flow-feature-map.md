@@ -1,0 +1,32 @@
+# Flow feature map and OVD integration
+
+Observed in the project's web UI 2026-12-25. Availability, model versions and credits can change; recheck before running. Only use tools that solve a production need.
+
+| Feature | Use in this project | Status |
+|---|---|---|
+| Characters | Reusable character description, neutral front and 3/4 reference images, named voice. Keep praise blush separate; first make and review both neutral views. | New Character form inspected; no character generated yet. |
+| Character X-Ray | Targeted optional critique and prompt refinement; compare suggestions with director-approved traits. | Template opened; private copy visible in My Tools; not run. Older model banner and potential credit warning observed. |
+| Shot Explorer | Explore alternate views and camera angles for an approved scene. | Template listed; not tested. |
+| Scene Explorer | Establish consistent locations and related environment views. | Listed; not tested. |
+| Storyboard Studio / Story Sketch | Visualize written boards after identity and scene references approved. Do not let auto-generated suggestions replace exact approved dialogue or story. | Listed; not tested. |
+| Grid Architect | Extract individual frames from a review storyboard grid. | Listed; not tested. |
+| Prompt Tree / Style Writer | Branch selective edits, or turn visual reference into style prompt. OVD's repo remains decision source. | Listed; not tested. |
+| 3D Model Visualizer | Guide image generation using an actual 3D model if one is available. Does not itself establish that Flow produces an editable mesh. | Experimental template listed; not tested. |
+| Image Extract / Mask Magic / Image Editor | Isolate elements or repair selected regions without redoing the whole image. | Listed; not tested. |
+| Stringout Creator / Scenebuilder | Arrange and trim accepted video clips. Prefer existing scene editor unless another tool solves a concrete issue. | Template listed; no clips yet. |
+| Type Overlays | Potential titles; test Persian RTL rendering before using. Captions added in post. | Listed; not tested. |
+| Flow Agent | Project-scoped instructions, brainstorming, safe asset preparation; leave generation confirmation on; never authorize broad paid batch operations. | Available per docs and project UI. |
+| OVD Shot Inspector | Private text-only mini-app for reviewing and exporting all 11 criteria, exact Persian dialogue, mechanical readiness and manual cost estimates. | Created and verified reopened; tested sample, local arithmetic, exact lines, JSON preview and persistence. No media generation. |
+
+## OVD Shot Inspector v1 builder requirements
+Persian RTL and optional English labels; all 11 shot criteria with states; shot duration, mode, aspect ratio, manual credit quote × output count; character identity + start/end states; exact Persian speaker lines; mechanical missing-essential summary; copyable editable English section labels and JSON export; sample; confirm reset. No automated media, external network requests, uploads or sharing in the requested design. The tool is supplementary, not a model-quality or approval certificate. No public private project link is retained here.
+
+Observed sample check: 9 confirmed, 2 optional, no missing essentials, manual quote 24 × 2 = 48, both exact Persian lines reproduced including half-spaces, JSON preview displayed the same values; app/sample reopened after Done. Clipboard/download, code-level network guarantees and failure-mode tests remain unverified.
+
+## Official documentation
+- Characters and collections: https://support.google.com/flow/answer/16935308
+- Tools: https://support.google.com/flow/answer/17104535
+- Agent: https://support.google.com/flow/answer/17093911
+- Video editing and Scenebuilder: https://support.google.com/flow/answer/16935718
+
+Tools create queries have separate quota; UI stated creation currently costs no credits. Generating media through Tools or Agent may spend credits: inspect each actual operation and obtain approval first.

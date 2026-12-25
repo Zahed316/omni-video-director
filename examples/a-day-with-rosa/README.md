@@ -15,3 +15,5 @@ From repository root: `python scripts/next_stage.py examples/a-day-with-rosa/man
 
 - [Production report](production-report.md): current human-readable status.
 - [Production event log](production-log.jsonl): chronological decision/asset history; timestamps unknown when not verified.
+
+- [Flow feature map and custom OVD Shot Inspector](flow-feature-map.md): observed native tools, tested text-only inspector and next steps.

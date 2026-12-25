@@ -2,7 +2,7 @@
   "schema_version": 1,
   "title": "A Day with Rosa",
   "status": "planning",
-  "revision": 6,
+  "revision": 7,
   "profile": {
     "surface": "Google Flow",
     "model": "Omni 1.2 Flash",
@@ -40,7 +40,7 @@
     "assets": {
       "status": "pending",
       "evidence": null,
-      "note": "Character Lab reopened identity. New Dot-like form and face selected; previous spherical image drafts superseded. Current neutral/praise references and other assets still pending. No new generation."
+      "note": "Character Lab reopened identity. New Dot-like form and face selected; previous spherical image drafts superseded. Current neutral/praise references and other assets still pending. No new generation. User confirmed authentic-looking 3D rotation. Plan two neutral front and three-quarter views for reusable Flow Character, with praise state separate; voice and exact rendering still need review."
     },
     "storyboard": {
       "status": "pending",
@@ -78,7 +78,7 @@
     {
       "id": "@Rosa",
       "role": "recurring object",
-      "description": "Dot-inspired compact white blossie form, exact reference silhouette with softly rounded flower-like lobes and gentle cinematic depth/light; approximately 8 cm across, floating, restrained violet halo. Two simple dark plum vertical oval eyes, target height 15% of body width, center spacing 32%; gaze through eye direction and gentle body rotation, no separate pupils. Subtle brows become more apparent with emotion; small mouth appears only for speech or smiling, nearly invisible at rest. No nose, ears, limbs or accessories. Distinct rose-pink glow on both cheeks ONLY upon protagonist praise; otherwise neutral white cheeks.",
+      "description": "Dot-inspired compact white blossie form, exact reference silhouette with softly rounded flower-like lobes and gentle cinematic depth/light; approximately 8 cm across, floating, restrained violet halo. Two simple dark plum vertical oval eyes, target height 15% of body width, center spacing 32%; gaze through eye direction and gentle body rotation, no separate pupils. Subtle brows become more apparent with emotion; small mouth appears only for speech or smiling, nearly invisible at rest. No nose, ears, limbs or accessories. Distinct rose-pink glow on both cheeks ONLY upon protagonist praise; otherwise neutral white cheeks. Volumetric 3D form, rotating naturally as one solid body; preserve silhouette, lobes and feature attachment at every angle.",
       "status": "planned",
       "version": "v4-neutral (planned)",
       "evidence": "Earlier v2 and v3 spherical drafts generated, now superseded by director's explicit Dot-like silhouette. Current v4 neutral design not generated or approved visually."
