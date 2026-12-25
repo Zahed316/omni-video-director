@@ -110,3 +110,5 @@ Director requested slightly deeper, more natural voice after T06. Chose Algieba 
 Director selected T07 male voice as final reference after audition. Both lead character identities and voice signatures are approved, but no production clip or integrated dialogue has been approved. Next: location/prop reference design and storyboard.
 
 Home design identity selected: modest, realistic, warm wooden desk with restrained Balochi detail. Actual environment reference not yet generated.
+
+Home accent selected: one small framed Balochi needlework panel. Source-informed styling and shared master rule documented in asset plan; actual image not yet generated or validated.
