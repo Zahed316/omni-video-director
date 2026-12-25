@@ -63,3 +63,5 @@ Director approved home v1 room layout and moved to cafe design; preserve fixed h
 
 ## Cafe location style
 Director chose traditional Balochi architecture and details, rather than modern local or industrial styling. Specific material and seating layout await the director's next choice; maintain the previously agreed continuity anchors.
+
+Director corrected cafe style: make it more modern, with only a palm tree in the courtyard. This supersedes traditional Balochi architecture/decor; maintain warm natural daylight and continuity anchors. Proposed simple modern room and large window facing courtyard; generation pending authorization.
