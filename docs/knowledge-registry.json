@@ -319,6 +319,38 @@
         "result": "partial"
       },
       "limitations": "Only one test; visual angle and shape approximate, not verified physical geometry; generated audio despite silence constraint. Gate alternate view on director review, do not treat as calibrated 3D. Director liked visual T02 result; use smoother rear design in next still. Technical partial status remains."
+    },
+    {
+      "id": "flow-saved-video-frame",
+      "kind": "provider-capability",
+      "owner": "flow-production",
+      "status": "verified",
+      "eligible_scope": "Extract one selected frame from an existing Flow video and reuse it as a separate image ingredient in that project; verify toast, image and actual history attachment.",
+      "source": "examples/a-day-with-rosa/production-report.md",
+      "checked_on": "2026-12-25",
+      "test": {
+        "procedure": "Open existing approved T02 video; click timeline at displayed 00:01:16; hover preview and Save frame; return to project, verify saved frame tile and add as image ingredient; add master v4; generate one square 1K still.",
+        "expected": "Saved frame visible in project and selectable as image; new image has both ingredients in history.",
+        "actual": "Frame saved toast, named saved frame tile, two ingredient chips in output's history, original 1024×1024 JPEG downloaded.",
+        "result": "pass"
+      },
+      "limitations": "Verified only one frame of an existing video and one image recipe; not automatic frame extraction, upscaling or exact geometry guarantee. Separate generation quote 0; actual debit not verified."
+    },
+    {
+      "id": "flow-frame-guided-character-still",
+      "kind": "workflow",
+      "owner": "ovd-character-lab",
+      "status": "tested",
+      "eligible_scope": null,
+      "source": "examples/a-day-with-rosa/character-rosa.md",
+      "checked_on": "2026-12-25",
+      "test": {
+        "procedure": "Use the native saved frame from director-approved T02 as angle/depth reference and master v4 as identity; explicitly assign both roles; one Nano Banana 3 square 1K generation.",
+        "expected": "Same identity with smoother side shape and actual frame's angle; neutral cheeks; no extra rear bump.",
+        "actual": "v7 square still visibly oblique with smoother contour, retained dark eyes, subtle halo, white cheeks; angle less turned than source frame. No full rear visible, exact topology unverified.",
+        "result": "partial"
+      },
+      "limitations": "Generated new image, not lossless upscale or measured matching; director approval required."
     }
   ]
 }
