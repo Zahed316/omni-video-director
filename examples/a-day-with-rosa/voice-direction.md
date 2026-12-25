@@ -29,3 +29,5 @@ Director explicitly approved T04 Persian playful voice after receiving actual cl
 Approved visual v1 and energetic, eager natural body language. Adult male native conversational Iranian Persian; select stable timbre/register and delivery independently. Avoid rushing exact Persian lines or mimicking a real user. Build and verify a separately named Character voice only after style selection; C01 two-speaker audition after storyboard approval. If visible speech/voice assignment fails, propose off-camera male dialogue with the same exact words.
 
 Selected male voice identity: young adult masculine, mid-range pitch, warm timbre, friendly and energetic; native conversational Iranian Persian. This is a design choice, not a saved or auditioned voice.
+
+Selected male performance: high excitement, short natural pauses and noticeable melody/pitch variation; warm and enthusiastic with clear articulation, not shouting or rushing. Proposed audition uses the exact C01 question «رُزا، امروز از کجا شروع کنیم؟» to check timing, pronunciation, personality and clarity before later two-speaker production pilot.

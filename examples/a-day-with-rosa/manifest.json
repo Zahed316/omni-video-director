@@ -2,7 +2,7 @@
   "schema_version": 1,
   "title": "A Day with Rosa",
   "status": "planning",
-  "revision": 25,
+  "revision": 26,
   "profile": {
     "surface": "Google Flow",
     "model": "Omni 1.2 Flash",
@@ -51,7 +51,7 @@
     "assets": {
       "status": "pending",
       "evidence": null,
-      "note": "Director-approved Rosa v4/v7/v9/T04 and protagonist v1. Male voice register and timbre selected; delivery style, native Character association and audition pending, then set/prop references and storyboard."
+      "note": "Director-approved Rosa v4/v7/v9/T04 and protagonist v1. Male voice register, timbre and energetic delivery selected; native Character association and audition pending, then set/prop references and storyboard."
     },
     "storyboard": {
       "status": "pending",
@@ -132,7 +132,7 @@
     {
       "id": "@NarratorVoice",
       "role": "voice",
-      "description": "Natural conversational Iranian Persian, young adult masculine mid-range register, warm friendly timbre and spirited, energetic presence. Exact Persian guide speech for optional same-language dub; selected signature, performance and actual audition pending.",
+      "description": "Natural conversational Iranian Persian, young adult masculine mid-range register, warm friendly timbre and spirited, energetic presence. High excitement, short natural pauses, noticeable melodic pitch variation; articulate clearly without shouting or racing. Exact Persian guide speech for optional same-language dub; selected signature and performance, actual audition pending.",
       "status": "planned"
     },
     {

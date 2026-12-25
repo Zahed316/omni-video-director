@@ -95,3 +95,5 @@ No animation, real likeness, or actual voice generated. Native image editor expo
 Director accepted protagonist v1 after reviewing the actual image; male Voice Lab next. Actual animation and dialogue not yet tested.
 
 Male voice identity selected: young adult masculine mid-register, warm, friendly, energetic Persian. Delivery and reference approval remain pending.
+
+Male voice performance selected: high excitement, brief pauses and expressive melodic variation. Design approved; actual voice reference and listening test pending.

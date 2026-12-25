@@ -41,3 +41,5 @@ Director authorized generation of one v1 rear-three-quarter reference from selec
 Director approved the v1 visual reference and moved to male Voice Lab. Original design remains private and real-user likeness is not used.
 
 Director chose young adult masculine, mid-register warm voice, friendly and energetic, in conversational Iranian Persian. Delivery style and actual reference pending.
+
+Director chose high excitement, short pauses and noticeable intonation variation for the male voice; keep spoken Persian clear, no shout or unintelligible rushing. Actual audition remains pending.
