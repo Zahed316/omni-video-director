@@ -85,3 +85,5 @@ Director explicitly approved T04 Persian playful voice after receiving actual cl
 
 ## Protagonist visual direction
 Director chose fictional young adult Iranian man, balanced build, natural simple appearance. Preserve charcoal shirt, dark trousers and non-identifiable angle. Actual reference still and Persian voice pending. C01 is the intended first low-cost two-speaker production pilot after both characters and storyboard are approved; confirm both voice bindings, 360p/10s/x1 quote and exact Persian speech before any batch. If binding fails, propose off-camera male dialogue rather than repeating identical costly takes.
+
+Director selected energetic, quick and eager body language. Next step: a clean rear-three-quarter protagonist reference, with actual still approval before native Character use.

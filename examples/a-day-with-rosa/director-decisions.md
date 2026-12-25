@@ -33,3 +33,5 @@ Director accepted T04 Persian voice. Continue to protagonist; keep Rosa's approv
 
 ## Protagonist visual direction
 Director selected a fictional young adult Iranian man with balanced build and simple, natural appearance; preserve previously approved charcoal shirt, dark trousers and non-identifiable framing. Actual reference and male Persian voice not yet approved.
+
+Director chose energetic, quick, eager body language for the protagonist; contrast with Rosa's calm, lightly playful manner. Preserve natural purposeful gestures, established attire and privacy framing.

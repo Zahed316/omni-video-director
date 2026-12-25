@@ -2,7 +2,7 @@
   "schema_version": 1,
   "title": "A Day with Rosa",
   "status": "planning",
-  "revision": 21,
+  "revision": 22,
   "profile": {
     "surface": "Google Flow",
     "model": "Omni 1.2 Flash",
@@ -51,7 +51,7 @@
     "assets": {
       "status": "pending",
       "evidence": null,
-      "note": "Director-approved Rosa v4/v7/v9 and T04 Persian playful voice. Male protagonist broad visual identity selected; posture/movement, reference still and Persian voice pending; then environment/prop references and boards."
+      "note": "Director-approved Rosa v4/v7/v9 and T04 Persian playful voice. Male protagonist broad visual identity and energetic body language selected; reference still and Persian voice pending; then environment/prop references and boards."
     },
     "storyboard": {
       "status": "pending",
@@ -83,7 +83,7 @@
     {
       "id": "@Protagonist",
       "role": "identity",
-      "description": "Fictional non-identifiable young adult Iranian man, balanced build and simple natural appearance, charcoal long-sleeve shirt and dark trousers; rear, hands or obscured profile only. Visual direction selected; actual reference still pending.",
+      "description": "Fictional non-identifiable young adult Iranian man, balanced build and simple natural appearance, charcoal long-sleeve shirt and dark trousers; rear, hands or obscured profile only. Energetic, quick and eager body language, with purposeful natural gestures and responsive posture; avoid frantic exaggerated movements. Visual direction selected; actual reference still pending.",
       "status": "planned"
     },
     {
