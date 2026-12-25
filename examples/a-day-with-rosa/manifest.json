@@ -2,7 +2,7 @@
   "schema_version": 1,
   "title": "A Day with Rosa",
   "status": "planning",
-  "revision": 26,
+  "revision": 27,
   "profile": {
     "surface": "Google Flow",
     "model": "Omni 1.2 Flash",
@@ -51,7 +51,7 @@
     "assets": {
       "status": "pending",
       "evidence": null,
-      "note": "Director-approved Rosa v4/v7/v9/T04 and protagonist v1. Male voice register, timbre and energetic delivery selected; native Character association and audition pending, then set/prop references and storyboard."
+      "note": "Director-approved Rosa v4/v7/v9/T04 and male protagonist v1. Male voice T05 audition generated, pending listening approval; side profile too exposed in T05, enforce strict back view in film. Then environment/prop references and storyboard."
     },
     "storyboard": {
       "status": "pending",
@@ -132,8 +132,10 @@
     {
       "id": "@NarratorVoice",
       "role": "voice",
-      "description": "Natural conversational Iranian Persian, young adult masculine mid-range register, warm friendly timbre and spirited, energetic presence. High excitement, short natural pauses, noticeable melodic pitch variation; articulate clearly without shouting or racing. Exact Persian guide speech for optional same-language dub; selected signature and performance, actual audition pending.",
-      "status": "planned"
+      "description": "Protagonist Persian — Energetic, custom Achird, natural conversational Iranian Persian, young adult masculine mid-range register, warm friendly timbre and spirited, energetic presence. High excitement, short natural pauses, noticeable melodic pitch variation; articulate clearly without shouting or racing. Exact Persian guide speech for optional same-language dub; saved and attached, actual voice review pending.",
+      "status": "generated",
+      "version": "T05-achird-persian-energetic",
+      "evidence": "Native private Protagonist — Character created from approved v1 (one reference, Portrait slot); selected Achird (male, friendly, mid pitch) and saved separate custom Protagonist Persian — Energetic using exact 29-character C01 question and director-selected performance. Voice name and preview card confirmed; Character attached in Ingredients. T05 displayed 4 credits, Omni 1.2 Flash, 360p, 4s, 9:16, x1. Original MP4 decoded: 360×640 H264 24fps for 4.000s, AAC stereo 48kHz 4.032s. Eight half-second sampled frames: consistent hair, charcoal shirt and dark trousers, distinct purposeful hand gestures and return to resting pose; turns reveal much more side profile than requested (visual privacy direction partially fails; no frontal shot). Above −35dB signal at approximately 0.73–1.37 and 1.68–3.35s, mean −15.4dB, peak −0.6dB. Browser preview reported Unable to play media but original download decoded valid video/audio. Exact spoken words, voice timbre, accent, extra sounds and mouth sync not independently listened/transcribed. Original delivered for voice-only director review; actual debit not independently checked. No production clip accepted; stricter rear framing in pilot required."
     },
     {
       "id": "@CafeDesk",

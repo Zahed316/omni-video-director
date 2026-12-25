@@ -43,3 +43,5 @@ Director approved the v1 visual reference and moved to male Voice Lab. Original 
 Director chose young adult masculine, mid-register warm voice, friendly and energetic, in conversational Iranian Persian. Delivery style and actual reference pending.
 
 Director chose high excitement, short pauses and noticeable intonation variation for the male voice; keep spoken Persian clear, no shout or unintelligible rushing. Actual audition remains pending.
+
+Director authorized T05 low-cost male voice audition after selecting style; actual original delivered for listening. The still identity remains approved, but the animated profile reveals too much face; keep strict rear-only camera in production.

@@ -415,6 +415,22 @@
         "result": "partial"
       },
       "limitations": "Only attachment/visual frames/signal verified; semantic audio and lip-sync require actual listening. T01 differs in references/resolution/motion so not controlled voice-only A/B. User approved creative style not yet final rendition."
+    },
+    {
+      "id": "flow-male-persian-voice-audition",
+      "kind": "workflow",
+      "owner": "ovd-voice-lab",
+      "status": "tested",
+      "eligible_scope": null,
+      "source": "examples/a-day-with-rosa/voice-direction.md",
+      "checked_on": "2026-12-25",
+      "test": {
+        "procedure": "Create a separate Character from approved rear-three-quarter reference, choose Achird and save separate custom Persian voice with exact short question and performance prompt. Confirm distinct voice on Character picker. Render 4s 360p vertical Omni Ingredients x1 at displayed 4 credits; inspect original frames and signal.",
+        "expected": "Single energetic young adult male Persian voice, exact question, natural hand gesture, no visible identifiable profile or extra sounds.",
+        "actual": "Native private Protagonist — Character created from approved v1 (one reference, Portrait slot); selected Achird (male, friendly, mid pitch) and saved separate custom Protagonist Persian — Energetic using exact 29-character C01 question and director-selected performance. Voice name and preview card confirmed; Character attached in Ingredients. T05 displayed 4 credits, Omni 1.2 Flash, 360p, 4s, 9:16, x1. Original MP4 decoded: 360×640 H264 24fps for 4.000s, AAC stereo 48kHz 4.032s. Eight half-second sampled frames: consistent hair, charcoal shirt and dark trousers, distinct purposeful hand gestures and return to resting pose; turns reveal much more side profile than requested (visual privacy direction partially fails; no frontal shot). Above −35dB signal at approximately 0.73–1.37 and 1.68–3.35s, mean −15.4dB, peak −0.6dB. Browser preview reported Unable to play media but original download decoded valid video/audio. Exact spoken words, voice timbre, accent, extra sounds and mouth sync not independently listened/transcribed. Original delivered for voice-only director review; actual debit not independently checked. No production clip accepted; stricter rear framing in pilot required.",
+        "result": "partial"
+      },
+      "limitations": "Validated single-character association, four-second render format, visual movement and signal only; exact words, voice quality, lip sync, multi-speaker bindings and financial debit unverified. Profile too visible; enforce rear-only framing. Director listening pending."
     }
   ]
 }
