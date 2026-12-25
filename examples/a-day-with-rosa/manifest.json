@@ -2,7 +2,7 @@
   "schema_version": 1,
   "title": "A Day with Rosa",
   "status": "planning",
-  "revision": 1,
+  "revision": 2,
   "profile": {
     "surface": "Google Flow",
     "model": "Omni Flash 1.2",
@@ -33,7 +33,8 @@
     },
     "assets": {
       "status": "pending",
-      "evidence": null
+      "evidence": null,
+      "note": "Rosa reference v2 generated pending approval; remaining assets planned. Video profile remains provisional."
     },
     "storyboard": {
       "status": "pending",
@@ -70,8 +71,11 @@
     {
       "id": "@Rosa",
       "role": "recurring object",
-      "description": "Pearl-white luminous sphere with a violet halo, stable scale and glow.",
-      "status": "planned"
+      "description": "Pearl-white luminous hovering orb with thin violet halo, two dark plum oval eyes, expressive arched brows and small curved mouth; expressive minimalist digital face. No nose, ears, limbs, or text.",
+      "status": "generated",
+      "version": "v2",
+      "evidence": "Generated and visually inspected Nano Banana 3 still in Flow, 1024x1024. v1 face-free orb retained as superseded; v2 pending user approval.",
+      "image_credit_cost_displayed": 0
     },
     {
       "id": "@HomeDesk",
