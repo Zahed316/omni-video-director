@@ -93,3 +93,5 @@ Nano Banana 3 Image, 9:16, 1K, Low thinking, x1, displayed 0 credits; original J
 No animation, real likeness, or actual voice generated. Native image editor exposed segmentation controls for person, long-sleeve shirt, pants, shoes and hair; observed only, no segment edit attempted. Use for a targeted edit only if required. Original retained privately.
 
 Director accepted protagonist v1 after reviewing the actual image; male Voice Lab next. Actual animation and dialogue not yet tested.
+
+Male voice identity selected: young adult masculine mid-register, warm, friendly, energetic Persian. Delivery and reference approval remain pending.

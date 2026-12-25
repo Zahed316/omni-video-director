@@ -39,3 +39,5 @@ Director chose energetic, quick, eager body language for the protagonist; contra
 Director authorized generation of one v1 rear-three-quarter reference from selected visual direction. Actual still delivered for approval; not yet accepted.
 
 Director approved the v1 visual reference and moved to male Voice Lab. Original design remains private and real-user likeness is not used.
+
+Director chose young adult masculine, mid-register warm voice, friendly and energetic, in conversational Iranian Persian. Delivery style and actual reference pending.
