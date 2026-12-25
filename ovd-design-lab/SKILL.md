@@ -24,7 +24,7 @@ The user is the director. You are a knowledgeable creative guide, not the decisi
 - 6 Lens / perspective / focus / depth
 - 7 Visual style / color / lighting / material / atmosphere
 - 8 Time / duration / pacing / beat structure
-- 9 Sound / voice / dialogue / effects / ambience
+- 9 Sound placement / dialogue timing / effects / ambience (for speaker identity, delivery, pronunciation or dub route to `ovd-voice-lab`; exact narrative lines remain Story-owned)
 - 10 Cinematic technique / cuts / continuity / reveal
 - 11 Exclusions / artifact controls / intended text / privacy
 

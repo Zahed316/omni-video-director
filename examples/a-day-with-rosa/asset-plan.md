@@ -18,7 +18,7 @@ An unbranded warm neighborhood cafe with window light from the left, a simple wo
 A quiet everyday urban street at blue hour, warm storefront lights without legible business names; realistic scale and restrained evening palette.
 
 ## Props and voice
-Keep laptop and phone appearance stable using the approved desk image or clean separate prop references if needed. The orb is the only fantastical visual element. Choose two stable English production voice references where supported, preserve natural speech pauses and the approved Persian dub script; director handles Persian dubbing in post. The tested Persian voice is retained as historical reference only; no voice cloning without authorized material.
+Keep laptop and phone appearance stable using the approved desk image or clean separate prop references if needed. The orb is the only fantastical visual element. Choose two stable Persian production voice references where supported, preserve natural Persian mouth movements and speech pauses; optional director-led same-language dub. Earlier English and calm Persian voices are historical references only; no voice cloning without authorized material.
 
 ## Storyboard method
 For each 10-second clip, author opening, major action, response, and final state. A 2x2 contact sheet is a review aid; crop or separately generate the selected standalone vertical frame(s) for video. Each panel represents a still, with pose, camera composition, lighting and prop state. Do not animate an entire grid. C03→C04 is an intentional match cut, retaining voice and identity via Ingredients, not a pixel-continuous Frames handoff. Ensure dialogue duration fits a natural two-line exchange.

@@ -1,6 +1,6 @@
 ---
 name: ovd-studio
-description: Route a modular human-directed video project to independently invokable OVD story, character, design, prompt, production, and reporting skills. Coordinate scoped inputs/outputs without merging their data or taking unrelated decisions. Use for the overall toolkit, selecting an appropriate module, or resuming a project.
+description: Route a modular human-directed video project to independently invokable OVD story, character, voice, design, prompt, production, and reporting skills. Coordinate scoped inputs/outputs without merging their data or taking unrelated decisions. Use for the overall toolkit, selecting an appropriate module, or resuming a project.
 ---
 
 # OVD Studio Core
@@ -11,6 +11,7 @@ The core is an index, a module ownership contract, and a router. It does not own
 |---|---|---|
 | Story, scenario, hook, dialogue, narrative revision | `ovd-story-lab` | story/scene beats and exact lines |
 | Character creation, critique or one-property revision | `ovd-character-lab` | character specifications, invariant traits, expression rules, reference requirements |
+| Voice direction, performance, pronunciation, language, lip-sync or dubbing | `ovd-voice-lab` | voice signature, per-line delivery, spoken language and audition acceptance |
 | Explore a selected craft branch, e.g. action, scene, camera, optics, style | `ovd-design-lab` | scoped craft decisions by dimension / scene / shot |
 | Quick interview and final copy-ready prompts | `ovd` | interview and prompt package compiled from selected decisions |
 | Thorough all-dimension review | `ovd-deep-director` | confirmation ledger for eleven dimensions |

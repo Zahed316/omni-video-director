@@ -12,11 +12,11 @@ Date: 2026-12-25. Detailed OVD interview approved; character-only revision 9 ref
 | 6. Lens/focus | Smooth rack focus between device and Rosa; preserve readability. |
 | 7. Aesthetic | Photorealistic cinematic, warm home/cafe light and soft blue dusk; fixed violet halo. |
 | 8. Timing | 6 × 10s = 60s vertical 9:16; approximate 0–2s setting, 2–8s dialogue, 8–10s response. |
-| 9. Audio | Natural warm calm English-speaking female Rosa voice and English-speaking male protagonist; preserve pauses for the director's Persian dub. T01 Persian voice liked by director; English voice still to be tested. Retain ambience/effects and no music. No music by prior plan. |
+| 9. Audio | Light, cheerful, subtly playful adult feminine Persian Rosa voice and natural Persian male protagonist. Preserve exact Persian mouth movements and pauses for optional same-language dub. Voice Lab owns baseline and performance; actual voice approval pending. Retain ambience/effects and no music. |
 | 10. Editing | Preserve voice continuity with planned Ingredients mode; intentional match cut between C03–C04, no exact pixel matching. Verify actual provider support and price. |
 | 11. Exclusions/text | No private details and no generated readable account UI; Persian subtitles and short capability labels added in post. No extra features or unwanted speech. |
 
-2026-12-25 update: produce in English and let the director dub into Persian. Retain exact previously approved Persian lines in captions and manifest as dub script; translations are short drafts for production. Director identified distracting rear protrusion on v6 and asked for full 360-degree test, so v6 is not accepted. User approved design and neutral v4 front reference; alternate view, praise image and rendered video remain unapproved. Scope: a fictionalized, privacy-preserving illustrative video sample, not proof of executed brokerage trades.
+Historical 2026-12-25 intermediate decision (superseded by current Persian-first direction below): produce in English and let the director dub into Persian. Retain exact previously approved Persian lines in captions and manifest as dub script; translations are short drafts for production. Director identified distracting rear protrusion on v6 and asked for full 360-degree test, so v6 is not accepted. User approved design and neutral v4 front reference; alternate view, praise image and rendered video remain unapproved. Historical review recorded at that stage. Scope: a fictionalized, privacy-preserving illustrative video sample, not proof of executed brokerage trades.
 
 Director approved the T02 preview after viewing on 2026-12-25: retain its smoother rear direction and v4 front unchanged. Technical motion evaluation remains partial (slightly oblique end); no new final side master accepted.
 
@@ -25,3 +25,6 @@ Director accepted v7 alternate reference. The v8 blush still is a separate candi
 Director requested stronger pink cheeks within the existing v8 expression; v9 candidate generated without changing approved neutral masters. Await approval.
 
 Director approved the vivid v9 expression; only apply after praise. English voice pilot requested.
+
+## Current language and voice direction (latest)
+Director explicitly reverted English-first to Persian generation for Persian mouth timing with optional same-language dubbing, and approved voice style: adult feminine, light, cheerful, subtle playfulness, not childish. Preserve previous English drafts and T03 as history only. Exact original Persian speech reinstated; no other story or visual changes. Native Character info updated; separate new custom Persian voice Rosa Persian — Playful saved from Despina and attached; original calm Persian and English voices retained. T04 360p/6s/9:16 Ingredients x1 at displayed 6 credits, fixed front, same Persian sample to compare with prior T01; pending actual review.

@@ -1,0 +1,23 @@
+# Voice direction — Rosa / رُزا
+
+Current creative approval: adult feminine, light, cheerful and gently playful; no childish caricature; kind, warm, intelligent, confident, clear native Iranian Persian. User specifically reverted spoken generation to Persian so optional Persian dub can follow Persian mouth timing. Exact dialogue in manifest and captions is the source of truth. No music; isolated dialogue where practical.
+
+| Voice layer | Direction | Status |
+|---|---|---|
+| Identity | Adult feminine, light and slightly higher perceived pitch, warm clear timbre | chosen; candidate listening pending |
+| Performance | gently playful smiling greeting; calm reassuring landing; lively not rushed | chosen |
+| Language / pronunciation | native conversational Iranian Persian; رُزا with short o | chosen; actual listening pending |
+| Lip sync and dubbing | generate exact Persian; optional Persian dub with matching words, pauses, mouth closures; verify final sync | chosen, not yet validated |
+| Continuity | preserve neutral v4/v7, separate v9 blush only after explicit praise; one named Persian voice | verified association; audio candidate pending |
+
+## Audition
+Same sample for comparison: «سلام، من رُزا هستم. هر کاری داری، بسپار به من.»
+- T01 calm Persian Despina (director liked voice); historical baseline.
+- T03 English Despina, historical language experiment, superseded; director requested more cheerful playful performance.
+- T04 Rosa Persian — Playful, new separate custom Despina. Native attachment verified; original calm/English preserved. Pilot 360p 6s x1, fixed frontal pose, quote 6 credits. Listen for actual words, short-o pronunciation, adult female lightness, subtle playfulness, clear syllables, natural pauses, no early blush or extra sound. Don't infer semantic or lip-sync accuracy from the waveform.
+
+## Handoff
+Voice Lab owns voice signature/language and timing of delivery tests; exact lines remain Story-owned. Visual identities, scene sound, model selection and actual production remain with respective owners. Optional final dub must follow original Persian speech and independently align the sound to mouth timing.
+
+## T04 playful Persian audition — technical partial review
+T04 original MP4: 360×640 H264 24fps for 6.000s, AAC stereo 48 kHz 6.037s. Twelve sampled half-second frames: recognizable fixed frontal white lobed character, gentle hover, neutral cheeks, animated small smile/open mouth during line and closed smile at end, no extra subject/cut. Approximate above −35 dB windows 0.77–1.35, 1.74–2.77, 3.29–4.42, 4.60–5.33s; mean −17.0 dB, peak 0.0 dB (check for clipping in final mix). Exact spoken Persian, voice quality, lip-sync phoneme timing and music absence not independently heard/transcribed; director listening review pending. Original delivered. Quote 6 credits, actual charge not independently verified.

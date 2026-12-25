@@ -6,6 +6,7 @@ These instructions apply inside this repository. Preserve the user's confirmed d
 - Toolkit master router: `ovd-studio/SKILL.md`; follow `docs/module-contract.md` for boundaries.
 - Refine character alone: `ovd-character-lab/SKILL.md`.
 - Explore any selected craft branch: `ovd-design-lab/SKILL.md`.
+- Voice identity, performance, spoken language, lip-sync and dubbing: `ovd-voice-lab/SKILL.md`.
 - Story, scenario, hook or dialogue alone: `ovd-story-lab/SKILL.md`.
 - Status, decisions, versions and costs: `ovd-production-log/SKILL.md`.
 

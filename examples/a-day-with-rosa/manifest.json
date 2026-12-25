@@ -2,7 +2,7 @@
   "schema_version": 1,
   "title": "A Day with Rosa",
   "status": "planning",
-  "revision": 18,
+  "revision": 19,
   "profile": {
     "surface": "Google Flow",
     "model": "Omni 1.2 Flash",
@@ -15,7 +15,7 @@
       "max": 15
     },
     "credit_quote": 30,
-    "mode_policy": "Ingredients; 9:16, 10s, x1. 360p first-pass; 720p only after approval. Recheck English voice references, speaker assignment and price before rendering. C03→C04 intentional match cut.",
+    "mode_policy": "Ingredients; 9:16, 10s, x1. 360p first-pass; 720p only after approval. Recheck Persian voice references, speaker assignment and price before rendering. C03→C04 intentional match cut.",
     "credit_quote_basis": "30 Flow credits per one 10s vertical 720p Ingredients output; 180 credits for six first attempts, excluding retakes. Observed in UI 2026-12-25; actual charges unverified; recheck before every render.",
     "prototype_policy": "Director requires lowest supported video settings for first pass: 360p where supported, x1, shortest adequate duration; check displayed quote and preserve ratio/model. Increase quality only after approval. Existing 720p is target final setting, not prototype default.",
     "prototype": {
@@ -27,16 +27,17 @@
     }
   },
   "constraints": {
-    "language": "en",
+    "language": "fa",
     "music": false,
     "subtitles": true,
     "privacy": "Fictional non-identifiable protagonist; no account details or actual financial claims",
     "feature_titles": true,
-    "text_policy": "No generated readable UI/private data or subtitles; director dubs into Persian in post. Retain the approved Persian lines for dub/subtitles and short feature titles.",
+    "text_policy": "No generated readable UI/private data or subtitles; generate exact approved Persian speech to support Persian mouth motion, optional same-language dub using same words and timing; add Persian captions and feature titles in post.",
     "rosa_pronunciation": "رُزا",
     "blush_policy": "Neutral white cheeks in C01–C05 and C06 opening; distinct pink glow on both cheeks only after protagonist's compliment in C06.",
     "dub_language": "fa",
-    "dub_owner": "director"
+    "dub_owner": "director (optional same-language replacement)",
+    "lip_sync_policy": "Persian speech during video generation; verify audible exact words, mouth shapes/timing and speaker attribution. Same text does not guarantee lip-sync; align final optional Persian dub and verify."
   },
   "stages": {
     "brief": {
@@ -50,12 +51,12 @@
     "assets": {
       "status": "pending",
       "evidence": null,
-      "note": "Director approved all three stills: v4 neutral front, v7 alternate, v9 praise-expression separate. Native Character updated: existing v4 Portrait retained, old v6 Body removed from character only (library still visible), approved v7 Body added; English description and new custom English voice assigned. T03 English speaking test completed: validated visual and audio stream; director listening review pending; remaining approval of speech, protagonist voice/identity and scene references pending."
+      "note": "Director approved all three stills v4/v7/v9; character has approved v4 Portrait and v7 Body; director reverted production to Persian for optional same-language dubbing and selected light cheerful subtly playful adult feminine voice. New custom Persian voice saved/attached, T04 audition rendered and inspected; listening/lip-sync review pending. Protagonist voice and scene assets pending."
     },
     "storyboard": {
       "status": "pending",
       "evidence": null,
-      "note": "Written boards retained; English production dialogue draft with exact original Persian dub lines; assets and actual visual boards pending."
+      "note": "Written boards retained; original exact Persian dialogue restored in each production prompt; English drafts archived in dialogue records only. Visual boards pending."
     },
     "audit": {
       "status": "pending",
@@ -121,14 +122,14 @@
     {
       "id": "@RosaVoice",
       "role": "voice",
-      "description": "Rosa English — Despina custom: smooth mid-pitch warm calm adult female conversational English, medium-slow pace, exact sample “Hi, I’m Rosa. Whatever you need, leave it to me.” Attached to native character with v4 Portrait and approved v7 Body; pending director listening approval.",
+      "description": "Rosa Persian — Playful, custom Despina: native Iranian Persian, adult feminine light slightly higher pitch, sunny and subtly playful with smiling tone, warm intelligent and clear; lively without rushing or childish cartoon squeak. Same exact Persian sample as prior calm voice. Assigned to current character, listening approval pending.",
       "status": "generated",
-      "evidence": "Selected base Despina, entered English sample and performance, typed unique voice name, Save new voice; observed selected named custom voice, previous Persian custom voice still present. Add to character; attachment visible, Character picker showed custom English voice and two variants, added to Ingredients. T03 original rendered, verified video/audio metadata and approximate audio timing; director listening review pending."
+      "evidence": "Saved distinct named Persian voice from Despina using 46-char sample and performance prompt. Prior English and calm Persian voices preserved as separate references. Current Character picker showed Playful voice and two variants; selected as ingredient. T04 submitted. T04 original MP4: 360×640 H264 24fps for 6.000s, AAC stereo 48 kHz 6.037s. Twelve sampled half-second frames: recognizable fixed frontal white lobed character, gentle hover, neutral cheeks, animated small smile/open mouth during line and closed smile at end, no extra subject/cut. Approximate above −35 dB windows 0.77–1.35, 1.74–2.77, 3.29–4.42, 4.60–5.33s; mean −17.0 dB, peak 0.0 dB (check for clipping in final mix). Exact spoken Persian, voice quality, lip-sync phoneme timing and music absence not independently heard/transcribed; director listening review pending. Original delivered. Quote 6 credits, actual charge not independently verified."
     },
     {
       "id": "@NarratorVoice",
       "role": "voice",
-      "description": "Natural English-speaking adult male protagonist voice; reference to be confirmed.",
+      "description": "Natural conversational Iranian Persian adult male protagonist, reference pending; exact Persian guide speech for optional same-language dub.",
       "status": "planned"
     },
     {
@@ -174,13 +175,13 @@
       "dialogue": [
         {
           "speaker": "Protagonist",
-          "text": "Rosa, where should we start today?",
-          "dub_fa": "رُزا، امروز از کجا شروع کنیم؟"
+          "text": "رُزا، امروز از کجا شروع کنیم؟",
+          "translation_en": "Rosa, where should we start today?"
         },
         {
           "speaker": "Rosa",
-          "text": "Whatever you need, leave it to me.",
-          "dub_fa": "هر کاری داری، بسپار به من."
+          "text": "هر کاری داری، بسپار به من.",
+          "translation_en": "Whatever you need, leave it to me."
         }
       ],
       "title_fa": "شروع روز",
@@ -193,7 +194,7 @@
         {
           "start": 2,
           "end": 8,
-          "description": "two short English lines, natural gap; preserve duration and space for director's Persian dub"
+          "description": "two short Persian lines, natural gap; match duration and mouth movement for optional same-language dub"
         },
         {
           "start": 8,
@@ -221,13 +222,13 @@
       "dialogue": [
         {
           "speaker": "Protagonist",
-          "text": "Check the whole options market.",
-          "dub_fa": "کل بازار اختیار معامله رو بررسی کن."
+          "text": "کل بازار اختیار معامله رو بررسی کن.",
+          "translation_en": "Check the whole options market."
         },
         {
           "speaker": "Rosa",
-          "text": "Sure. I'll review the data and risks.",
-          "dub_fa": "چشم، داده‌ها و ریسک‌ها رو بررسی می‌کنم."
+          "text": "چشم، داده‌ها و ریسک‌ها رو بررسی می‌کنم.",
+          "translation_en": "Sure. I'll review the data and risks."
         }
       ],
       "title_fa": "تحلیل بازار",
@@ -240,7 +241,7 @@
         {
           "start": 2,
           "end": 8,
-          "description": "two short English lines, natural gap; preserve duration and space for director's Persian dub"
+          "description": "two short Persian lines, natural gap; match duration and mouth movement for optional same-language dub"
         },
         {
           "start": 8,
@@ -268,13 +269,13 @@
       "dialogue": [
         {
           "speaker": "Protagonist",
-          "text": "Are you connected to GitHub and Google Drive?",
-          "dub_fa": "به گیت‌هاب و گوگل درایوم وصلی؟"
+          "text": "به گیت‌هاب و گوگل درایوم وصلی؟",
+          "translation_en": "Are you connected to GitHub and Google Drive?"
         },
         {
           "speaker": "Rosa",
-          "text": "Yes, both are connected.",
-          "dub_fa": "بله، هر دو وصل هستن."
+          "text": "بله، هر دو وصل هستن.",
+          "translation_en": "Yes, both are connected."
         }
       ],
       "title_fa": "اتصال به گیت‌هاب و گوگل درایو",
@@ -287,7 +288,7 @@
         {
           "start": 2,
           "end": 8,
-          "description": "two short English lines, natural gap; preserve duration and space for director's Persian dub"
+          "description": "two short Persian lines, natural gap; match duration and mouth movement for optional same-language dub"
         },
         {
           "start": 8,
@@ -315,13 +316,13 @@
       "dialogue": [
         {
           "speaker": "Protagonist",
-          "text": "Rosa, shall we direct an idea together?",
-          "dub_fa": "رُزا، یه ایده رو کارگردانی کنیم؟"
+          "text": "رُزا، یه ایده رو کارگردانی کنیم؟",
+          "translation_en": "Rosa, shall we direct an idea together?"
         },
         {
           "speaker": "Rosa",
-          "text": "Of course. Tell me your idea.",
-          "dub_fa": "حتماً، ایده‌ات رو بگو."
+          "text": "حتماً، ایده‌ات رو بگو.",
+          "translation_en": "Of course. Tell me your idea."
         }
       ],
       "title_fa": "کارگردانی و خلاقیت",
@@ -334,7 +335,7 @@
         {
           "start": 2,
           "end": 8,
-          "description": "two short English lines, natural gap; preserve duration and space for director's Persian dub"
+          "description": "two short Persian lines, natural gap; match duration and mouth movement for optional same-language dub"
         },
         {
           "start": 8,
@@ -362,13 +363,13 @@
       "dialogue": [
         {
           "speaker": "Protagonist",
-          "text": "Was the test server deleted?",
-          "dub_fa": "سرور آزمایشی حذف شد؟"
+          "text": "سرور آزمایشی حذف شد؟",
+          "translation_en": "Was the test server deleted?"
         },
         {
           "speaker": "Rosa",
-          "text": "Yes, it's deleted. No more charges.",
-          "dub_fa": "بله، حذف شد. دیگه هزینه‌ای کم نمی‌شه."
+          "text": "بله، حذف شد. دیگه هزینه‌ای کم نمی‌شه.",
+          "translation_en": "Yes, it's deleted. No more charges."
         }
       ],
       "title_fa": "مدیریت سرور",
@@ -381,7 +382,7 @@
         {
           "start": 2,
           "end": 8,
-          "description": "two short English lines, natural gap; preserve duration and space for director's Persian dub"
+          "description": "two short Persian lines, natural gap; match duration and mouth movement for optional same-language dub"
         },
         {
           "start": 8,
@@ -410,13 +411,13 @@
       "dialogue": [
         {
           "speaker": "Protagonist",
-          "text": "Thanks, Rosa. You really helped me today.",
-          "dub_fa": "مرسی رُزا، امروز خیلی کمکم کردی."
+          "text": "مرسی رُزا، امروز خیلی کمکم کردی.",
+          "translation_en": "Thanks, Rosa. You really helped me today."
         },
         {
           "speaker": "Rosa",
-          "text": "I'm right here, beside you.",
-          "dub_fa": "من همین‌جام، کنار تو."
+          "text": "من همین‌جام، کنار تو.",
+          "translation_en": "I'm right here, beside you."
         }
       ],
       "title_fa": "همراهی در زندگی",
@@ -429,7 +430,7 @@
         {
           "start": 2,
           "end": 8,
-          "description": "two short English lines, natural gap; preserve duration and space for director's Persian dub"
+          "description": "two short Persian lines, natural gap; match duration and mouth movement for optional same-language dub"
         },
         {
           "start": 8,
@@ -486,6 +487,21 @@
       "visual": "Stable recognizable neutral front, visible mouth movement and return to neutral, no cuts/extra subjects.",
       "audio": "Stereo AAC, non-silence measured ~1.10–5.38s with pauses. Exact utterance and subjective voice not independently verified.",
       "evidence": "Original MP4 decoded: 360×640 H264 at 24fps for 6.000s, AAC stereo 48kHz 6.037s. Twelve sampled half-second frames: front-facing recognizable white six-lobed form, stable simple eyes and unblushed cheeks, small mouth opens/closes during approximate speech interval and returns neutral at end; no cuts or extra visible subject. Signal above -35dB at approximately 1.10–1.47, 2.03–2.68, 3.36–4.23, 4.59–5.38s; mean -16.6dB, peak -0.1dB. Exact spoken words, voice identity, pronunciation, timbre and background-audio content not independently listened/transcribed. Director listening review pending. Original delivered without re-encoding. Quote 6 credits, actual debited amount not independently verified."
+    },
+    {
+      "id": "T04-playful-persian-voice",
+      "status": "partial",
+      "model": "Omni 1.2 Flash",
+      "resolution": "360p",
+      "seconds": 6,
+      "aspect_ratio": "9:16",
+      "mode": "Ingredients",
+      "credits_displayed": 6,
+      "credit_balance_change_observed": null,
+      "visual": "Stable neutral cheeks, mouth/smile animated, slight hover, no cuts.",
+      "audio": "Stereo AAC, signal measured, exact Persian words/voice/lip-sync not independently verified.",
+      "evidence": "T04 original MP4: 360×640 H264 24fps for 6.000s, AAC stereo 48 kHz 6.037s. Twelve sampled half-second frames: recognizable fixed frontal white lobed character, gentle hover, neutral cheeks, animated small smile/open mouth during line and closed smile at end, no extra subject/cut. Approximate above −35 dB windows 0.77–1.35, 1.74–2.77, 3.29–4.42, 4.60–5.33s; mean −17.0 dB, peak 0.0 dB (check for clipping in final mix). Exact spoken Persian, voice quality, lip-sync phoneme timing and music absence not independently heard/transcribed; director listening review pending. Original delivered. Quote 6 credits, actual charge not independently verified."
     }
-  ]
+  ],
+  "voice_spec": "voice-direction.md"
 }

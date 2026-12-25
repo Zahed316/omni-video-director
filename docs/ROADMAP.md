@@ -4,7 +4,7 @@ Current goal: a provider-independent, modular directing workspace with an audita
 
 | Stage | Goal | Exit evidence |
 |---|---|---|
-| 1 — Creative tools | Story, character, craft, OVD prompts and review | Independent scoped sessions and versioned choices |
+| 1 — Creative tools | Story, character, voice, craft, OVD prompts and review | Independent scoped sessions and versioned choices |
 | 2 — Current Flow | Nano Banana/Omni supported UI, storyboard, accepted short pilot, assembly | Actual reviewed outputs; verified model/mode, costs and user approval |
 | 3 — Logs and reproducibility | Manifest, immutable events, human report, evaluation fixtures | Resumable project and documented decisions/costs |
 | 4 — Provider adapter experiments | Evaluate documented Google/Gemini API model availability, speech/transcription and video/image features; evaluate ElevenLabs or other explicitly selected providers | Verify model IDs, pricing/quotas, auth, regions, terms and capabilities; text-first tests before paid or media actions |

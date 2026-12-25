@@ -8,7 +8,7 @@ ROOT = Path(__file__).resolve().parents[1]
 PROJECT = ROOT / "examples" / "a-day-with-rosa"
 MODULES = ("ovd", "ovd-deep-director", "ovd-studio", "ovd-character-lab",
            "ovd-design-lab", "ovd-story-lab", "flow-orchestrator", "flow-production",
-           "ovd-production-log", "flow-tools")
+           "ovd-production-log", "flow-tools", "ovd-voice-lab")
 
 class RepositoryIntegrity(unittest.TestCase):
     def test_skill_entrypoints(self):
@@ -21,6 +21,7 @@ class RepositoryIntegrity(unittest.TestCase):
                      "ovd-character-lab/references/review-and-sheets.md",
                      "ovd-design-lab/references/craft-map.md",
                      "ovd-story-lab/references/story-tree.md",
+                     "ovd-voice-lab/references/voice-tree.md", "ovd-voice-lab/references/handoff-and-review.md",
                      "flow-tools/references/catalog.md", "flow-tools/references/verified-workflows.md",
                      "docs/module-contract.md", "AGENTS.md"):
             self.assertTrue((ROOT / path).is_file(), path)
@@ -51,5 +52,21 @@ class RepositoryIntegrity(unittest.TestCase):
                 self.assertIn(line["text"], captions)
             self.assertEqual(sum(b["end"]-b["start"] for b in clip["timing"]),clip["seconds"])
         self.assertEqual(sum(c["seconds"] for c in manifest["clips"]),manifest["profile"]["total_seconds"])
+
+    def test_voice_language_handoff(self):
+        manifest=json.loads((PROJECT/"manifest.json").read_text(encoding="utf-8"))
+        self.assertIn(manifest["constraints"]["language"], ("fa", "en"))
+        voice=PROJECT/manifest["voice_spec"]
+        self.assertTrue(voice.is_file())
+        prompts=(PROJECT/"video-prompts.md").read_text(encoding="utf-8")
+        rows=re.split(r"(?m)^## (C\d+) \|",prompts)
+        blocks={rows[i]:rows[i+1] for i in range(1,len(rows),2)}
+        if manifest["constraints"]["language"]=="fa":
+            for clip in manifest["clips"]:
+                for line in clip["dialogue"]:
+                    self.assertRegex(line["text"], r"[\u0600-\u06FF]")
+                    if line.get("translation_en"):
+                        self.assertNotIn(line["translation_en"], blocks[clip["id"]])
+        self.assertIn("ovd-voice-lab/SKILL.md", (ROOT/"AGENTS.md").read_text(encoding="utf-8"))
 
 if __name__=="__main__": unittest.main()

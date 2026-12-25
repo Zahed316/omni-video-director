@@ -399,6 +399,22 @@
         "result": "partial"
       },
       "limitations": "Only visual and signal timing verified; exact utterance, sound identity, music absence and performance need listening. Do not equate active track or attached voice selection with semantic speech quality."
+    },
+    {
+      "id": "flow-playful-persian-voice-audition",
+      "kind": "workflow",
+      "owner": "ovd-voice-lab",
+      "status": "tested",
+      "eligible_scope": null,
+      "source": "examples/a-day-with-rosa/voice-direction.md",
+      "checked_on": "2026-12-25",
+      "test": {
+        "procedure": "Choose lighter playful adult feminine native Persian; create separate named Despina custom using same short Persian sample as T01, retain earlier custom voices; attach to neutral v4/v7 native character. Render Omni 360p vertical 6s x1 Ingredients, fixed front, no blush, exact Persian line. Inspect actual original and audio timing.",
+        "expected": "Same visual identity, light playful adult Persian delivery, exact words and matching mouth motion with no extra speech/music.",
+        "actual": "T04 original MP4: 360×640 H264 24fps for 6.000s, AAC stereo 48 kHz 6.037s. Twelve sampled half-second frames: recognizable fixed frontal white lobed character, gentle hover, neutral cheeks, animated small smile/open mouth during line and closed smile at end, no extra subject/cut. Approximate above −35 dB windows 0.77–1.35, 1.74–2.77, 3.29–4.42, 4.60–5.33s; mean −17.0 dB, peak 0.0 dB (check for clipping in final mix). Exact spoken Persian, voice quality, lip-sync phoneme timing and music absence not independently heard/transcribed; director listening review pending. Original delivered. Quote 6 credits, actual charge not independently verified.",
+        "result": "partial"
+      },
+      "limitations": "Only attachment/visual frames/signal verified; semantic audio and lip-sync require actual listening. T01 differs in references/resolution/motion so not controlled voice-only A/B. User approved creative style not yet final rendition."
     }
   ]
 }

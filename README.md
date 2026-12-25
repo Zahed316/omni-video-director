@@ -55,7 +55,7 @@ Read [AGENTS.md](AGENTS.md) for repository-wide workflow, [directing guide](docs
 - [Flow Production](flow-production/SKILL.md) — reference assets, storyboard, image/video production and reviewing accepted takes.
 - [Flow Orchestrator](flow-orchestrator/SKILL.md) — staged handoffs, resume, approvals, and next-step routing.
 - [Upstream reference archive](upstream/README.md) — pinned and licensed selected materials from three projects with explicit reconciliation against official documentation.
-- [Example: A Day with Rosa](examples/a-day-with-rosa/README.md) — six-clip example with approved brief and written storyboards/prompts; no rendered video yet.
+- [Example: A Day with Rosa](examples/a-day-with-rosa/README.md) — six-clip example with approved brief, written boards/prompts, and exploratory character previews; no production clip accepted.
 
 Run the read-only local validator: `python scripts/next_stage.py examples/a-day-with-rosa/manifest.json`. Run text-only tests: `python -m unittest discover -s tests -v`. Neither command calls Flow or consumes credits.
 
@@ -63,7 +63,7 @@ Run the read-only local validator: `python scripts/next_stage.py examples/a-day-
 
 [Core router](ovd-studio/SKILL.md) · [Module ownership contract](docs/module-contract.md) · [Roadmap](docs/ROADMAP.md).
 
-Use [Character Lab](ovd-character-lab/SKILL.md) to review or refine a single character trait; [Design Lab](ovd-design-lab/SKILL.md) to explore any selected craft branch (without mandatory questions); [Story Lab](ovd-story-lab/SKILL.md) for scenario, storytelling, hook and dialogue; [Production Log](ovd-production-log/SKILL.md) for versioned project decisions, evidence and reports. All independently callable, or coordinate through the router. Every module owns its own data and references. See [Rosa example progress](examples/a-day-with-rosa/production-report.md) and [event log](examples/a-day-with-rosa/production-log.jsonl).
+Use [Character Lab](ovd-character-lab/SKILL.md) to review or refine a single character trait; [Design Lab](ovd-design-lab/SKILL.md) to explore any selected craft branch (without mandatory questions); [Story Lab](ovd-story-lab/SKILL.md) for scenario, storytelling, hook and dialogue; [Voice Lab](ovd-voice-lab/SKILL.md) for voice identity, delivery, pronunciation, lip-sync and dubbing; [Production Log](ovd-production-log/SKILL.md) for versioned project decisions, evidence and reports. All independently callable, or coordinate through the router. Every module owns its own data and references. See [Rosa example progress](examples/a-day-with-rosa/production-report.md) and [event log](examples/a-day-with-rosa/production-log.jsonl).
 
 Professional workflow: [real case studies and actionable upgrades](docs/professional-workflows.md) · [pilot review scorecard](templates/pilot-review.md). Beginner users can follow one guided step at a time; experts can open a specific branch directly.
 

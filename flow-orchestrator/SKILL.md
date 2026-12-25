@@ -41,3 +41,6 @@ A 60-second vertical film with six 10-second clips and Persian dialogue: OVD fix
 
 ## Flow capability and cost gates
 Route provider tool selection to `flow-tools/SKILL.md` and its offline prerequisite catalog. Record separate prototype and final profiles. Initial prototypes use lowest supported video quality (e.g. Omni 360p), x1 and shortest adequate duration. Do not apply a final 720p target to first-pass tests by default; raise quality only after director approves the preview. Live UI recheck is required for actual model, mode, entitlement and displayed credit quote before execution.
+
+## Voice Lab handoff
+For a voice-specific revision invoke `ovd-voice-lab`; retain other accepted decisions. Review speech language, exact lines, selected voice and actual audition before scene pilot; language changes invalidate dependent prompt/audio drafts, not unrelated visual assets.

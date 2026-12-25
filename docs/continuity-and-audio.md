@@ -18,3 +18,6 @@ Use scene-specific ambience (quiet home, soft cafe room tone, street air and foo
 - Adobe, [Sequence shots](https://www.adobe.com/creativecloud/video/production/cinematography/camera-shots-and-angles/sequence-shot.html) and [Video production](https://www.adobe.com/creativecloud/video/discover/video-production.html): continuity, coverage, sound and edit.
 
 Reviewed 2026-12-25. Feature support is version/account sensitive.
+
+## Voice Lab and same-language dub
+Use the independent [Voice Lab](../ovd-voice-lab/SKILL.md) for speaker identity, delivery, exact-language choice and audition review, preserving the Story-owned words. If a director intends same-language dubbing, generate the guide dialogue in the intended language with the exact script and actual natural pauses. This is a strategy to improve compatibility, not a lip-sync guarantee; compare the final dub to actual mouth motion and align timing. Keep ambient sounds and dialogue separable where practical; never infer isolated stems from a mixed track.

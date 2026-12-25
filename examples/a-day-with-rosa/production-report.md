@@ -1,12 +1,12 @@
 # Production report — A Day with Rosa
 
-**Current status:** creative design and video production profile verified; written storyboard and video prompt package prepared. No production clip has been rendered; exploratory character tests are documented below. Historical sphere images v2/v3 were generated and reviewed; the director has changed the form to Dot-like Blossie. Neutral frontal v4 approved by director; v6 Shot Explorer side/oblique candidate generated, director requested rear-contour revision.
+**Current status:** creative design and video production profile verified; written storyboard and video prompt package prepared. No production clip has been rendered; exploratory character tests are documented below. Historical sphere images v2/v3 were generated and reviewed; the director has changed the form to Dot-like Blossie. Current approved stills: neutral v4 front, v7 alternate and praise-only v9. Native character uses v4/v7 and candidate playful Persian voice; T04 listening approval pending. v6 is superseded.
 
 ## Approved creative result
 - 60 seconds, 9:16, six ten-second clips; home → cafe → evening walk.
 - Rosa: approx. 8 cm white glossy Dot-like Blossie, stable violet halo; simple plum oval eyes and subtle dynamic brows/mouth; distinct pink cheek glow ONLY after protagonist praise. See [current Character Lab spec](character-rosa.md).
 - Predominantly behind-shoulder, gentle push-in, focus shifts between screen and speaker; warm day and blue dusk.
-- English natural two-speaker production dialogue (draft translations), director-led Persian dub, fixed voice intent, deliberate cuts. Subtitles and feature labels in post; no music or private information.
+- Natural Iranian Persian two-speaker production dialogue, optional same-language Persian dub, fixed voice intent, deliberate cuts. Subtitles and feature labels in post; no music or private information.
 
 ## Verified artifacts
 [Director decisions](director-decisions.md), [manifest](manifest.json), [reference plan](asset-plan.md), [written storyboard](storyboard.md), [six prompts](video-prompts.md), [captions](captions.md), [decision and event history](production-log.jsonl).
@@ -14,22 +14,22 @@
 | Stage | Status |
 |---|---|
 | Detailed brief | Approved |
-| Profile | Verified: Omni 1.2 Flash, Ingredients, 9:16, 720p, 10s, x1; 30 credits per clip |
-| Assets | v4 neutral front approved; v6 side candidate ready for director review; praise state pending |
+| Profile | Omni 1.2 Flash, Ingredients, 9:16, x1; preview 360p; 720p final only after approval. Recheck quote. |
+| Assets | v4/v7/v9 approved; Persian playful voice pending listening, remaining scene/prop/protagonist refs pending |
 | Boards | Written drafts refreshed with approved v4; visual boards still pending |
-| Pilot / clips | No video generated |
+| Pilot / clips | Four exploratory character tests; no production pilot or clip accepted |
 | Assembly / public release | Pending |
 
 ## Costs and provenance
-Five successful standard-composer reference still generations/edits (plus one separate Shot Explorer output) in Google Flow via Nano Banana 3, at 1K. Each displayed 0 Flow credits. Actual monetary debit and remaining image quota were not independently verified. Video generation has not started. The displayed quote for one 10-second clip is 30 credits; six first attempts would be 180 credits before retakes. The voice picker is available; actual speaker assignment and Persian pronunciation remain untested. No private login details, personal images or sensitive project account identifiers are retained in this public sample.
+Image reference generation/edit quotes were 0 Flow credits in tested standard composer; quota and individual debit not independently checked. Four exploratory video test quotes: 18 + 6 + 6 + 6 = 36 credits, actual debits not all verified. Earlier 10s 720p quote 30 credits is final-quality target only (180 credits for six final first attempts, excluding retakes and previews); estimate 10 credits for 10s 360p from checked per-second quote, recheck before execution. Exact final speech and speaker assignment still await review. No private login details, personal images or sensitive project account identifiers are retained in this public sample.
 
 ## Next
-Test complete rotation from v4 to inspect and refine the rear shape; then separate praise and reusable character setup, then ask which selected reference/scene direction to refine or create. Build approved storyboard stills in small batches, test one authorized pilot after checking displayed credit cost, review voice/identity/continuity, and only then produce remaining clips. User may independently revisit a character or story branch without restarting every dimension.
+Review T04 voice, then design the non-identifiable protagonist and remaining scene/prop references. Keep approved character images locked. Build approved storyboard stills in small batches, test one authorized pilot after checking displayed credit cost, review voice/identity/continuity, and only then produce remaining clips. User may independently revisit a character or story branch without restarting every dimension.
 
 ## Independent director's review — proposals (not approved changes)
 - On a small vertical phone display an 8 cm mascot may become too small to read. In the first board/pilot, review facial expression, device context and subtitle safe area at phone size; preserve the approved physical scale through composition rather than enlargement.
 - Product-demo comprehension: ensure the first two seconds visually convey a useful assistant, not simply a decorative fantasy orb. Keep exact approved dialogue; evaluate visual hook before proposing a change.
-- Voice consistency, two-speaker English speech and Persian dub synchronization are high-risk; verify pronunciation, timing and speaker assignment in one pilot before committing the remaining clips. Prefer available built-in voice references if suitable.
+- Voice consistency, two-speaker Persian speech and optional Persian dub synchronization are high-risk; verify pronunciation, timing and speaker assignment in one pilot before committing the remaining clips. Prefer available built-in voice references if suitable.
 
 ## Flow tool integration (verified UI, 2026-12-25)
 - Character editor accepts a description and image upload/project reference; create reusable Rosa after the two neutral multi-angle references and voice are reviewed. Director confirmed that her body rotates and appears volumetric/3D. A 3D appearance is not an editable 3D asset.
@@ -73,3 +73,9 @@ Director accepted v9 praise still; use v4 / v7 as neutral references and v9 only
 
 ## T03 English voice pilot — technical partial review
 Original MP4 decoded: 360×640 H264 at 24fps for 6.000s, AAC stereo 48kHz 6.037s. Twelve sampled half-second frames: front-facing recognizable white six-lobed form, stable simple eyes and unblushed cheeks, small mouth opens/closes during approximate speech interval and returns neutral at end; no cuts or extra visible subject. Signal above -35dB at approximately 1.10–1.47, 2.03–2.68, 3.36–4.23, 4.59–5.38s; mean -16.6dB, peak -0.1dB. Exact spoken words, voice identity, pronunciation, timbre and background-audio content not independently listened/transcribed. Director listening review pending. Original delivered without re-encoding. Quote 6 credits, actual debited amount not independently verified.
+
+## Voice Lab creation and Persian restoration
+Director explicitly reverted English-first to Persian generation for Persian mouth timing with optional same-language dubbing, and approved voice style: adult feminine, light, cheerful, subtle playfulness, not childish. Preserve previous English drafts and T03 as history only. Exact original Persian speech reinstated; no other story or visual changes. Native Character info updated; separate new custom Persian voice Rosa Persian — Playful saved from Despina and attached; original calm Persian and English voices retained. T04 360p/6s/9:16 Ingredients x1 at displayed 6 credits, fixed front, same Persian sample to compare with prior T01; pending actual review.
+
+## T04 playful Persian audition — technical partial review
+T04 original MP4: 360×640 H264 24fps for 6.000s, AAC stereo 48 kHz 6.037s. Twelve sampled half-second frames: recognizable fixed frontal white lobed character, gentle hover, neutral cheeks, animated small smile/open mouth during line and closed smile at end, no extra subject/cut. Approximate above −35 dB windows 0.77–1.35, 1.74–2.77, 3.29–4.42, 4.60–5.33s; mean −17.0 dB, peak 0.0 dB (check for clipping in final mix). Exact spoken Persian, voice quality, lip-sync phoneme timing and music absence not independently heard/transcribed; director listening review pending. Original delivered. Quote 6 credits, actual charge not independently verified.
