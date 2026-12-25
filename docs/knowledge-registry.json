@@ -623,6 +623,38 @@
         "result": "partial"
       },
       "limitations": "Do not present recreated graphic cards as UI screenshots. Check permissions for every media excerpt and publication destination independently; delivery privately is not public publication approval."
+    },
+    {
+      "id": "gemini4-live-high-persian-narration",
+      "kind": "provider-capability",
+      "owner": "ovd-voice-lab",
+      "status": "verified",
+      "eligible_scope": "Standalone Persian voice audition and multi-passage narration through authorized Gemini 4 Live API, HIGH thinking and Despina; recheck current entitlement, model and cost, and obtain director acceptance for each project.",
+      "source": "ovd-voice-lab/references/gemini-live-narration.md",
+      "checked_on": "2026-12-26",
+      "test": {
+        "procedure": "Check authenticated model metadata, open official Live API with AUDIO, HIGH, Despina and output transcription; send five approved Persian passages sequentially; collect PCM and compare transcript; mix with existing score and check full decode.",
+        "expected": "Five complete Persian recordings with consistent preset and matching transcript, a synchronized playable mix, director listening acceptance.",
+        "actual": "Official model metadata HTTP 200; setup complete; five turns returned IDLE, PCM 24 kHz mono, all five transcripts matched. 46.458s 720x1280 export decoded, encoded picture hash unchanged. Director explicitly accepted the voice.",
+        "result": "pass"
+      },
+      "limitations": "Not a lip-sync test, not a guarantee of exact pronunciation in later passages or same voice as Flow. Actual billing not verified; use authorized credentials only and stop on provider denial. No public media publication."
+    },
+    {
+      "id": "offline-tiny-ava-persian-narration",
+      "kind": "workflow",
+      "owner": "ovd-voice-lab",
+      "status": "tested",
+      "eligible_scope": null,
+      "source": "https://huggingface.co/mehdi-hf/tiny-ava",
+      "checked_on": "2026-12-26",
+      "test": {
+        "procedure": "Run public ONNX Persian female Mana preset locally using manually phonemized five passages; mix with existing soundtrack and deliver privately for listening.",
+        "expected": "Natural Persian voice fitting the director's character brief.",
+        "actual": "Technically playable export but director rejected the voice quality.",
+        "result": "fail"
+      },
+      "limitations": "Rejected for this creative use; do not silently substitute. This says nothing about unrelated tasks or later model versions."
     }
   ]
 }
