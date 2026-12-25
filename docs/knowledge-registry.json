@@ -555,10 +555,10 @@
       "test": {
         "procedure": "Native Omni audio-only edit per wrong pronunciation with exact target, phonetic contrast, original voice/timing instructions. Download 360p candidate, measure sample correlation lag versus original, patch only affected utterance with tapered boundaries; keep original video and other approved utterance.",
         "expected": "Correct targeted phonetic utterance without changing visuals/other voice; alignment and full export decode.",
-        "actual": "Two native edits, audio lag 0.04267s each, similar samples, local patch and full decode succeeded. Actual corrected phonemes still await director listening.",
-        "result": "partial"
+        "actual": "Two native edits, audio lag 0.04267s each, similar samples, local patch and full decode succeeded. Actual corrected phonemes still await director listening. Director listened to R02 on 2026-12-26 Tehran time and confirmed BOTH pronunciation errors remain.",
+        "result": "fail"
       },
-      "limitations": "Do not infer correct pronunciation from waveform similarity or syntactically valid prompt. Verify phoneme, voice identity and lip-sync with listening. Numeric native edit quote not exposed."
+      "limitations": "Do not infer correct pronunciation from waveform similarity or syntactically valid prompt. Verify phoneme, voice identity and lip-sync with listening. Numeric native edit quote not exposed. This trial did not fix either target word; do not promote as a pronunciation correction. Choose alternate script or isolated dub with verified voices."
     },
     {
       "id": "local-dialogue-score-ducked-preview-assembly",

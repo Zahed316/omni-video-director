@@ -206,3 +206,6 @@ Director listened to R01 and found these issues: Rosa said چِشم rather than 
 ## Export and review
 - H264 360×640/24 fps 58.083333s; AAC stereo 48kHz 58.083s; MP4 4,642,254 bytes, full decode successful. All six visual scenes present; opening/title, captions, transitions and praise-only blush reviewed visually. R02 delivered privately for joint review. No paid high-resolution production or public upload.
 - Reproducible sample-free score and edit scripts in this project folder: `rosa_score.py` and `build_preview_r02.py`. Inputs are privately retained generated video files; they are not published with these scripts. The prior R01 script produces the source ASS style used by R02. Run from a workspace containing the exact source files named in the scripts.
+
+## R02 listening result (2026-12-26 Tehran)
+Director confirmed both target words still pronounced incorrectly after the native edit/audio patch. Treat correction workflow as failed for phonetics even though technical delivery succeeded. No automatic repeat. Director to choose between equivalent, easier-to-pronounce alternative lines (separate title still names Drive) and keeping exact wording with separately verified dubbing.
