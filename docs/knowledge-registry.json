@@ -527,6 +527,22 @@
         "result": "partial"
       },
       "limitations": "Only two garment samples and one approved output; not guarantee of exact garment structure or identity stability. No third-party face used. CC attribution/crop license documented; do not publish source or adaptations without licensing review. 0-credit standard image quote, actual individual debit unverified."
+    },
+    {
+      "id": "flow-dual-character-persian-pilot",
+      "kind": "workflow",
+      "owner": "flow-production",
+      "status": "tested",
+      "eligible_scope": null,
+      "source": "examples/a-day-with-rosa/pilot-review-P01.md",
+      "checked_on": "2026-12-25",
+      "test": {
+        "procedure": "Native protagonist v5 with saved T07 voice, native Rosa v4/v7 with Playful, closed-lid home derivative and isolated phone; four composer ingredients. Verify 10s 360p 9:16 x1 Omni Ingredients displayed quote 10; submit one authorized C01. Inspect original history and sample frames/audio signal.",
+        "expected": "Two exact sequential Persian voices, wardrobe and closed laptop, palm-size neutral Rosa without detached ring, one calm shot.",
+        "actual": "Four inputs confirmed; actual 360×640 24fps 10s H264 and AAC, speech-like signal in intended windows, closed laptop and wardrobe, phone lift; oversized Rosa with detached violet ring. Audio content/voice IDs and sync unverified pending listening.",
+        "result": "partial"
+      },
+      "limitations": "Two Character bindings can be attached in UI, but correct spoken voice assignments and Persian accuracy not yet proven. Correct literal halo ambiguity and physical scale before final. Quote 10 not actual independent debit."
     }
   ]
 }
