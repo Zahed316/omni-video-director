@@ -2,7 +2,7 @@
   "schema_version": 1,
   "title": "A Day with Rosa",
   "status": "planning",
-  "revision": 30,
+  "revision": 31,
   "profile": {
     "surface": "Google Flow",
     "model": "Omni 1.2 Flash",
@@ -51,7 +51,7 @@
     "assets": {
       "status": "pending",
       "evidence": null,
-      "note": "Director-approved Rosa v4/v7/v9/T04 and protagonist v1/T07 male Persian voice. Both native Character references and independent voices verified in respective pickers. Next: environment/prop references (home, cafe, street), then storyboard and C01 two-speaker pilot."
+      "note": "Director-approved Rosa v4/v7/v9/T04 and protagonist v1/T07 male Persian voice. Home style chosen: modest realistic home, wooden desk, warm daylight, subtle Balochi details. Home reference, cafe/street/props and boards pending."
     },
     "storyboard": {
       "status": "pending",
@@ -101,7 +101,7 @@
     {
       "id": "@HomeDesk",
       "role": "location",
-      "description": "Modest contemporary home, wooden desk, laptop and phone.",
+      "description": "Modest realistic contemporary home in southeastern Iran with subtle Balochi-inspired details, warm morning window light from the left, simple wooden desk, generic laptop and phone; restrained, uncluttered composition. Director selected visual identity; specific accent and actual reference pending.",
       "status": "planned"
     },
     {
