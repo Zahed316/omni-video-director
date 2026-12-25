@@ -495,6 +495,22 @@
         "result": "partial"
       },
       "limitations": "Good for review, not exact semantics, angle, scale or props. Correct individual constraints before render. Do not pass whole grid into video. At 1K cells <=378×672 before gutters; detail reference should be standalone. Actual individual debit unverified."
+    },
+    {
+      "id": "flow-contact-sheet-targeted-correction",
+      "kind": "workflow",
+      "owner": "flow-production",
+      "status": "tested",
+      "eligible_scope": null,
+      "source": "examples/a-day-with-rosa/production-report.md",
+      "checked_on": "2026-12-25",
+      "test": {
+        "procedure": "Edit each original board as single image ingredient, 1K vertical Low x1 with explicit constraints: palm-size width, rear-only man, C01 closed lid. Then C01 v3 with exact native T07 rear frame, then standalone 9:16 with rear frame and original home/neutral Rosa.",
+        "expected": "Closed lid in all C01 frames, small Rosa, strict rear privacy while preserving composition; compare test to v1/v2.",
+        "actual": "All six v2 smaller Rosa, C01 closed lid all panels, location/action/praise-only blush broadly preserved. Side profile persists, C03 axis inconsistency persists. C01 v3 with rear frame and standalone candidate still show some profile; precise scale not proven.",
+        "result": "partial"
+      },
+      "limitations": "Strong source image composition can override explicit angle edit even with exact rear guide. Do not retry endlessly or mark rear-only correction verified. Consider face-excluding tighter shot/crop or checked pilot; maintain optional Persian dub and explicit director approval. Standard image quote 0; actual debit unverified."
     }
   ]
 }
