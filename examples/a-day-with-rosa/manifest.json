@@ -2,7 +2,7 @@
   "schema_version": 1,
   "title": "A Day with Rosa",
   "status": "planning",
-  "revision": 34,
+  "revision": 35,
   "profile": {
     "surface": "Google Flow",
     "model": "Omni 1.2 Flash",
@@ -174,12 +174,13 @@
         "@Rosa",
         "@HomeDesk",
         "@Phone",
+        "@Laptop",
         "@RosaVoice",
         "@NarratorVoice"
       ],
       "boundary": "opening",
-      "start": "At sunrise, from behind the protagonist's shoulder, right hand near phone, neutral Rosa floating beside phone.",
-      "end": "Phone lifted in right hand, neutral Rosa turned three-quarter toward the phone.",
+      "start": "At sunrise, from behind the protagonist's shoulder, right hand near phone, neutral Rosa floating beside phone. Same laptop closed on the desk throughout C01.",
+      "end": "Phone lifted in right hand, neutral Rosa turned three-quarter toward the phone. Laptop remains closed.",
       "dialogue": [
         {
           "speaker": "Protagonist",
@@ -273,7 +274,7 @@
       ],
       "boundary": "intentional time/location cut",
       "start": "Noon at cafe table with laptop and mug, protagonist seated, behind-shoulder view, Rosa neutral beside screen.",
-      "end": "Right hand approaches touchpad, Rosa neutral on screen-right.",
+      "end": "Right hand approaches the touchpad of the same laptop, Rosa neutral on screen-right, same mug and left window light.",
       "dialogue": [
         {
           "speaker": "Protagonist",
@@ -319,7 +320,7 @@
         "@NarratorVoice"
       ],
       "boundary": "intentional match cut",
-      "start": "Intentional match cut at cafe; a new related view shows right hand near touchpad and Rosa neutral beside screen.",
+      "start": "Intentional match cut at cafe; a new related view shows right hand near the same touchpad, Rosa neutral on screen-right, same mug and left window light.",
       "end": "Rosa and laptop storyboard visible, hand relaxes beside touchpad; neutral cheeks.",
       "dialogue": [
         {

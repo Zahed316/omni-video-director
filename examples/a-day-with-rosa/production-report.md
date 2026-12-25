@@ -15,16 +15,16 @@
 |---|---|
 | Detailed brief | Approved |
 | Profile | Omni 1.2 Flash, Ingredients, 9:16, x1; preview 360p; 720p final only after approval. Recheck quote. |
-| Assets | v4/v7/v9 approved; Persian playful voice approved, remaining scene/prop/protagonist refs pending |
+| Assets | Both characters and Persian voice references approved (Rosa T04, protagonist T07); home v1 master approved; cafe, street and prop continuity pending |
 | Boards | Written drafts refreshed with approved v4; visual boards still pending |
-| Pilot / clips | Four exploratory character tests; no production pilot or clip accepted |
+| Pilot / clips | Seven exploratory character tests; no production pilot or clip accepted |
 | Assembly / public release | Pending |
 
 ## Costs and provenance
-Image reference generation/edit quotes were 0 Flow credits in tested standard composer; quota and individual debit not independently checked. Four exploratory video test quotes: 18 + 6 + 6 + 6 = 36 credits, actual debits not all verified. Earlier 10s 720p quote 30 credits is final-quality target only (180 credits for six final first attempts, excluding retakes and previews); estimate 10 credits for 10s 360p from checked per-second quote, recheck before execution. Exact final speech and speaker assignment still await review. No private login details, personal images or sensitive project account identifiers are retained in this public sample.
+Image reference generation/edit quotes were 0 Flow credits in tested standard composer; quota and individual debit not independently checked. Seven exploratory video test quotes: 18 + 6 + 6 + 6 + 4 + 4 + 4 = 48 credits, actual debits not all verified. Earlier 10s 720p quote 30 credits is final-quality target only (180 credits for six final first attempts, excluding retakes and previews); estimate 10 credits for 10s 360p from checked per-second quote, recheck before execution. Exact final speech and speaker assignment still await review. No private login details, personal images or sensitive project account identifiers are retained in this public sample.
 
 ## Next
-T04 voice approved; now design the non-identifiable protagonist and remaining scene/prop references. Keep approved character images locked. Build approved storyboard stills in small batches, test one authorized pilot after checking displayed credit cost, review voice/identity/continuity, and only then produce remaining clips. User may independently revisit a character or story branch without restarting every dimension.
+Both voices and character references approved; home layout accepted. Continue cafe, street and remaining prop references. Keep approved character images locked. Build approved storyboard stills in small batches, test one authorized pilot after checking displayed credit cost, review voice/identity/continuity, and only then produce remaining clips. User may independently revisit a character or story branch without restarting every dimension.
 
 ## Independent director's review — proposals (not approved changes)
 - On a small vertical phone display an 8 cm mascot may become too small to read. In the first board/pilot, review facial expression, device context and subtitle safe area at phone size; preserve the approved physical scale through composition rather than enlargement.
@@ -117,3 +117,6 @@ Home accent selected: one small framed Balochi needlework panel. Source-informed
 Director authorized one home reference. Nano Banana 3 Image, 9:16, 1K, Low thinking, x1, displayed 0 credits; original JPEG 756×1344 inspected. Named Home Desk v1 — Balochi Accent in private project. Left window and sheer curtain, cream walls, warm sunlight, wooden desk, black office chair, small geometric stitched-style framed accent left beside desk, muted rug, small shelf, blank dark phone and ceramic cup. Space clear on center/right above desk. Laptop is open rather than closed as requested; room layout suitable as candidate but set dressing/prop state control partial. Correct in C01 plate or shot-specific prompt, keep master layout. Actual material/hand stitch authenticity not inferred from generated image. No people, logo or legible private information observed. Original delivered; director acceptance pending. Segmentation controls observed for laptop, smartphone, wall, floor, desk, chair, frame, rug, curtain, shelf, mug; no edit or extraction run.
 
 Director accepted home v1 reference layout after delivery and selected cafe next. Shot-specific laptop state and actual set continuity remain to be checked.
+
+## Written continuity preflight
+C01 now explicitly keeps the same laptop closed at opening, ending and throughout the shot; C02 opens it without changing the home layout. If a visible lid is wrong in the first board, propose a laptop-only variation from the accepted master; no edit performed. For the deliberate cafe match cut, compare C03 final and C04 first board panels for right hand near same touchpad, neutral Rosa on screen-right, same mug and left window light; the camera angle may change. C05 retains the cafe with warmer light and phone action. This is a written preflight, not a rendered or approved board. Exact Persian dialogue, Ingredients and existing approvals unchanged. A 2×2 contact sheet is a review aid; use a standalone vertical still when a detailed video reference is needed.

@@ -1,16 +1,16 @@
 # A Day with Rosa — storyboard / visual plan
 
-**Written boards only.** No contact sheets or video clips generated in this revision. After approved master assets and capability verification, use a small 2×2 contact sheet of four authored 9:16 compositions for each scene as a *review* tool; crop or separately produce individual stills if needed. Do not feed contact-sheet grids into video generation. Use current available Flow controls.
+**Written boards only.** No contact sheets or video clips generated in this revision. After approved master assets and capability verification, use a small 2×2 contact sheet of four authored 9:16 compositions for each scene as a *review* tool; crop or separately produce individual stills if needed. Do not feed contact-sheet grids into video generation. At the observed 756×1344 master resolution, a 2×2 sheet has cells no larger than 378×672 before gutters; review composition with the sheet, but use a clean standalone vertical reference for video when a detailed still is needed. Use current available Flow controls.
 
 ## C01 | شروع روز
 - Location: warm sunrise in a modest home office, wooden desk and tea cup.
 - Attach required approved references from manifest; internal handles are not UI tags.
-- Opening: At sunrise, from behind the protagonist's shoulder, right hand near phone, neutral Rosa floating beside phone.
-- Ending: Phone lifted in right hand, neutral Rosa turned three-quarter toward the phone.
-- Panel A (0s): behind shoulder, phone rests on desk and neutral Rosa hovers just beside it.
+- Opening: At sunrise, from behind the protagonist's shoulder, right hand near phone, neutral Rosa floating beside phone. Same laptop closed on the desk throughout C01.
+- Ending: Phone lifted in right hand, neutral Rosa turned three-quarter toward the phone. Laptop remains closed.
+- Panel A (0s): behind shoulder, phone rests on desk and neutral Rosa hovers just beside it; same laptop closed.
 - Panel B (2s): hand lifts phone; Rosa's face follows screen.
 - Panel C (5–7s): Rosa replies, neutral cheeks, soft smile.
-- Panel D (9–10s): hand holds phone steady, Rosa face visible.
+- Panel D (9–10s): hand holds phone steady, Rosa face visible; laptop still closed.
 - Camera: over-the-shoulder / rear view, slowly closer. Begin focused on the phone and shift gently to Rosa's eyes during her reply.
 - Sound: morning birds, quiet room and soft contact of tea cup. Dialogue from manifest, no speech in still-generation prompt.
 - Cut: opening. Confirm identity, face visibility, props, lighting and cheek state before accepting board.
@@ -18,7 +18,7 @@
 **Copyable still-board prompt — only after reference images are approved:**
 
 ```text
-Generate a single four-panel 2×2 storyboard contact sheet showing exactly four authored moments of a vertical cinematic scene in warm sunrise in a modest home office, wooden desk and tea cup. Each panel is a separate 9:16 composition and must preserve the attached character and prop references. Camera behind an adult man in a charcoal shirt; his face is not visible. The 8 cm hovering Rosa mascot matches the approved v4: glossy white softly six-lobed 3D Dot-like body, fixed violet halo, two simple dark-plum oval eyes at close spacing, faint brows and mouth visible during speech or smiles. No limbs. Her facial features stay attached during gentle body rotation. Panel A: behind shoulder, phone rests on desk and neutral Rosa hovers just beside it. Panel B: hand lifts phone; Rosa's face follows screen. Panel C: Rosa replies, neutral cheeks, soft smile. Panel D: hand holds phone steady, Rosa face visible. No pink cheek blush in any panel. No extra actions, extra subjects, generated speech, text, captions, labels or private data. Output only the finished four-panel image, no extra frames.
+Generate a single four-panel 2×2 storyboard contact sheet showing exactly four authored moments of a vertical cinematic scene in warm sunrise in a modest home office, wooden desk and tea cup. Each panel is a separate 9:16 composition and must preserve the attached character and prop references. Camera behind an adult man in a charcoal shirt; his face is not visible. The 8 cm hovering Rosa mascot matches the approved v4: glossy white softly six-lobed 3D Dot-like body, fixed violet halo, two simple dark-plum oval eyes at close spacing, faint brows and mouth visible during speech or smiles. No limbs. Her facial features stay attached during gentle body rotation. The same laptop is closed on the desk in all four panels; preserve the approved home master layout. Panel A: behind shoulder, phone rests on desk and neutral Rosa hovers just beside it. Panel B: hand lifts phone; Rosa's face follows screen. Panel C: Rosa replies, neutral cheeks, soft smile. Panel D: hand holds phone steady, Rosa face visible. No pink cheek blush in any panel. No extra actions, extra subjects, generated speech, text, captions, labels or private data. Output only the finished four-panel image, no extra frames.
 ```
 
 ## C02 | تحلیل بازار
@@ -70,12 +70,12 @@ Generate a single four-panel 2×2 storyboard contact sheet showing exactly four 
 - Panel D (9–10s): Rosa and laptop remain visible, hand relaxes.
 - Camera: over-the-shoulder / rear view, slowly closer. Shift gently from storyboard thumbnails to Rosa's eyes and smile without losing the overall context.
 - Sound: touchpad tap, soft cafe room tone. Dialogue from manifest, no speech in still-generation prompt.
-- Cut: intentional match cut. Confirm identity, face visibility, props, lighting and cheek state before accepting board.
+- Cut: intentional match cut. Compare C03 panel D and C04 panel A side-by-side: same hand near touchpad, neutral Rosa screen-right, same mug and light direction; only the related camera angle changes. Confirm identity, face visibility, props, lighting and cheek state before accepting board.
 
 **Copyable still-board prompt — only after reference images are approved:**
 
 ```text
-Generate a single four-panel 2×2 storyboard contact sheet showing exactly four authored moments of a vertical cinematic scene in the same unbranded cafe and wooden table, warm daylight from left. Each panel is a separate 9:16 composition and must preserve the attached character and prop references. Camera behind an adult man in a charcoal shirt; his face is not visible. The 8 cm hovering Rosa mascot matches the approved v4: glossy white softly six-lobed 3D Dot-like body, fixed violet halo, two simple dark-plum oval eyes at close spacing, faint brows and mouth visible during speech or smiles. No limbs. Her facial features stay attached during gentle body rotation. Panel A: new related angle at same cafe, hand near touchpad. Panel B: screen displays fictional storyboard thumbnails. Panel C: Rosa listens with a curious eyebrow and answers. Panel D: Rosa and laptop remain visible, hand relaxes. No pink cheek blush in any panel. No extra actions, extra subjects, generated speech, text, captions, labels or private data. Output only the finished four-panel image, no extra frames.
+Generate a single four-panel 2×2 storyboard contact sheet showing exactly four authored moments of a vertical cinematic scene in the same unbranded cafe and wooden table, warm daylight from left. Each panel is a separate 9:16 composition and must preserve the attached character and prop references. Camera behind an adult man in a charcoal shirt; his face is not visible. The 8 cm hovering Rosa mascot matches the approved v4: glossy white softly six-lobed 3D Dot-like body, fixed violet halo, two simple dark-plum oval eyes at close spacing, faint brows and mouth visible during speech or smiles. No limbs. Her facial features stay attached during gentle body rotation. Panel A: new related angle at same cafe, right hand near same touchpad as C03 ending, neutral Rosa screen-right, same mug and left window light. Panel B: screen displays fictional storyboard thumbnails. Panel C: Rosa listens with a curious eyebrow and answers. Panel D: Rosa and laptop remain visible, hand relaxes. No pink cheek blush in any panel. No extra actions, extra subjects, generated speech, text, captions, labels or private data. Output only the finished four-panel image, no extra frames.
 ```
 
 ## C05 | مدیریت سرور
