@@ -511,6 +511,22 @@
         "result": "partial"
       },
       "limitations": "Strong source image composition can override explicit angle edit even with exact rear guide. Do not retry endlessly or mark rear-only correction verified. Consider face-excluding tighter shot/crop or checked pilot; maintain optional Persian dub and explicit director approval. Standard image quote 0; actual debit unverified."
+    },
+    {
+      "id": "flow-garment-photo-guided-wardrobe",
+      "kind": "workflow",
+      "owner": "ovd-character-lab",
+      "status": "tested",
+      "eligible_scope": null,
+      "source": "examples/a-day-with-rosa/wardrobe-research.md",
+      "checked_on": "2026-12-25",
+      "test": {
+        "procedure": "Use real garment-only CC BY-SA reference crop from Chabahar and headless corroborating example; v3/v4 bind both plus old v1 fictional character; v5 drop old silhouette and use both clothes + textual fictional identity. Review actual v5, director acceptance, replace native portrait only and reopen verify same voice.",
+        "expected": "Better Balochi garment shape while preserving approved color, haircut/no hat and non-identifiable angle; recipient approval, no accidental voice change.",
+        "actual": "v2 text rejected, v3/v4 remained slim, v5 fuller folds and sandals; wardrobe director approved, original 756×1344 JPEG; current native portrait and unchanged named T07 voice verified upon reopening. New stance/footwear differed; same identity not pixel-proven.",
+        "result": "partial"
+      },
+      "limitations": "Only two garment samples and one approved output; not guarantee of exact garment structure or identity stability. No third-party face used. CC attribution/crop license documented; do not publish source or adaptations without licensing review. 0-credit standard image quote, actual individual debit unverified."
     }
   ]
 }

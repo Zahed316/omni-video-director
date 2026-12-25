@@ -79,3 +79,5 @@ Director explicitly accepted the limited side profile of the fictional protagoni
 
 ## Male wardrobe correction
 Director requested authentic Chabahar Balochi attire before pilot, then selected simple ivory-white fabric and no head covering. Preserve original hair/build, limited fictional profile, T07 voice. Research and design in [wardrobe notes](wardrobe-research.md). Supersedes only old charcoal clothing, not narrative/framing/other references. V2 sheets accepted as composition guides but visually outdated for wardrobe; pilot paused until revised reference accepted.
+
+Director rejected v2 costume and requested actual photos attached. v5 garment-led generation accepted explicitly, native character portrait replaced, unchanged T07 verified. User requested clearing extra unapproved images; moved nine definite rejected/superseded drafts to trash only, retaining sources/approved assets. Pilot C01 offered and awaits new authorization.

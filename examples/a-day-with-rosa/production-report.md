@@ -157,3 +157,16 @@ C01 v3 was deliberately labeled partial, not promoted. Continue only after direc
 Director accepted existing limited rear-three-quarter fictional profile and v2 composition; no direct face/real likeness. All 12 Persian utterances in six prompt blocks verified in exact sequence against manifest, approved asset refs resolved, 60s total (6×10s), intentional cuts and C03/C04 matched anchors; C01 closed lid, C06 selective praise glow, no generated captions/music/private data. Written audit complete; live mode, voice binding and exact quote verification and explicit pilot authorization still pending. No new generation.
 
 Director paused pilot and changed protagonist wardrobe to simple off-white Balochi clothing without headwear. Chabahar documentary photo study and Iranica garment construction documented in wardrobe-research.md. Existing hair, fictional identity, T07 voice, all other masters and v2 composition choices preserved; native reference and dependent wardrobe still review pending. No new video or pilot authorized.
+
+## Wardrobe result and gallery cleanup
+Four wardrobe still attempts v2–v5, 1K Low x1 standard image composer displayed 0 credits; actual individual debit unverified. v2 rejected, v3 and v4 partial despite uploaded licensed garment photos, v5 actual director-approved; no additional character voice or video generation. Native current image added from project and unchanged saved T07 voice verified after reopening. Nine explicitly rejected/extra unapproved independent images moved to reversible Flow Trash, each confirmation toast observed and names absent in gallery; no permanent deletion. Retained approved V4/V7/V9 Rosa, references, historic approved v1 protagonist and accepted board compositions, current v5 and both licensed garment images.
+- Protagonist v2 — Ivory Balochi Wardrobe
+- Protagonist v3 — Photo Guided (Partial)
+- Protagonist v4 — Garment First (Partial)
+- C01 Camera Test — Rear Candidate
+- C01 Board v3 — Rear Test (Partial)
+- Rosa v5 — Neutral Turn Draft
+- Rosa v6 — Shot Explorer Side
+- Shot - 📐 side
+- Rosa v8 — Praise Blush (duplicate)
+Source provenance in wardrobe-research.md. All current masters approved; previous composition boards approved for visual planning only, old clothing excluded from video refs. Live audit and new explicit pilot authorization pending.
