@@ -43,3 +43,13 @@ Then try “Keep the camera fixed, make it silent, and finish.” Check that the
 [Google video prompt guide](https://docs.cloud.google.com/gemini/platform/models/video/video-gen-prompt-guide) · [Best practices](https://docs.cloud.google.com/gemini/platform/models/video/best-practice) · [Gemini Omni 1.2 Flash](https://docs.cloud.google.com/gemini/platform/models/gemini/omni-1-2-flash)
 
 The interview format and shortcuts are OVD design choices. This is an independent skill.
+
+## Multi-skill production pipeline
+
+- [OVD](ovd/SKILL.md) — creative direction, text-only prompts and 11 dimensions.
+- [Flow Production](flow-production/SKILL.md) — reference assets, storyboard, image/video production and reviewing accepted takes.
+- [Flow Orchestrator](flow-orchestrator/SKILL.md) — staged handoffs, resume, approvals, and next-step routing.
+- [Upstream reference archive](upstream/README.md) — pinned and licensed selected materials from three projects with explicit reconciliation against official documentation.
+- [Example: A Day with Rosa](examples/a-day-with-rosa/README.md) — six-clip sample in planning; no rendered video yet.
+
+Run the read-only local validator: `python scripts/next_stage.py examples/a-day-with-rosa/manifest.json`. Run text-only tests: `python -m unittest discover -s tests -v`. Neither command calls Flow or consumes credits.

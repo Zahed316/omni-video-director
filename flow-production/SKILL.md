@@ -37,6 +37,10 @@ Generate one representative clip first; view and listen to actual media before m
 
 Add accepted clips to Scenebuilder or a suitable editor, order and trim, validate total runtime, shared framing, continuity, dialogue, captions if requested, audio levels and fade. Inspect actual rendered export before claiming completion. Export deliverables; don't publish unless independently requested. Log all stages with status and actual costs where visible. If a capability is unavailable, state the limitation and propose a mode that preserves the user's goal without pretending it exists.
 
+## Integrate with the orchestrator and upstream references
+
+For an end-to-end project, use `flow-orchestrator/SKILL.md` as the stage router. The project manifest records the creative brief, observed profile, asset approvals, timed clip map, boundary states, and actual outputs. Read `upstream/README.md` for the pinned reference sources, licensing and documented discrepancies; do not execute or adopt archived instructions blindly. The storyboard is a human review aid, not a video frame itself: a contact sheet can contain four authored states of a ten-second clip, but attach individual approved stills or actual asset references to supported video modes. Preserve one stable master per recurring asset, use a physical-state ledger, and verify exact Persian dialogue and identity through actual rendered output. Use `scripts/next_stage.py` for text-only stage/manifest checks, then perform a separate visual/audio review. Do not treat mechanical validation as semantic approval or generation permission.
+
 ## References
 
 Authoritative, version-sensitive:

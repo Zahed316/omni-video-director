@@ -1,0 +1,265 @@
+{
+  "schema_version": 1,
+  "title": "A Day with Rosa",
+  "status": "planning",
+  "revision": 1,
+  "profile": {
+    "surface": "Google Flow",
+    "model": "Omni Flash 1.2",
+    "aspect_ratio": "9:16",
+    "total_seconds": 60,
+    "resolution": "unconfirmed",
+    "capabilities_verified": false,
+    "duration_limits": {
+      "min": 3,
+      "max": 10
+    },
+    "credit_quote": null
+  },
+  "constraints": {
+    "language": "fa",
+    "music": false,
+    "subtitles": false,
+    "privacy": "Fictional non-identifiable protagonist; no account details or actual financial claims"
+  },
+  "stages": {
+    "brief": {
+      "status": "approved",
+      "evidence": "User selected concept, length, orb, cinematic realism, Persian dialogue and portrait frame."
+    },
+    "profile": {
+      "status": "pending",
+      "evidence": null
+    },
+    "assets": {
+      "status": "pending",
+      "evidence": null
+    },
+    "storyboard": {
+      "status": "pending",
+      "evidence": null
+    },
+    "audit": {
+      "status": "pending",
+      "evidence": null
+    },
+    "pilot": {
+      "status": "pending",
+      "evidence": null
+    },
+    "clips": {
+      "status": "pending",
+      "evidence": null
+    },
+    "assembly": {
+      "status": "pending",
+      "evidence": null
+    },
+    "delivery": {
+      "status": "pending",
+      "evidence": null
+    }
+  },
+  "assets": [
+    {
+      "id": "@Protagonist",
+      "role": "identity",
+      "description": "Non-identifiable adult Iranian man, charcoal shirt; rear and obscured profile.",
+      "status": "planned"
+    },
+    {
+      "id": "@Rosa",
+      "role": "recurring object",
+      "description": "Pearl-white luminous sphere with a violet halo, stable scale and glow.",
+      "status": "planned"
+    },
+    {
+      "id": "@HomeDesk",
+      "role": "location",
+      "description": "Modest contemporary home, wooden desk, laptop and phone.",
+      "status": "planned"
+    },
+    {
+      "id": "@Phone",
+      "role": "prop",
+      "description": "Generic smartphone; no private data.",
+      "status": "planned"
+    },
+    {
+      "id": "@Laptop",
+      "role": "prop",
+      "description": "Generic laptop; no account or credential data.",
+      "status": "planned"
+    },
+    {
+      "id": "@EveningStreet",
+      "role": "location",
+      "description": "Quiet urban street at blue hour.",
+      "status": "planned"
+    },
+    {
+      "id": "@RosaVoice",
+      "role": "voice",
+      "description": "Calm warm Persian female voice, reference to be confirmed.",
+      "status": "planned"
+    },
+    {
+      "id": "@NarratorVoice",
+      "role": "voice",
+      "description": "Natural Persian adult male voice, reference to be confirmed.",
+      "status": "planned"
+    }
+  ],
+  "clips": [
+    {
+      "id": "C01",
+      "seconds": 10,
+      "mode": "Ingredients",
+      "status": "planned",
+      "references": [
+        "@Protagonist",
+        "@Rosa",
+        "@HomeDesk",
+        "@Phone"
+      ],
+      "boundary": "opening",
+      "start": "Man at desk, phone on table; dawn.",
+      "end": "Phone held in right hand, sphere on screen-right above phone.",
+      "dialogue": [
+        {
+          "speaker": "Protagonist",
+          "text": "روزا، امروز از کجا شروع کنیم؟"
+        },
+        {
+          "speaker": "Rosa",
+          "text": "هر کاری داری، بسپار به من."
+        }
+      ]
+    },
+    {
+      "id": "C02",
+      "seconds": 10,
+      "mode": "Ingredients",
+      "status": "planned",
+      "references": [
+        "@Protagonist",
+        "@Rosa",
+        "@HomeDesk",
+        "@Laptop"
+      ],
+      "boundary": "intentional match cut",
+      "start": "Same sphere beside laptop at late morning, phone set down off-screen.",
+      "end": "Man lowers pointing hand, laptop open.",
+      "dialogue": [
+        {
+          "speaker": "Protagonist",
+          "text": "کل بازار اختیار معامله رو بررسی کن."
+        },
+        {
+          "speaker": "Rosa",
+          "text": "چشم، داده‌ها و ریسک‌ها رو بررسی می‌کنم."
+        }
+      ]
+    },
+    {
+      "id": "C03",
+      "seconds": 10,
+      "mode": "Ingredients",
+      "status": "planned",
+      "references": [
+        "@Protagonist",
+        "@Rosa",
+        "@HomeDesk",
+        "@Laptop"
+      ],
+      "boundary": "intentional time cut",
+      "start": "Man at desk later, both hands near keyboard.",
+      "end": "Right hand moving toward laptop touchpad, sphere at screen right.",
+      "dialogue": [
+        {
+          "speaker": "Protagonist",
+          "text": "به گیت‌هاب و گوگل درایوم وصلی؟"
+        },
+        {
+          "speaker": "Rosa",
+          "text": "بله، هر دو وصل هستن."
+        }
+      ]
+    },
+    {
+      "id": "C04",
+      "seconds": 10,
+      "mode": "Frames",
+      "status": "planned",
+      "references": [
+        "@Protagonist",
+        "@Rosa",
+        "@HomeDesk",
+        "@Laptop"
+      ],
+      "boundary": "continuous",
+      "start": "Right hand moving toward laptop touchpad, sphere at screen right.",
+      "end": "Rosa sphere reflected in display; hand relaxed beside touchpad.",
+      "dialogue": [
+        {
+          "speaker": "Protagonist",
+          "text": "روزا، یه ایده رو کارگردانی کنیم؟"
+        },
+        {
+          "speaker": "Rosa",
+          "text": "حتماً، ایده‌ات رو بگو."
+        }
+      ]
+    },
+    {
+      "id": "C05",
+      "seconds": 10,
+      "mode": "Ingredients",
+      "status": "planned",
+      "references": [
+        "@Protagonist",
+        "@Rosa",
+        "@HomeDesk",
+        "@Phone"
+      ],
+      "boundary": "intentional time cut",
+      "start": "Man holding phone in right hand at late afternoon.",
+      "end": "Right hand lowering phone toward table; sphere beside it.",
+      "dialogue": [
+        {
+          "speaker": "Protagonist",
+          "text": "سرور آزمایشی حذف شد؟"
+        },
+        {
+          "speaker": "Rosa",
+          "text": "بله، حذف شد. دیگه هزینه‌ای کم نمی‌شه."
+        }
+      ]
+    },
+    {
+      "id": "C06",
+      "seconds": 10,
+      "mode": "Ingredients",
+      "status": "planned",
+      "references": [
+        "@Protagonist",
+        "@Rosa",
+        "@Phone",
+        "@EveningStreet"
+      ],
+      "boundary": "intentional time/location cut",
+      "start": "Man walking from behind at blue hour, phone held at right side.",
+      "end": "Man and sphere recede, fade to black.",
+      "dialogue": [
+        {
+          "speaker": "Protagonist",
+          "text": "مرسی روزا، امروز خیلی کمکم کردی."
+        },
+        {
+          "speaker": "Rosa",
+          "text": "من همین‌جام، کنار تو."
+        }
+      ]
+    }
+  ]
+}
