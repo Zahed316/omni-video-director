@@ -17,6 +17,7 @@ The accepted source clips were generated in Flow using Omni 1.2 Flash Ingredient
 - [Production report](production-report.md), [production event log](production-log.jsonl)
 - [Flow feature map and custom OVD Shot Inspector](flow-feature-map.md)
 - [Original music composition script](rosa_score.py), [R03 assembly script](build_preview_r03.py), [final 720p script](build_final_720p.py)
+- [Behind-the-scenes workflow and local code](behind-the-scenes.md), [motion graphics script](build_rosa_bts.py) (BTS video delivered privately).
 
 The project records partial and unsuccessful tests (including the unreliable attempts to shrink the mascot and correct pronunciation directly in Flow) instead of conflating generation with approval. R03 was approved after replacing the two troublesome lines with director-approved alternatives and using isolated voice recordings. The fictional protagonist is not a real-person likeness, and market and server interfaces contain no private account details or actual trades.
 

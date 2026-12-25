@@ -607,6 +607,22 @@
         "result": "pass"
       },
       "limitations": "Upscale does not recreate missing native 720p detail; no new provider render. User accepted 360p source, not a separate native visual version."
+    },
+    {
+      "id": "local-source-evidence-motion-graphics",
+      "kind": "workflow",
+      "owner": "flow-orchestrator",
+      "status": "tested",
+      "eligible_scope": null,
+      "source": "examples/a-day-with-rosa/behind-the-scenes.md",
+      "checked_on": "2026-12-26",
+      "test": {
+        "procedure": "Use authorized actual source clips and still references, rewrite workflow into Persian graphic stages, shape text using Pillow RAQM and inspect contact sheet, animate real videos and cards with Python, render via FFmpeg and reuse the original project score. Verify final decode, frame sizes, readable text and music peak.",
+        "expected": "Vertical share-ready BTS explanation that accurately documents workflow without private UI, raw source exposure or invented results.",
+        "actual": "46.458s 720×1280 24fps H264 AAC export decoded, actual references and clips, read-through of nine sampled pages, music peak -7.2 dBFS; original private media not published. User subjective review pending.",
+        "result": "partial"
+      },
+      "limitations": "Do not present recreated graphic cards as UI screenshots. Check permissions for every media excerpt and publication destination independently; delivery privately is not public publication approval."
     }
   ]
 }
