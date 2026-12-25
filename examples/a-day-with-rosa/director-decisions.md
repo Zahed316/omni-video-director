@@ -49,3 +49,5 @@ Director authorized T05 low-cost male voice audition after selecting style; actu
 Director requested natural, less excited male voice after T05. Preserve mid-register friendly timbre and use modest everyday intonation, clear unhurried words. T06 revised audition delivered; voice acceptance pending. Visual body language remains energetic.
 
 Director requested slightly deeper and more natural male voice after T06. Preserve friendly everyday delivery and visual identity; Algieba mid-low candidate with same exact Persian line, T07 delivered for review.
+
+Director accepted T07 as the male voice; use Protagonist Persian — Natural Mid-Low (Algieba). Keep Rosa T04 and both character identities unchanged. Next: location and property design, then boards. Actual final two-speaker dialogue and lip-sync remain unvalidated.
