@@ -1,6 +1,6 @@
 # Production report — A Day with Rosa
 
-**Current status:** creative design and video production profile verified; written storyboard and video prompt package prepared. No production clip has been rendered; exploratory character tests are documented below. Historical sphere images v2/v3 were generated and reviewed; the director has changed the form to Dot-like Blossie. Current approved stills: neutral v4 front, v7 alternate and praise-only v9. Native character uses v4/v7 and candidate playful Persian voice; T04 listening approval pending. v6 is superseded.
+**Current status:** creative design and video production profile verified; written storyboard and video prompt package prepared. No production clip has been rendered; exploratory character tests are documented below. Historical sphere images v2/v3 were generated and reviewed; the director has changed the form to Dot-like Blossie. Current approved stills: neutral v4 front, v7 alternate and praise-only v9. Native character uses v4/v7 and candidate playful Persian voice; T04 voice approved by director. v6 is superseded.
 
 ## Approved creative result
 - 60 seconds, 9:16, six ten-second clips; home → cafe → evening walk.
@@ -15,7 +15,7 @@
 |---|---|
 | Detailed brief | Approved |
 | Profile | Omni 1.2 Flash, Ingredients, 9:16, x1; preview 360p; 720p final only after approval. Recheck quote. |
-| Assets | v4/v7/v9 approved; Persian playful voice pending listening, remaining scene/prop/protagonist refs pending |
+| Assets | v4/v7/v9 approved; Persian playful voice approved, remaining scene/prop/protagonist refs pending |
 | Boards | Written drafts refreshed with approved v4; visual boards still pending |
 | Pilot / clips | Four exploratory character tests; no production pilot or clip accepted |
 | Assembly / public release | Pending |
@@ -24,7 +24,7 @@
 Image reference generation/edit quotes were 0 Flow credits in tested standard composer; quota and individual debit not independently checked. Four exploratory video test quotes: 18 + 6 + 6 + 6 = 36 credits, actual debits not all verified. Earlier 10s 720p quote 30 credits is final-quality target only (180 credits for six final first attempts, excluding retakes and previews); estimate 10 credits for 10s 360p from checked per-second quote, recheck before execution. Exact final speech and speaker assignment still await review. No private login details, personal images or sensitive project account identifiers are retained in this public sample.
 
 ## Next
-Review T04 voice, then design the non-identifiable protagonist and remaining scene/prop references. Keep approved character images locked. Build approved storyboard stills in small batches, test one authorized pilot after checking displayed credit cost, review voice/identity/continuity, and only then produce remaining clips. User may independently revisit a character or story branch without restarting every dimension.
+T04 voice approved; now design the non-identifiable protagonist and remaining scene/prop references. Keep approved character images locked. Build approved storyboard stills in small batches, test one authorized pilot after checking displayed credit cost, review voice/identity/continuity, and only then produce remaining clips. User may independently revisit a character or story branch without restarting every dimension.
 
 ## Independent director's review — proposals (not approved changes)
 - On a small vertical phone display an 8 cm mascot may become too small to read. In the first board/pilot, review facial expression, device context and subtitle safe area at phone size; preserve the approved physical scale through composition rather than enlargement.
@@ -79,3 +79,6 @@ Director explicitly reverted English-first to Persian generation for Persian mou
 
 ## T04 playful Persian audition — technical partial review
 T04 original MP4: 360×640 H264 24fps for 6.000s, AAC stereo 48 kHz 6.037s. Twelve sampled half-second frames: recognizable fixed frontal white lobed character, gentle hover, neutral cheeks, animated small smile/open mouth during line and closed smile at end, no extra subject/cut. Approximate above −35 dB windows 0.77–1.35, 1.74–2.77, 3.29–4.42, 4.60–5.33s; mean −17.0 dB, peak 0.0 dB (check for clipping in final mix). Exact spoken Persian, voice quality, lip-sync phoneme timing and music absence not independently heard/transcribed; director listening review pending. Original delivered. Quote 6 credits, actual charge not independently verified.
+
+## T04 director acceptance
+Director explicitly approved T04 Persian playful voice after receiving actual clip on 2026-12-25. Voice signature accepted for production: Rosa Persian — Playful; keep v4/v7 neutral character identity and v9 only after praise. Do not equate this with validated exact final two-speaker dialogue or dub lip sync. Next: character design for fictional non-identifiable male protagonist, previously confirmed rear/hands/obscured profile, charcoal shirt; preserve Rosa approvals.

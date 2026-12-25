@@ -2,7 +2,7 @@
   "schema_version": 1,
   "title": "A Day with Rosa",
   "status": "planning",
-  "revision": 19,
+  "revision": 20,
   "profile": {
     "surface": "Google Flow",
     "model": "Omni 1.2 Flash",
@@ -51,7 +51,7 @@
     "assets": {
       "status": "pending",
       "evidence": null,
-      "note": "Director approved all three stills v4/v7/v9; character has approved v4 Portrait and v7 Body; director reverted production to Persian for optional same-language dubbing and selected light cheerful subtly playful adult feminine voice. New custom Persian voice saved/attached, T04 audition rendered and inspected; listening/lip-sync review pending. Protagonist voice and scene assets pending."
+      "note": "Director approved all Rosa stills v4/v7/v9 and T04 Persian playful voice. Current native Character v4/v7 with approved Rosa Persian — Playful, v9 expression separate and only after praise. Next: design fictional non-identifiable male protagonist (visual and Persian voice), scene/prop references and boards."
     },
     "storyboard": {
       "status": "pending",
@@ -122,9 +122,9 @@
     {
       "id": "@RosaVoice",
       "role": "voice",
-      "description": "Rosa Persian — Playful, custom Despina: native Iranian Persian, adult feminine light slightly higher pitch, sunny and subtly playful with smiling tone, warm intelligent and clear; lively without rushing or childish cartoon squeak. Same exact Persian sample as prior calm voice. Assigned to current character, listening approval pending.",
-      "status": "generated",
-      "evidence": "Saved distinct named Persian voice from Despina using 46-char sample and performance prompt. Prior English and calm Persian voices preserved as separate references. Current Character picker showed Playful voice and two variants; selected as ingredient. T04 submitted. T04 original MP4: 360×640 H264 24fps for 6.000s, AAC stereo 48 kHz 6.037s. Twelve sampled half-second frames: recognizable fixed frontal white lobed character, gentle hover, neutral cheeks, animated small smile/open mouth during line and closed smile at end, no extra subject/cut. Approximate above −35 dB windows 0.77–1.35, 1.74–2.77, 3.29–4.42, 4.60–5.33s; mean −17.0 dB, peak 0.0 dB (check for clipping in final mix). Exact spoken Persian, voice quality, lip-sync phoneme timing and music absence not independently heard/transcribed; director listening review pending. Original delivered. Quote 6 credits, actual charge not independently verified."
+      "description": "Rosa Persian — Playful, custom Despina: native Iranian Persian, adult feminine light slightly higher pitch, sunny and subtly playful with smiling tone, warm intelligent and clear; lively without rushing or childish cartoon squeak. Same exact Persian sample as prior calm voice. Assigned to current character, director audition approved.",
+      "status": "approved",
+      "evidence": "Saved distinct named Persian voice from Despina using 46-char sample and performance prompt. Prior English and calm Persian voices preserved as separate references. Current Character picker showed Playful voice and two variants; selected as ingredient. T04 submitted. T04 original MP4: 360×640 H264 24fps for 6.000s, AAC stereo 48 kHz 6.037s. Twelve sampled half-second frames: recognizable fixed frontal white lobed character, gentle hover, neutral cheeks, animated small smile/open mouth during line and closed smile at end, no extra subject/cut. Approximate above −35 dB windows 0.77–1.35, 1.74–2.77, 3.29–4.42, 4.60–5.33s; mean −17.0 dB, peak 0.0 dB (check for clipping in final mix). Exact spoken Persian, voice quality, lip-sync phoneme timing and music absence not independently heard/transcribed; director listening review pending. Original delivered. Quote 6 credits, actual charge not independently verified. Director explicitly approved T04 listening and asked to advance to protagonist on 2026-12-25. This is voice candidate acceptance; final two-speaker speech, dubbing and exact phoneme-level sync require later pilot."
     },
     {
       "id": "@NarratorVoice",
@@ -500,7 +500,8 @@
       "credit_balance_change_observed": null,
       "visual": "Stable neutral cheeks, mouth/smile animated, slight hover, no cuts.",
       "audio": "Stereo AAC, signal measured, exact Persian words/voice/lip-sync not independently verified.",
-      "evidence": "T04 original MP4: 360×640 H264 24fps for 6.000s, AAC stereo 48 kHz 6.037s. Twelve sampled half-second frames: recognizable fixed frontal white lobed character, gentle hover, neutral cheeks, animated small smile/open mouth during line and closed smile at end, no extra subject/cut. Approximate above −35 dB windows 0.77–1.35, 1.74–2.77, 3.29–4.42, 4.60–5.33s; mean −17.0 dB, peak 0.0 dB (check for clipping in final mix). Exact spoken Persian, voice quality, lip-sync phoneme timing and music absence not independently heard/transcribed; director listening review pending. Original delivered. Quote 6 credits, actual charge not independently verified."
+      "evidence": "T04 original MP4: 360×640 H264 24fps for 6.000s, AAC stereo 48 kHz 6.037s. Twelve sampled half-second frames: recognizable fixed frontal white lobed character, gentle hover, neutral cheeks, animated small smile/open mouth during line and closed smile at end, no extra subject/cut. Approximate above −35 dB windows 0.77–1.35, 1.74–2.77, 3.29–4.42, 4.60–5.33s; mean −17.0 dB, peak 0.0 dB (check for clipping in final mix). Exact spoken Persian, voice quality, lip-sync phoneme timing and music absence not independently heard/transcribed; director listening review pending. Original delivered. Quote 6 credits, actual charge not independently verified.",
+      "director_voice_review": "Approved by director after receiving T04. Independent semantic transcript and exact dub sync not established."
     }
   ],
   "voice_spec": "voice-direction.md"

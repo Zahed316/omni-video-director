@@ -74,3 +74,6 @@ See [voice direction](voice-direction.md). Voice design is owned by Voice Lab, n
 
 ## T04 playful Persian audition — technical partial review
 T04 original MP4: 360×640 H264 24fps for 6.000s, AAC stereo 48 kHz 6.037s. Twelve sampled half-second frames: recognizable fixed frontal white lobed character, gentle hover, neutral cheeks, animated small smile/open mouth during line and closed smile at end, no extra subject/cut. Approximate above −35 dB windows 0.77–1.35, 1.74–2.77, 3.29–4.42, 4.60–5.33s; mean −17.0 dB, peak 0.0 dB (check for clipping in final mix). Exact spoken Persian, voice quality, lip-sync phoneme timing and music absence not independently heard/transcribed; director listening review pending. Original delivered. Quote 6 credits, actual charge not independently verified.
+
+## T04 voice approval
+Director explicitly approved T04 Persian playful voice after receiving actual clip on 2026-12-25. Voice signature accepted for production: Rosa Persian — Playful; keep v4/v7 neutral character identity and v9 only after praise. Do not equate this with validated exact final two-speaker dialogue or dub lip sync. Next: character design for fictional non-identifiable male protagonist, previously confirmed rear/hands/obscured profile, charcoal shirt; preserve Rosa approvals.

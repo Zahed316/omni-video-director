@@ -28,3 +28,5 @@ Director approved the vivid v9 expression; only apply after praise. English voic
 
 ## Current language and voice direction (latest)
 Director explicitly reverted English-first to Persian generation for Persian mouth timing with optional same-language dubbing, and approved voice style: adult feminine, light, cheerful, subtle playfulness, not childish. Preserve previous English drafts and T03 as history only. Exact original Persian speech reinstated; no other story or visual changes. Native Character info updated; separate new custom Persian voice Rosa Persian — Playful saved from Despina and attached; original calm Persian and English voices retained. T04 360p/6s/9:16 Ingredients x1 at displayed 6 credits, fixed front, same Persian sample to compare with prior T01; pending actual review.
+
+Director accepted T04 Persian voice. Continue to protagonist; keep Rosa's approved visual/voice signature.

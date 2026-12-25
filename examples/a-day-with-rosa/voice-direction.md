@@ -4,11 +4,11 @@ Current creative approval: adult feminine, light, cheerful and gently playful; n
 
 | Voice layer | Direction | Status |
 |---|---|---|
-| Identity | Adult feminine, light and slightly higher perceived pitch, warm clear timbre | chosen; candidate listening pending |
+| Identity | Adult feminine, light and slightly higher perceived pitch, warm clear timbre | chosen; director accepted T04 |
 | Performance | gently playful smiling greeting; calm reassuring landing; lively not rushed | chosen |
-| Language / pronunciation | native conversational Iranian Persian; رُزا with short o | chosen; actual listening pending |
+| Language / pronunciation | native conversational Iranian Persian; رُزا with short o | chosen; director accepted T04 |
 | Lip sync and dubbing | generate exact Persian; optional Persian dub with matching words, pauses, mouth closures; verify final sync | chosen, not yet validated |
-| Continuity | preserve neutral v4/v7, separate v9 blush only after explicit praise; one named Persian voice | verified association; audio candidate pending |
+| Continuity | preserve neutral v4/v7, separate v9 blush only after explicit praise; one named Persian voice | verified association; director accepted T04 |
 
 ## Audition
 Same sample for comparison: «سلام، من رُزا هستم. هر کاری داری، بسپار به من.»
@@ -21,3 +21,6 @@ Voice Lab owns voice signature/language and timing of delivery tests; exact line
 
 ## T04 playful Persian audition — technical partial review
 T04 original MP4: 360×640 H264 24fps for 6.000s, AAC stereo 48 kHz 6.037s. Twelve sampled half-second frames: recognizable fixed frontal white lobed character, gentle hover, neutral cheeks, animated small smile/open mouth during line and closed smile at end, no extra subject/cut. Approximate above −35 dB windows 0.77–1.35, 1.74–2.77, 3.29–4.42, 4.60–5.33s; mean −17.0 dB, peak 0.0 dB (check for clipping in final mix). Exact spoken Persian, voice quality, lip-sync phoneme timing and music absence not independently heard/transcribed; director listening review pending. Original delivered. Quote 6 credits, actual charge not independently verified.
+
+## Director acceptance
+Director explicitly approved T04 Persian playful voice after receiving actual clip on 2026-12-25. Voice signature accepted for production: Rosa Persian — Playful; keep v4/v7 neutral character identity and v9 only after praise. Do not equate this with validated exact final two-speaker dialogue or dub lip sync. Next: character design for fictional non-identifiable male protagonist, previously confirmed rear/hands/obscured profile, charcoal shirt; preserve Rosa approvals.
