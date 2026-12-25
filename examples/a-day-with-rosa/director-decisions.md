@@ -56,3 +56,5 @@ Director accepted T07 as the male voice; use Protagonist Persian — Natural Mid
 Director chose modest realistic home, wooden desk, warm daylight and subtle Balochi-inspired details, avoiding clutter or stereotyped decoration. Specific accent and actual reference pending. Preserve previous window direction, generic props and no personal identifiers.
 
 Director chose one small framed Balochi embroidery swatch on the wall as the cultural accent. Original geometric stitched motifs, restrained color palette, no competing ornament. Actual still pending.
+
+Director authorized one home reference; v1 delivered for review. Actual open laptop differs from requested closed state; review layout independently and ensure C01/C02 prop state continuity.
