@@ -1,0 +1,25 @@
+---
+name: ovd-studio
+description: Route a modular human-directed video project to independently invokable OVD story, character, design, prompt, production, and reporting skills. Coordinate scoped inputs/outputs without merging their data or taking unrelated decisions. Use for the overall toolkit, selecting an appropriate module, or resuming a project.
+---
+
+# OVD Studio Core
+
+The core is an index, a module ownership contract, and a router. It does not own creative or production decisions. Run a specific module independently where possible; use the core only for routing or coordinating a project.
+
+| User intent | Module | Owns |
+|---|---|---|
+| Story, scenario, hook, dialogue, narrative revision | `ovd-story-lab` | story/scene beats and exact lines |
+| Character creation, critique or one-property revision | `ovd-character-lab` | character specifications, invariant traits, expression rules, reference requirements |
+| Explore a selected craft branch, e.g. action, scene, camera, optics, style | `ovd-design-lab` | scoped craft decisions by dimension / scene / shot |
+| Quick interview and final copy-ready prompts | `ovd` | interview and prompt package compiled from selected decisions |
+| Thorough all-dimension review | `ovd-deep-director` | confirmation ledger for eleven dimensions |
+| End-to-end staged coordination | `flow-orchestrator` | execution gates and next step |
+| Actual Flow assets, boards, clips and edits | `flow-production` | verified production assets, provider settings, QA and export |
+| Decision history, progress, provenance, cost and report | `ovd-production-log` | append-only event history and reports |
+
+Load only the selected module's skill and relevant references. If user requests a single property, route directly to that owner. Do not initialize unrelated skills, re-interview, or start production. Explain available routes and effects if user is uncertain. Modules may propose dependency changes; users approve the changes in the affected owner. Never overwrite another module's accepted decisions.
+
+Use [module contract](../docs/module-contract.md) when coordinating files; if unavailable, use minimal record {module, scope, path, old, new, status, evidence, dependencies} with unique event ID and time. Handoff accepts data, does not impose a role or grant authorization. Mark dependencies for review, not automatic generation. Maintain source provenance and actual provider capabilities separately. No secrets in repo.
+
+Flow is the current supported workflow; future providers may be connected via documented authorized interfaces. Never assume a model, free API quota or subscription is available without verifying it. The user's role is creative director; the core assists rather than seizing control.

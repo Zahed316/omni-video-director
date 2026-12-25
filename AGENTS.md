@@ -3,6 +3,12 @@
 These instructions apply inside this repository. Preserve the user's confirmed decisions and artifact versions. This project is a staged, user-led direction and production workspace, not a batch rendering authorization.
 
 ## Read the right skill
+- Toolkit master router: `ovd-studio/SKILL.md`; follow `docs/module-contract.md` for boundaries.
+- Refine character alone: `ovd-character-lab/SKILL.md`.
+- Explore any selected craft branch: `ovd-design-lab/SKILL.md`.
+- Story, scenario, hook or dialogue alone: `ovd-story-lab/SKILL.md`.
+- Status, decisions, versions and costs: `ovd-production-log/SKILL.md`.
+
 - Raw idea / fast prompt: `ovd/SKILL.md`.
 - Detailed user-led interview: `ovd-deep-director/SKILL.md`. Cover the 11 dimensions separately; respect prior explicit choices and request one meaningful decision at a time.
 - End-to-end routing/resume: `flow-orchestrator/SKILL.md`.

@@ -33,3 +33,14 @@ The retained files are unchanged upstream reference copies and carry their origi
 ## Official docs (checked 2026-12-25)
 
 [Model support](https://support.google.com/flow/answer/16352836), [Images and tools](https://support.google.com/flow/answer/16729550), [Video frames and references](https://support.google.com/flow/answer/16353334), [Editing and assembly](https://support.google.com/flow/answer/16935718), [Agent](https://support.google.com/flow/answer/17093911), [Tools](https://support.google.com/flow/answer/17104535).
+
+## Additional design-lab source snapshots
+
+| Source | Fixed revision | License | Relevance |
+|---|---|---|---|
+| [Character Design Sheet](https://github.com/Saeyeon-developer/character-design-sheet) | [3246a53](https://github.com/Saeyeon-developer/character-design-sheet/tree/3246a5331f65dccf5f4769e65728d3f0dbce064b) | Apache-2.0 | Simple/detail character reference design, turnarounds, expression sheets; separate identity from layout reference. Root NOTICE not present. |
+| [Director Skills](https://github.com/0xhughs/director-skills) | [35ca0a2](https://github.com/0xhughs/director-skills/tree/35ca0a2b4cd55b0668aa9ea0f40273324b774bb4) | MIT | Independent craft modules, cinematic intent, character/location bible, targeted diagnostics, story development and screenplay. |
+| [Video Studio Skills](https://github.com/g0dam/video-studio-skills) | [a99151b](https://github.com/g0dam/video-studio-skills/tree/a99151bc42f8de7a73a6ca3caa2ab10a6a653a46) | MIT | Asset bible, shotboard roles, story concepts and hook/payoff, durable outputs and state. |
+| [fal.ai community skills](https://github.com/fal-ai-community/skills) | [d002845](https://github.com/fal-ai-community/skills/tree/d002845b98ab6c19757cab9d73f5865407baa940) | MIT | Character identity anchors vs variable states and cinematic wording. |
+
+Selected files are preserved as licensed references, not complete clones. Our Character Lab uses a compact identity contract and optional sheet/expression variants; Design Lab uses a selective craft tree and localized revision; Story Lab uses hook-to-payoff structure and scene transactions; Production Log uses explicit durable evidence. Provider-specific CLI commands in the archive do not carry into this project; do not execute or install them automatically. Other provider model limits must not be used for Flow.

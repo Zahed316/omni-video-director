@@ -58,3 +58,9 @@ Read [AGENTS.md](AGENTS.md) for repository-wide workflow, [directing guide](docs
 - [Example: A Day with Rosa](examples/a-day-with-rosa/README.md) — six-clip example with approved brief and written storyboards/prompts; no rendered video yet.
 
 Run the read-only local validator: `python scripts/next_stage.py examples/a-day-with-rosa/manifest.json`. Run text-only tests: `python -m unittest discover -s tests -v`. Neither command calls Flow or consumes credits.
+
+## OVD Studio — modular directing toolkit
+
+[Core router](ovd-studio/SKILL.md) · [Module ownership contract](docs/module-contract.md) · [Roadmap](docs/ROADMAP.md).
+
+Use [Character Lab](ovd-character-lab/SKILL.md) to review or refine a single character trait; [Design Lab](ovd-design-lab/SKILL.md) to explore any selected craft branch (without mandatory questions); [Story Lab](ovd-story-lab/SKILL.md) for scenario, storytelling, hook and dialogue; [Production Log](ovd-production-log/SKILL.md) for versioned project decisions, evidence and reports. All independently callable, or coordinate through the router. Every module owns its own data and references. See [Rosa example progress](examples/a-day-with-rosa/production-report.md) and [event log](examples/a-day-with-rosa/production-log.jsonl).

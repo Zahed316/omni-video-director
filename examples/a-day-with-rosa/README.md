@@ -12,3 +12,6 @@
 9:16 vertical, six 10-second clips, 60s total; Persian dialogue, feature labels and subtitles added in post, no music. Home in the morning, cafe in the afternoon and street walk at dusk. User chose voice reference continuity and intentional cuts. Only the compliment triggers Rosa's blush. Fictional non-identifiable protagonist; no personal images, private account information, actual market prices or trades in this public example. Video model/mode availability, resolution and displayed price still need to be verified before an authorized pilot. Rendered assets/export are not yet published.
 
 From repository root: `python scripts/next_stage.py examples/a-day-with-rosa/manifest.json`.
+
+- [Production report](production-report.md): current human-readable status.
+- [Production event log](production-log.jsonl): chronological decision/asset history; timestamps unknown when not verified.
