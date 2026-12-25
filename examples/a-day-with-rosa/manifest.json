@@ -2,7 +2,7 @@
   "schema_version": 1,
   "title": "A Day with Rosa",
   "status": "planning",
-  "revision": 44,
+  "revision": 45,
   "profile": {
     "surface": "Google Flow",
     "model": "Omni 1.2 Flash",
@@ -30,7 +30,7 @@
     "language": "fa",
     "music": false,
     "subtitles": true,
-    "privacy": "Fictional non-identifiable protagonist; no account details or actual financial claims",
+    "privacy": "Fictional non-identifiable protagonist; director accepted limited rear-three-quarter side profile in v2 boards, no frontal view or look at camera, no actual likeness or account data, no actual financial claims.",
     "feature_titles": true,
     "text_policy": "No generated readable UI/private data or subtitles; generate exact approved Persian speech to support Persian mouth motion, optional same-language dub using same words and timing; add Persian captions and feature titles in post.",
     "rosa_pronunciation": "رُزا",
@@ -51,16 +51,17 @@
     "assets": {
       "status": "approved",
       "evidence": "Director explicitly approved all four batch images after delivery; all required character, voice, home, cafe, waterfront and prop references now accepted. This does not establish integration fidelity.",
-      "note": "All reference versions locked; visual boards next."
+      "note": "All reference versions locked and approved; board composition accepted."
     },
     "storyboard": {
-      "status": "pending",
-      "evidence": null,
-      "note": "Six v2 contact sheets produced and delivered; C01 laptop closed, Rosa visibly smaller in all six but exact physical size not established. Partial male side profiles persist despite targeted prompt, T07 rear-image anchored board v3 test, and standalone C01 camera test. C06 still blushes only after praise. Director reviewing v2 and alternatives; no pilot approved or rendered."
+      "status": "approved",
+      "evidence": "Director explicitly accepted limited side profile of fictional protagonist after reviewing all six v2 contact sheets and framing tests; prior choice retained overall composition with reduced Rosa and C01 closed laptop.",
+      "note": "V2 boards approved as composition guides, not pixel-exact physical size, video or speech proof. C01 closed lid, neutral cheeks, C06 praise-only reaction; limited rear-three-quarter profile allowed, no direct/front-facing face."
     },
     "audit": {
-      "status": "pending",
-      "evidence": null
+      "status": "in_progress",
+      "evidence": null,
+      "note": "Written 11-dimension preflight completed; 6×10s, all refs approved, exact Persian Unicode text and turn order verified against manifest, intentional cuts and C03/C04 match anchors, C01 closed laptop. Before pilot gate: verify live Omni Ingredients / 9:16 / 360p / 10s / x1, both attached native voice references, actual displayed credit quote, director authorization. No production output yet."
     },
     "pilot": {
       "status": "pending",
