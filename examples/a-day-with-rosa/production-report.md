@@ -4,7 +4,7 @@
 
 ## Approved creative result
 - 60 seconds, 9:16, six ten-second clips; home → cafe → evening walk.
-- Rosa: approx. 8 cm white glossy Dot-like Blossie, stable violet halo; simple plum oval eyes and subtle dynamic brows/mouth; distinct pink cheek glow ONLY after protagonist praise. See [current Character Lab spec](character-rosa.md).
+- Rosa: approx. 8 cm white glossy Dot-like Blossie, very faint violet contour rim light, no detached ring or object above her head; simple plum oval eyes and subtle dynamic brows/mouth; distinct pink cheek glow ONLY after protagonist praise. See [current Character Lab spec](character-rosa.md).
 - Predominantly behind-shoulder, gentle push-in, focus shifts between screen and speaker; warm day and blue dusk.
 - Natural Iranian Persian two-speaker production dialogue, optional same-language Persian dub, fixed voice intent, deliberate cuts. Subtitles and feature labels in post; no music or private information.
 
@@ -178,3 +178,9 @@ Exact spoken line order: protagonist «رُزا، امروز از کجا شرو�
 ## C01 pilot P01 — actual review
 P01 original MP4 inspected: 360×640 H264 24fps video 10.000s, AAC stereo 48 kHz audio 10.026667s. Four ingredients confirmed in actual history. Twenty sampled half-second frames: ivory Balochi outfit, same room anchors, closed laptop throughout, phone lifts in right hand by ~1.5–2s and held; gentle camera push-in, limited fictional profile becomes more visible near left edge, no frontal gaze. Neutral Rosa stays beside phone and appears animated for response, but too large relative to phone short width; detached glowing violet ring above head (wrong, should be subtle rim light along blossom contour). No blush observed. Audio above -35dB windows approx 1.13–1.37, 2.94–3.42, 4.02–5.45, 6.18–7.29, 7.56–8.32s; mean −18.2 dB and peak near 0 dB. Speech content, voice assignments, exact pronunciation, lip sync, music/extra audio not independently listened/transcribed; director listening review pending. Displayed quote 10 credits, actual debit unverified. No production acceptance.
 Full actual-media scorecard in [pilot review](pilot-review-P01.md). Independent listening unavailable; director asked to review audio and approve correction disposition. No other clips or quality escalation.
+
+## Director's P01 review and focused P02 request
+The director listened and approved both voices and dialogue. Requested only a smaller Rosa and removal of the ring over her head. Clarified physical scale: roughly 8 cm, phone short width at equal depth. Replace ambiguous halo language with faint violet rim light along her own outline; no separate objects above her head. One 10-second native Omni edit submitted against the original video. Original approved audio preserved separately. Exact independent lip-sync check remains pending; no full pilot approval or other clip permission.
+
+## P02 targeted native edit — actual result
+[Full P02 review](pilot-review-P02.md). Ring removed across 20 sampled frames but body size remains nearly the same. Original approved AAC track was remuxed and SHA-256 verified identical; sampled mouth animation broadly follows source, exact sync needs review. No further paid render without director decision.

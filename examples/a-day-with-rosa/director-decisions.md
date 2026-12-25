@@ -4,13 +4,13 @@ Date: 2026-12-25. Detailed OVD interview approved; character-only revision 9 ref
 
 | OVD dimension | Approved direction |
 |---|---|
-| 1. Subject | Rosa (pronounced رُزا) is an 8cm floating glossy white softly six-lobed 3D Dot-like mascot with stable violet halo, two simple dark plum oval eyes at approved close spacing, subtle dynamic brows and a mouth nearly absent at rest, appearing for speech/smiles. Kind, warm, intelligent, calm. Pink cheek glow only when praised by the protagonist. Use approved v4 neutral front, v7 neutral alternate and v9 separate praise state, not the superseded sphere references. Protagonist shown from rear, hands or obscured profile; no identifiable face. |
+| 1. Subject | Rosa (pronounced رُزا) is an 8cm floating glossy white softly six-lobed 3D Dot-like mascot with very faint violet rim light hugging her own blossom contour (no separate ring, hoop, crown or object above her head), two simple dark plum oval eyes at approved close spacing, subtle dynamic brows and a mouth nearly absent at rest, appearing for speech/smiles. Kind, warm, intelligent, calm. Pink cheek glow only when praised by the protagonist. Use approved v4 neutral front, v7 neutral alternate and v9 separate praise state, not the superseded sphere references. Protagonist shown from rear, hands or obscured profile; no identifiable face. |
 | 2. Action | Rosa hovers near phone/laptop and looks toward its screen; small expressive reactions; protagonist demonstrates concrete tasks. |
 | 3. Scene | Home at sunrise/morning, cafe at noon and afternoon, evening street walk at blue hour. |
 | 4. Framing | Predominant over-the-shoulder behind the protagonist, both Rosa's face and relevant device visible. |
 | 5. Camera move | Gentle physical push toward Rosa, motivated by relationship and attention. |
 | 6. Lens/focus | Smooth rack focus between device and Rosa; preserve readability. |
-| 7. Aesthetic | Photorealistic cinematic, warm home/cafe light and soft blue dusk; fixed violet halo. |
+| 7. Aesthetic | Photorealistic cinematic, warm home/cafe light and soft blue dusk; very faint violet contour rim light, never a detached ring. |
 | 8. Timing | 6 × 10s = 60s vertical 9:16; approximate 0–2s setting, 2–8s dialogue, 8–10s response. |
 | 9. Audio | Light, cheerful, subtly playful adult feminine Persian Rosa voice and natural Persian male protagonist. Preserve exact Persian mouth movements and pauses for optional same-language dub. Voice Lab owns baseline and performance; Rosa voice approved T04; male voice pending. Retain ambience/effects and no music. |
 | 10. Editing | Preserve voice continuity with planned Ingredients mode; intentional match cut between C03–C04, no exact pixel matching. Verify actual provider support and price. |
@@ -81,3 +81,5 @@ Director explicitly accepted the limited side profile of the fictional protagoni
 Director requested authentic Chabahar Balochi attire before pilot, then selected simple ivory-white fabric and no head covering. Preserve original hair/build, limited fictional profile, T07 voice. Research and design in [wardrobe notes](wardrobe-research.md). Supersedes only old charcoal clothing, not narrative/framing/other references. V2 sheets accepted as composition guides but visually outdated for wardrobe; pilot paused until revised reference accepted.
 
 Director rejected v2 costume and requested actual photos attached. v5 garment-led generation accepted explicitly, native character portrait replaced, unchanged T07 verified. User requested clearing extra unapproved images; moved nine definite rejected/superseded drafts to trash only, retaining sources/approved assets. Pilot C01 offered and awaits new authorization.
+
+Director approved the C01 P01 voices and dialogue; requested only smaller Rosa and removal of the ring above her head. Keep 8 cm physical width (roughly short side of the phone at equal depth), faint contour illumination only, and original approved audio/timing. One targeted native edit, not an authorization for later clips.

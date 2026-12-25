@@ -5,7 +5,7 @@
 ## Identity invariants
 - Name and pronunciation: Rosa / رُزا. Warm, friendly, intelligent, calm.
 - Source: director-supplied visual reference of the white Dot avatar. Match the recognizable flower-like, softly lobed **Blossie** silhouette exactly, with gentle 3D depth and cinematic light. No private screenshot is stored in this public project.
-- Approximately 8 cm across, floating, white glossy body, restrained stable violet halo per earlier choice. No nose, ears, limbs, or accessories.
+- Approximately 8 cm across, floating, white glossy body, very faint violet rim light hugging the blossom contour; never a separate ring, hoop, crown or object above her head (director correction after P01); body width approximately the short width of the phone at equal depth. No nose, ears, limbs, or accessories.
 - Two dark plum simple, soft vertical oval eyes. Target eye height approximately 15% of overall body width; center-to-center spacing approximately 20%, as approved in v4. These are approximate visual ratios, not physical measurements. Preserve the recognizable simple face, without separate pupils.
 - Gaze: gentle changes in eye direction and slow body rotation. No sudden movement required. Director explicitly clarified that Rosa rotates and appears as a volumetric three-dimensional character. Rotate the whole solid body naturally; do not flatten, deform lobes or detach/slide facial features. A generative visual reference is not an editable 3D mesh.
 - Eyebrows: faint and subtle at rest, become more apparent for expression.
@@ -18,7 +18,7 @@
 | Speaking / smiling | Minimal animated mouth appears, eyebrows vary subtly; cheeks remain white. |
 | Praise by the protagonist | Both cheeks glow with a clearly visible rose-pink tone; eyes/brows/mouth convey warmth. Only this trigger permits pink cheeks. |
 
-Exact duration and recovery behavior remain optional refinements. Keep silhouette and halo unchanged.
+Exact duration and recovery behavior remain optional refinements. Keep silhouette and faint contour rim light unchanged.
 
 ## References and downstream handoff
 - v1–v3: retained historical sphere drafts, superseded; never attach them as new master.
