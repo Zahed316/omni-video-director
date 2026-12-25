@@ -431,6 +431,22 @@
         "result": "partial"
       },
       "limitations": "Validated single-character association, four-second render format, visual movement and signal only; exact words, voice quality, lip sync, multi-speaker bindings and financial debit unverified. Profile too visible; enforce rear-only framing. Director listening pending."
+    },
+    {
+      "id": "flow-natural-persian-male-voice-revision",
+      "kind": "workflow",
+      "owner": "ovd-voice-lab",
+      "status": "tested",
+      "eligible_scope": null,
+      "source": "examples/a-day-with-rosa/voice-direction.md",
+      "checked_on": "2026-12-25",
+      "test": {
+        "procedure": "Keep same base voice and exact short dialogue, save distinct custom voice with less excited delivery, attach to existing Character, strengthen privacy framing and render one 360p/4s vertical Ingredients clip.",
+        "expected": "Natural restrained warm conversational male voice with exact Persian question; rear-only framing and no identifiable face.",
+        "actual": "Director requested less excitement and more natural delivery after receiving T05. Kept approved v1 reference, Achird base and exact 29-character C01 question; saved separate Protagonist Persian — Natural voice, retained Energetic as history, updated Character description and verified new voice on Character picker. Rendered T06 with strict rear-only camera, no head turn; 360p/4s/9:16 Ingredients x1 displayed quote 4 credits, actual debit unverified. Original MP4 decoded: 360×640 H264 24fps for 4.000s, AAC stereo 48kHz 4.032s. Eight half-second sampled frames: consistent hair, charcoal shirt and dark trousers, natural small right hand gesture, returns to rest. Strict rear angle substantially improved; no eye/nose/mouth visible in sampled frames, slight head movement only. Signal above −35dB approximately 0.61–1.19 and 1.80–3.17s; mean −17.9dB, peak near 0dB (final check for clipping). Exact words, subjective voice, extra sounds and accent not independently heard, director listening pending. Original delivered. Not a controlled audio-only A/B because framing instruction also changed; no proof of two-speaker bindings or final sync.",
+        "result": "partial"
+      },
+      "limitations": "Only attachment/visual samples/audio signal verified; exact speech and subjective performance await director. Not a controlled A/B because camera/framing instruction also changed. No multi-speaker test."
     }
   ]
 }

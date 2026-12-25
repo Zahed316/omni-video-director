@@ -45,3 +45,5 @@ Director chose young adult masculine, mid-register warm voice, friendly and ener
 Director chose high excitement, short pauses and noticeable intonation variation for the male voice; keep spoken Persian clear, no shout or unintelligible rushing. Actual audition remains pending.
 
 Director authorized T05 low-cost male voice audition after selecting style; actual original delivered for listening. The still identity remains approved, but the animated profile reveals too much face; keep strict rear-only camera in production.
+
+Director requested natural, less excited male voice after T05. Preserve mid-register friendly timbre and use modest everyday intonation, clear unhurried words. T06 revised audition delivered; voice acceptance pending. Visual body language remains energetic.
