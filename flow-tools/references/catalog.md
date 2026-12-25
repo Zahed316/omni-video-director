@@ -25,7 +25,7 @@ Use this offline for planning and prerequisite selection. It records controls se
 | SVG Editor (Nano Banana 3) | Input image; editable vector layers/export SVG; specialized quota | Observed/docs; not executed |
 | Simple Sketch / Converge | Sketch as blocking input; visual interpretation | Observed |
 | Mockup | Existing image composited in candidate environment | Observed |
-| Grid Architect | Grid/contact sheet input; extract individual images; never use full board as one video frame | Observed |
+| Grid Architect | Grid/contact sheet input; extract individual images; never use full board as one video frame | Observed; native 2×2 generation from three dedicated references tested with partial semantic fidelity, native panel detection seen, individual extraction not tested |
 | Parallax Poster | Input flat poster; 2.5D look; not an actual 3D model | Observed |
 | Blueprint Editor | Floorplan for spatial edits; only if layout matters | Observed |
 | Image Brush / Collage / Sticker Maker / Form Fill | Separate objects or compose graphic assets; use only for applicable project | Observed |

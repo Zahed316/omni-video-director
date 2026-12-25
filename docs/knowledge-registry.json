@@ -479,6 +479,22 @@
         "result": "pass"
       },
       "limitations": "Verified selected native image editor segment action for two props, not standalone Image Extract template, Mask Magic, arbitrary masks or lossless segmentation. Reconstruction/shape may drift, near-transparent edge specks present; inspect each. No numeric extraction quote shown; standard cafe image quote 0; actual debits unverified. Director approval and video continuity still pending."
+    },
+    {
+      "id": "flow-four-panel-contact-sheet-review",
+      "kind": "workflow",
+      "owner": "flow-production",
+      "status": "tested",
+      "eligible_scope": null,
+      "source": "examples/a-day-with-rosa/production-report.md",
+      "checked_on": "2026-12-25",
+      "test": {
+        "procedure": "Six 1K vertical low x1 Nano Banana 3 generations from approved location + protagonist rear + neutral Rosa. Request exactly four ordered 9:16 panels, named roles, shot-specific poses and prop state. Inspect each original.",
+        "expected": "Four readable compositions per shot, stable cast/locations, closed C01 lid, strict rear, correct 8cm scale and praise-only blush.",
+        "actual": "Six 756×1344 JPEG four-panel sheets; location and key action readable, C06 lower panels only blush; C01 lid open, multiple panels show visible profile and scale too large. C03/C04 approximate anchors only.",
+        "result": "partial"
+      },
+      "limitations": "Good for review, not exact semantics, angle, scale or props. Correct individual constraints before render. Do not pass whole grid into video. At 1K cells <=378×672 before gutters; detail reference should be standalone. Actual individual debit unverified."
     }
   ]
 }

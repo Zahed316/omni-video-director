@@ -139,3 +139,13 @@ Director selected the Lipar Stone Park waterfront and the existing home's black 
 No production video or board generated. Native Extract NB3 tested for two detected objects; this is not the separate Image Extract template. Standard image composer displayed 0 credits for each location; no numeric extraction quote or independent individual debit confirmation. Director review pending.
 
 Director approved all four actual batch references and authorized preparation of visual storyboards. Assets gate approved; no production clip or visual board approval yet.
+
+## Visual storyboard v1 batch
+Six separate Nano Banana 3 Image generations, 9:16 overall 1K Low x1, observed displayed 0 credits; each attached approved location master, protagonist v1 rear-three-quarter and Rosa v4 neutral front. Six original 756×1344 JPEGs downloaded, named by clip and inspected. Each had four ordered panels, cells <=378×672 before gutters, not standalone production frames. No video generated or speech tested. Actual debit not independently checked. Director approved composition only, requested focused corrections.
+- C01: Home identity/framed textile + phone lift visible; open laptop in all four panels despite required closed state. Lower frames show nose/profile and oversized Rosa.
+- C02: Open laptop and chart/pointing progression clear; home layout broadly stable. Male profile visible and Rosa larger than 8 cm relative to nearby props in close panels.
+- C03: Palm window, laptop, folder/cloud shapes and mug present; lower-left panel reverses side and mug visibility; final hand near laptop and Rosa screen-right. Profile too visible, Rosa oversized.
+- C04: Same cafe palm/window/mug and opening right hand near touchpad align broadly with C03 final; changed screen from file icons to blank then storyboard thumbnails. Male side profile and oversized Rosa require correction. No claim pixel-continuous.
+- C05: Phone in hand, green check in B, phone down by D, cafe stays similar. Male profile visible and Rosa large; mug partly occluded, phone out of frame in C.
+- C06: Recognizable Lipar waterfront consistent; four panels show walk, neutral A/B, localized pink cheeks C/D. Rosa too large relative to phone, male profile visible. Keep selective blush and iconic coastal anchors.
+Director approved overall composition and authorized targeted corrections, not video rendering. Preserve all agreed lines and camera/action plan; correct size and obscured male angle across boards and C01 lid. C03 final/C04 opening anchors are similar but not pixel continuous.

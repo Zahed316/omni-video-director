@@ -2,7 +2,7 @@
   "schema_version": 1,
   "title": "A Day with Rosa",
   "status": "planning",
-  "revision": 42,
+  "revision": 43,
   "profile": {
     "surface": "Google Flow",
     "model": "Omni 1.2 Flash",
@@ -56,7 +56,7 @@
     "storyboard": {
       "status": "pending",
       "evidence": null,
-      "note": "Director approved proceeding to visual storyboard: six four-panel contact sheets, low-cost one output each for composition review only. Actual boards pending review."
+      "note": "Six actual v1 four-panel boards produced and delivered; director approved overall compositions, requested size, strict rear framing and C01 closed-laptop corrections. Do not treat v1 as storyboard gate approval; corrected candidate review required."
     },
     "audit": {
       "status": "pending",
