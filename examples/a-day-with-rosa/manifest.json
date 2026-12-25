@@ -2,7 +2,7 @@
   "schema_version": 1,
   "title": "A Day with Rosa",
   "status": "complete",
-  "revision": 56,
+  "revision": 57,
   "profile": {
     "surface": "Google Flow",
     "model": "Omni 1.2 Flash",
@@ -34,6 +34,14 @@
       "audio_stream_sha256": "445a44ae8214358a8ead560abc07063e80a87d6313ac90dfb8ab264c6017adad",
       "final_bytes": 13756472,
       "additional_generation_credits": 0
+    },
+    "public_sample": {
+      "path": "media/a-day-with-rosa.mp4",
+      "version": "R03 accepted 360p",
+      "seconds": 58.083333,
+      "sha256": "9f947e02e46833f5e39b8c216d97da44b083c9a3d5d7e2f15d068fc51fb96573",
+      "bytes": 4643788,
+      "authorization": "director explicitly approved public repository publication 2026-12-26 Tehran"
     }
   },
   "constraints": {
@@ -93,7 +101,7 @@
     },
     "delivery": {
       "status": "approved",
-      "evidence": "Final 720p delivery sent privately to director. Public sample separate: awaiting explicit public-media sharing approval. No public media uploaded."
+      "evidence": "Final 720p delivery sent privately to director. Director separately authorized public sharing of the accepted R03 360p video on 2026-12-26 Tehran. Published sample path media/a-day-with-rosa.mp4; SHA-256 9f947e02e46833f5e39b8c216d97da44b083c9a3d5d7e2f15d068fc51fb96573; 4,643,788 bytes. The 720p file and raw source/ADR media remain private."
     }
   },
   "assets": [

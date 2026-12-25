@@ -55,7 +55,7 @@ Read [AGENTS.md](AGENTS.md) for repository-wide workflow, [directing guide](docs
 - [Flow Production](flow-production/SKILL.md) — reference assets, storyboard, image/video production and reviewing accepted takes.
 - [Flow Orchestrator](flow-orchestrator/SKILL.md) — staged handoffs, resume, approvals, and next-step routing.
 - [Upstream reference archive](upstream/README.md) — pinned and licensed selected materials from three projects with explicit reconciliation against official documentation.
-- [Example: A Day with Rosa](examples/a-day-with-rosa/README.md) — six-clip example with approved brief, written boards/prompts, and exploratory character previews; no production clip accepted.
+- [Example: A Day with Rosa](examples/a-day-with-rosa/README.md) — six-clip, director-approved Persian short film, including the [public video sample](examples/a-day-with-rosa/media/a-day-with-rosa.mp4), storyboards, prompts, and documented production/editing tests.
 
 Run the read-only local validator: `python scripts/next_stage.py examples/a-day-with-rosa/manifest.json`. Run text-only tests: `python -m unittest discover -s tests -v`. Neither command calls Flow or consumes credits.
 
