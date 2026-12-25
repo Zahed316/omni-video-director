@@ -1,0 +1,117 @@
+# A Day with Rosa — storyboard / visual plan
+
+**Written boards only.** No contact sheets or video clips generated in this revision. After approved master assets and capability verification, use a small 2×2 contact sheet of four authored 9:16 compositions for each scene as a *review* tool; crop or separately produce individual stills if needed. Do not feed contact-sheet grids into video generation. Use current available Flow controls.
+
+## C01 | شروع روز
+- Location: warm sunrise in a modest home office, wooden desk and tea cup.
+- Attach required approved references from manifest; internal handles are not UI tags.
+- Opening: At sunrise, from behind the protagonist's shoulder, right hand near phone, neutral Rosa floating beside phone.
+- Ending: Phone lifted in right hand, neutral Rosa turned three-quarter toward the phone.
+- Panel A (0s): behind shoulder, phone rests on desk and neutral Rosa hovers just beside it.
+- Panel B (2s): hand lifts phone; Rosa's face follows screen.
+- Panel C (5–7s): Rosa replies, neutral cheeks, soft smile.
+- Panel D (9–10s): hand holds phone steady, Rosa face visible.
+- Camera: over-the-shoulder / rear view, slowly closer. Begin focused on the phone and shift gently to Rosa's eyes during her reply.
+- Sound: morning birds, quiet room and soft contact of tea cup. Dialogue from manifest, no speech in still-generation prompt.
+- Cut: opening. Confirm identity, face visibility, props, lighting and cheek state before accepting board.
+
+**Copyable still-board prompt — only after reference images are approved:**
+
+```text
+Generate a single four-panel 2×2 storyboard contact sheet showing exactly four authored moments of a vertical cinematic scene in warm sunrise in a modest home office, wooden desk and tea cup. Each panel is a separate 9:16 composition and must preserve the attached character and prop references. Camera behind an adult man in a charcoal shirt; his face is not visible. The 8 cm pearl-white hovering sphere Rosa has dark plum eyes, brows, a small mouth and steady violet halo. Panel A: behind shoulder, phone rests on desk and neutral Rosa hovers just beside it. Panel B: hand lifts phone; Rosa's face follows screen. Panel C: Rosa replies, neutral cheeks, soft smile. Panel D: hand holds phone steady, Rosa face visible. No pink cheek blush in any panel. No extra actions, extra subjects, generated speech, text, captions, labels or private data. Output only the finished four-panel image, no extra frames.
+```
+
+## C02 | تحلیل بازار
+- Location: the same home desk in late-morning sunlight.
+- Attach required approved references from manifest; internal handles are not UI tags.
+- Opening: Late morning in home, phone placed on wooden desk off-screen, laptop open, neutral Rosa floating screen-right.
+- Ending: Pointing hand lowers, laptop remains open, Rosa neutral screen-right.
+- Panel A (0s): behind shoulder, laptop open, Rosa beside screen.
+- Panel B (2s): finger points to generic financial chart.
+- Panel C (5–7s): Rosa listens and answers with focused eyes.
+- Panel D (9–10s): hand lowers, calm Rosa beside laptop.
+- Camera: over-the-shoulder / rear view, slowly closer. Shift focus from the abstract dashboard to Rosa as she answers; preserve screen direction.
+- Sound: soft keyboard sounds and quiet room tone. Dialogue from manifest, no speech in still-generation prompt.
+- Cut: intentional time cut. Confirm identity, face visibility, props, lighting and cheek state before accepting board.
+
+**Copyable still-board prompt — only after reference images are approved:**
+
+```text
+Generate a single four-panel 2×2 storyboard contact sheet showing exactly four authored moments of a vertical cinematic scene in the same home desk in late-morning sunlight. Each panel is a separate 9:16 composition and must preserve the attached character and prop references. Camera behind an adult man in a charcoal shirt; his face is not visible. The 8 cm pearl-white hovering sphere Rosa has dark plum eyes, brows, a small mouth and steady violet halo. Panel A: behind shoulder, laptop open, Rosa beside screen. Panel B: finger points to generic financial chart. Panel C: Rosa listens and answers with focused eyes. Panel D: hand lowers, calm Rosa beside laptop. No pink cheek blush in any panel. No extra actions, extra subjects, generated speech, text, captions, labels or private data. Output only the finished four-panel image, no extra frames.
+```
+
+## C03 | اتصال به گیت‌هاب و گوگل درایو
+- Location: a quiet unbranded neighborhood cafe at noon, simple wood table, mug, warm daylight from left.
+- Attach required approved references from manifest; internal handles are not UI tags.
+- Opening: Noon at cafe table with laptop and mug, protagonist seated, behind-shoulder view, Rosa neutral beside screen.
+- Ending: Right hand approaches touchpad, Rosa neutral on screen-right.
+- Panel A (0s): establish cafe desk over shoulder, mug and laptop.
+- Panel B (2s): protagonist navigates generic folder interface.
+- Panel C (5–7s): Rosa answers from beside screen.
+- Panel D (9–10s): right hand approaches touchpad, Rosa screen-right.
+- Camera: over-the-shoulder / rear view, slowly closer. Focus initially on the folder shapes, then smoothly shift to Rosa's expression.
+- Sound: quiet cafe ambience, cup clink, subdued keyboard clicks. Dialogue from manifest, no speech in still-generation prompt.
+- Cut: intentional time/location cut. Confirm identity, face visibility, props, lighting and cheek state before accepting board.
+
+**Copyable still-board prompt — only after reference images are approved:**
+
+```text
+Generate a single four-panel 2×2 storyboard contact sheet showing exactly four authored moments of a vertical cinematic scene in a quiet unbranded neighborhood cafe at noon, simple wood table, mug, warm daylight from left. Each panel is a separate 9:16 composition and must preserve the attached character and prop references. Camera behind an adult man in a charcoal shirt; his face is not visible. The 8 cm pearl-white hovering sphere Rosa has dark plum eyes, brows, a small mouth and steady violet halo. Panel A: establish cafe desk over shoulder, mug and laptop. Panel B: protagonist navigates generic folder interface. Panel C: Rosa answers from beside screen. Panel D: right hand approaches touchpad, Rosa screen-right. No pink cheek blush in any panel. No extra actions, extra subjects, generated speech, text, captions, labels or private data. Output only the finished four-panel image, no extra frames.
+```
+
+## C04 | کارگردانی و خلاقیت
+- Location: the same unbranded cafe and wooden table, warm daylight from left.
+- Attach required approved references from manifest; internal handles are not UI tags.
+- Opening: Intentional match cut at cafe; a new related view shows right hand near touchpad and Rosa neutral beside screen.
+- Ending: Rosa and laptop storyboard visible, hand relaxes beside touchpad; neutral cheeks.
+- Panel A (0s): new related angle at same cafe, hand near touchpad.
+- Panel B (2s): screen displays fictional storyboard thumbnails.
+- Panel C (5–7s): Rosa listens with a curious eyebrow and answers.
+- Panel D (9–10s): Rosa and laptop remain visible, hand relaxes.
+- Camera: over-the-shoulder / rear view, slowly closer. Shift gently from storyboard thumbnails to Rosa's eyes and smile without losing the overall context.
+- Sound: touchpad tap, soft cafe room tone. Dialogue from manifest, no speech in still-generation prompt.
+- Cut: intentional match cut. Confirm identity, face visibility, props, lighting and cheek state before accepting board.
+
+**Copyable still-board prompt — only after reference images are approved:**
+
+```text
+Generate a single four-panel 2×2 storyboard contact sheet showing exactly four authored moments of a vertical cinematic scene in the same unbranded cafe and wooden table, warm daylight from left. Each panel is a separate 9:16 composition and must preserve the attached character and prop references. Camera behind an adult man in a charcoal shirt; his face is not visible. The 8 cm pearl-white hovering sphere Rosa has dark plum eyes, brows, a small mouth and steady violet halo. Panel A: new related angle at same cafe, hand near touchpad. Panel B: screen displays fictional storyboard thumbnails. Panel C: Rosa listens with a curious eyebrow and answers. Panel D: Rosa and laptop remain visible, hand relaxes. No pink cheek blush in any panel. No extra actions, extra subjects, generated speech, text, captions, labels or private data. Output only the finished four-panel image, no extra frames.
+```
+
+## C05 | مدیریت سرور
+- Location: same cafe later in the afternoon, warmer light, wooden table and mug.
+- Attach required approved references from manifest; internal handles are not UI tags.
+- Opening: Late afternoon at the cafe, right hand holding phone, neutral Rosa beside it.
+- Ending: Phone lowers to table with neutral Rosa giving relaxed small smile.
+- Panel A (0s): close medium over shoulder, phone held in right hand.
+- Panel B (2s): fictional service status changes to a green check.
+- Panel C (5–7s): Rosa answers, calm reassuring face.
+- Panel D (9–10s): phone lowers; protagonist shoulders relax.
+- Camera: over-the-shoulder / rear view, slowly closer. Shift from phone icon to Rosa's reassuring expression.
+- Sound: gentle notification effect, soft cafe room tone. Dialogue from manifest, no speech in still-generation prompt.
+- Cut: intentional time cut. Confirm identity, face visibility, props, lighting and cheek state before accepting board.
+
+**Copyable still-board prompt — only after reference images are approved:**
+
+```text
+Generate a single four-panel 2×2 storyboard contact sheet showing exactly four authored moments of a vertical cinematic scene in same cafe later in the afternoon, warmer light, wooden table and mug. Each panel is a separate 9:16 composition and must preserve the attached character and prop references. Camera behind an adult man in a charcoal shirt; his face is not visible. The 8 cm pearl-white hovering sphere Rosa has dark plum eyes, brows, a small mouth and steady violet halo. Panel A: close medium over shoulder, phone held in right hand. Panel B: fictional service status changes to a green check. Panel C: Rosa answers, calm reassuring face. Panel D: phone lowers; protagonist shoulders relax. No pink cheek blush in any panel. No extra actions, extra subjects, generated speech, text, captions, labels or private data. Output only the finished four-panel image, no extra frames.
+```
+
+## C06 | همراهی در زندگی
+- Location: a peaceful ordinary urban street at blue hour, softly glowing storefronts without legible names.
+- Attach required approved references from manifest; internal handles are not UI tags.
+- Opening: Blue hour street, protagonist shown from behind holding phone in right hand, Rosa neutral and floating near phone at his right.
+- Ending: After compliment, Rosa blushes softly, smiles, and continues hovering beside protagonist as they walk; fade out in post.
+- Panel A (0s): blue-hour street, rear three-quarter view, phone at side, Rosa neutral cheeks.
+- Panel B (2s): protagonist begins compliment while Rosa listens, still neutral.
+- Panel C (5–7s): after compliment, soft rose blush appears and Rosa replies.
+- Panel D (9–10s): Rosa smiling with blush, both keep walking; clean ending for post fade.
+- Camera: over-the-shoulder / rear view, slowly closer. Begin on the phone and surrounding context, shift to Rosa's readable face during the compliment and reply.
+- Sound: gentle footsteps and distant evening street ambience. Dialogue from manifest, no speech in still-generation prompt.
+- Cut: intentional time/location cut. Confirm identity, face visibility, props, lighting and cheek state before accepting board.
+
+**Copyable still-board prompt — only after reference images are approved:**
+
+```text
+Generate a single four-panel 2×2 storyboard contact sheet showing exactly four authored moments of a vertical cinematic scene in a peaceful ordinary urban street at blue hour, softly glowing storefronts without legible names. Each panel is a separate 9:16 composition and must preserve the attached character and prop references. Camera behind an adult man in a charcoal shirt; his face is not visible. The 8 cm pearl-white hovering sphere Rosa has dark plum eyes, brows, a small mouth and steady violet halo. Panel A: blue-hour street, rear three-quarter view, phone at side, Rosa neutral cheeks. Panel B: protagonist begins compliment while Rosa listens, still neutral. Panel C: after compliment, soft rose blush appears and Rosa replies. Panel D: Rosa smiling with blush, both keep walking; clean ending for post fade. Neutral cheeks in A and B; soft rose blush after the compliment only in C and D. No extra actions, extra subjects, generated speech, text, captions, labels or private data. Output only the finished four-panel image, no extra frames.
+```

@@ -44,6 +44,10 @@ Then try “Keep the camera fixed, make it silent, and finish.” Check that the
 
 The interview format and shortcuts are OVD design choices. This is an independent skill.
 
+## Agent and production references
+
+Read [AGENTS.md](AGENTS.md) for repository-wide workflow, [directing guide](docs/directing-guide.md) for shot and cinematic craft, [continuity and audio](docs/continuity-and-audio.md) for the visual/audio contract, and [Flow production checklist](docs/flow-production-checklist.md) for verification and rendering gates.
+
 ## Multi-skill production pipeline
 
 - [OVD](ovd/SKILL.md) — creative direction, text-only prompts and 11 dimensions.
@@ -51,6 +55,6 @@ The interview format and shortcuts are OVD design choices. This is an independen
 - [Flow Production](flow-production/SKILL.md) — reference assets, storyboard, image/video production and reviewing accepted takes.
 - [Flow Orchestrator](flow-orchestrator/SKILL.md) — staged handoffs, resume, approvals, and next-step routing.
 - [Upstream reference archive](upstream/README.md) — pinned and licensed selected materials from three projects with explicit reconciliation against official documentation.
-- [Example: A Day with Rosa](examples/a-day-with-rosa/README.md) — six-clip sample in planning; no rendered video yet.
+- [Example: A Day with Rosa](examples/a-day-with-rosa/README.md) — six-clip example with approved brief and written storyboards/prompts; no rendered video yet.
 
 Run the read-only local validator: `python scripts/next_stage.py examples/a-day-with-rosa/manifest.json`. Run text-only tests: `python -m unittest discover -s tests -v`. Neither command calls Flow or consumes credits.

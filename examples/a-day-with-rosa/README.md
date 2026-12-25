@@ -1,11 +1,14 @@
 # A Day with Rosa — video example
 
-**Status: Rosa orb reference v3 generated, with expressive face and blush; detailed direction and reference approval pending. No video generated yet.** This public sample uses a fictional non-identifiable protagonist and an abstract visual representation of a personal assistant. No private accounts, credentials, actual market values or IP addresses.
+**Status: detailed 11-dimension brief approved; written storyboard and prompt package prepared.** Nano Banana 3 Rosa v2 neutral face and v3 blush images have been generated and inspected, pending final visual asset approval. No generated video yet.
 
-- Concept: a day with a personal AI assistant, real-world work illustrated by fictionalized UI visuals.
-- Format: vertical 9:16, 60s total, six 10s clips, cinematic realism, natural Persian dialogue, no music/subtitles.
-- [Manifest](manifest.json): current staged state, exact dialogue, asset IDs, clip boundaries.
-- [Asset plan](asset-plan.md): first visual-reference step, once the generation profile and quota are verified.
-- Finished clips and export belong under this example only after reviewed and authorized for public release. Do not upload sensitive records or personal photos to this public repository.
-- Techniques: recurring assistant orb, matched identity refs, intentional cuts for time/locations, continuous frame handoff for C03->C04. The sample modes and duration range are provisional until checked on actual Flow account.
-- Run `python scripts/next_stage.py examples/a-day-with-rosa/manifest.json` from repository root to verify the text-only plan and identify the next stage.
+- [Approved director decisions](director-decisions.md)
+- [Staged manifest](manifest.json)
+- [Reference asset plan](asset-plan.md)
+- [Written storyboard (24 authored review panels)](storyboard.md)
+- [Six video prompts](video-prompts.md)
+- [Exact dialogue and proposed Persian post-production titles](captions.md)
+
+9:16 vertical, six 10-second clips, 60s total; Persian dialogue, feature labels and subtitles added in post, no music. Home in the morning, cafe in the afternoon and street walk at dusk. User chose voice reference continuity and intentional cuts. Only the compliment triggers Rosa's blush. Fictional non-identifiable protagonist; no personal images, private account information, actual market prices or trades in this public example. Video model/mode availability, resolution and displayed price still need to be verified before an authorized pilot. Rendered assets/export are not yet published.
+
+From repository root: `python scripts/next_stage.py examples/a-day-with-rosa/manifest.json`.
