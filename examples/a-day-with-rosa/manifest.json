@@ -2,7 +2,7 @@
   "schema_version": 1,
   "title": "A Day with Rosa",
   "status": "planning",
-  "revision": 54,
+  "revision": 55,
   "profile": {
     "surface": "Google Flow",
     "model": "Omni 1.2 Flash",
@@ -41,7 +41,8 @@
     "music_policy": "Director requested a subtle original instrumental background score in post only. Do not generate music inside Flow dialogue clips. Keep dialogue intelligible and lower music during speech; retain separate score and original sources.",
     "pronunciation_notes": {
       "Rosa": "چَشم, chashm /tʃæʃm/, not cheshm /tʃeʃm/",
-      "Protagonist": "Google Drive: Drive /draɪv/ + Persian possessive -am in گوگل درایوم."
+      "Protagonist": "Google Drive: Drive /draɪv/ + Persian possessive -am in گوگل درایوم.",
+      "alternative_script": "Director approved R03 alternative wording only; neither problematic word appears in the new spoken lines. Keep Google Drive name in the on-screen feature title."
     }
   },
   "stages": {
@@ -79,13 +80,13 @@
     },
     "assembly": {
       "status": "in_progress",
-      "evidence": "R02 local edit retained six original visual sources, patched only C02 female and C03 male audio from aligned Flow edits. Trimmed to 58.083333s (1394 frames at 24fps), two short scene-change dissolves and natural hard cuts, level balancing, Persian caption retiming, original sample-free instrumental score ducked under dialogue, final video H264 360×640 and AAC stereo 48 kHz, full decode. Mix measured mean -19.8 dBFS and peak -1.0 dBFS. Pending director listening and visual approval.",
-      "note": "Director listened to R02: both specified pronunciation errors remain. Do not repeat same native edit prompt. Alternative wording vs separate dubbing decision pending; retain R02 music and pacing unless further requested."
+      "evidence": "R03 58.083333s MP4 H264 360×640/24 fps AAC stereo 48 kHz, fully decoded. R02 picture sources and frame timeline unchanged; two subtitle strings retimed and changed. Fresh standalone ADR fitted to target source windows; prior R02 score gain envelope and scene/master gains preserved. Pre-encode PCM sample comparison: differences only 14.477–18.276s and 21.056–23.925s; all others exact. Mix mean -19.7 dBFS, peak -1.0 dBFS.",
+      "note": "R03 director alternate wording applied; verify spoken words, voice and visible mouth timing with director."
     },
     "delivery": {
       "status": "in_progress",
-      "evidence": "R02 private 58-second combined preview sent; await director pronunciation, music and pacing review. No escalation or publication.",
-      "note": "R02 director listening showed both phonetic corrections failed; pending selection of alternate wording or separate dubbing."
+      "evidence": "R03 private 58-second combined preview sent; await director listening review; no final quality escalation or publication.",
+      "note": "R02 superseded by R03; no more repeated retakes unless explicitly requested."
     }
   },
   "assets": [
@@ -256,8 +257,8 @@
         },
         {
           "speaker": "Rosa",
-          "text": "چَشم، داده‌ها و ریسک‌ها رو بررسی می‌کنم.",
-          "translation_en": "Sure. I'll review the data and risks."
+          "text": "حتماً، داده‌ها و ریسک‌ها رو بررسی می‌کنم.",
+          "translation_en": "Certainly. I'll review the data and risks."
         }
       ],
       "title_fa": "تحلیل بازار",
@@ -278,7 +279,7 @@
           "description": "reaction and readable ending state"
         }
       ],
-      "evidence": "Native original 360×640 H264 24fps 10.000s; AAC stereo 48 kHz 10.026667s. Twenty sampled half-second frames. Home anchors, open gray laptop, abstract chart, ivory Balochi wardrobe, gesture and neutral Rosa visible, no detached ring. Rosa too large and partly clipped at right edge near close view. Broad speaker animation approximately as prompted; ongoing background signal prevents exact dialogue timing inference. Exact Persian content, voice assignments, background audio, mouth synchronization not independently transcribed/listened. Quote 10 credits; actual debit unverified. Not director-accepted. Director flagged pronunciation چَشم vs چِشم. Native audio-only prompt edit generated a 10s candidate; actual waveform lag approximately 0.04267 seconds; original visuals kept and only female reply interval 5.06–8.85s patched from aligned edited audio. Correction audibly unverified, pending director listening. R02 director listening confirmed the چَشم error persists; attempted patch did not resolve it."
+      "evidence": "Native original 360×640 H264 24fps 10.000s; AAC stereo 48 kHz 10.026667s. Twenty sampled half-second frames. Home anchors, open gray laptop, abstract chart, ivory Balochi wardrobe, gesture and neutral Rosa visible, no detached ring. Rosa too large and partly clipped at right edge near close view. Broad speaker animation approximately as prompted; ongoing background signal prevents exact dialogue timing inference. Exact Persian content, voice assignments, background audio, mouth synchronization not independently transcribed/listened. Quote 10 credits; actual debit unverified. Not director-accepted. Director flagged pronunciation چَشم vs چِشم. Native audio-only prompt edit generated a 10s candidate; actual waveform lag approximately 0.04267 seconds; original visuals kept and only female reply interval 5.06–8.85s patched from aligned edited audio. Correction audibly unverified, pending director listening. R02 director listening confirmed the چَشم error persists; attempted patch did not resolve it. R03 director-approved alternate sentence freshly generated using Rosa native character and saved voice, 6s 360p; speech-like window 0.65–4.12s. Extracted 0.58–4.20s, pitch-preserving 1.043x duration fit to 5.23–8.70s source timeline; only female dialogue region 5.06–8.86s replaced with tapered edges and sampled quiet scene ambience. Exact content/voice/sync require listening."
     },
     {
       "id": "C03",
@@ -299,8 +300,8 @@
       "dialogue": [
         {
           "speaker": "Protagonist",
-          "text": "به گیت‌هاب و گوگل درایوم وصلی؟",
-          "translation_en": "Are you connected to GitHub and Google Drive?"
+          "text": "به گیت‌هاب و فضای ابری گوگل وصلی؟",
+          "translation_en": "Are you connected to GitHub and Google's cloud storage?"
         },
         {
           "speaker": "Rosa",
@@ -326,7 +327,7 @@
           "description": "reaction and readable ending state"
         }
       ],
-      "evidence": "Native original 360×640 H264 24fps 10.000s; AAC stereo 48 kHz 10.026667s. Twenty sampled half-second frames. Cafe palm-window, same gray laptop/phone/mug, abstract connections diagram, same wardrobe and neutral Rosa. No detached ring. Rosa smaller than prior close shots but larger than 8 cm target. Hand approaches touchpad by end. Signal near 2.42–4.63s and 5.20–7.13s. Exact Persian content, voice assignments, background audio, mouth synchronization not independently transcribed/listened. Quote 10 credits; actual debit unverified. Not director-accepted. Director flagged pronunciation of Drive in male question. Native audio-only prompt edit generated a 10s candidate; actual waveform lag approximately 0.04267 seconds; original visuals kept and only male question 2.21–4.92s patched from aligned edited audio; approved female reply preserved. Correction audibly unverified, pending director listening. R02 director listening confirmed the Drive pronunciation error persists; attempted patch did not resolve it."
+      "evidence": "Native original 360×640 H264 24fps 10.000s; AAC stereo 48 kHz 10.026667s. Twenty sampled half-second frames. Cafe palm-window, same gray laptop/phone/mug, abstract connections diagram, same wardrobe and neutral Rosa. No detached ring. Rosa smaller than prior close shots but larger than 8 cm target. Hand approaches touchpad by end. Signal near 2.42–4.63s and 5.20–7.13s. Exact Persian content, voice assignments, background audio, mouth synchronization not independently transcribed/listened. Quote 10 credits; actual debit unverified. Not director-accepted. Director flagged pronunciation of Drive in male question. Native audio-only prompt edit generated a 10s candidate; actual waveform lag approximately 0.04267 seconds; original visuals kept and only male question 2.21–4.92s patched from aligned edited audio; approved female reply preserved. Correction audibly unverified, pending director listening. R02 director listening confirmed the Drive pronunciation error persists; attempted patch did not resolve it. R03 director-approved alternate question freshly generated using male native character and saved voice, 6s 360p; speech-like window 0.83–3.43s. Extracted 0.75–3.51s, pitch-preserving 1.034x duration fit to 2.27–4.94s source timeline; only male dialogue region 2.18–5.05s patched with tapered edges and quiet scene ambience. Exact content/voice/sync require listening."
     },
     {
       "id": "C04",

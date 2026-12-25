@@ -13,12 +13,12 @@ The exact director-approved Persian lines below are both production dialogue and
 - Title: تحلیل بازار
 - Protagonist: کل بازار اختیار معامله رو بررسی کن.
   - Historical English translation (not spoken): Check the whole options market.
-- رُزا: چَشم، داده‌ها و ریسک‌ها رو بررسی می‌کنم.
+- رُزا: حتماً، داده‌ها و ریسک‌ها رو بررسی می‌کنم.
   - Historical English translation (not spoken): Sure. I'll review the data and risks.
 
 ## C03 | اتصال به گیت‌هاب و گوگل درایو
 - Title: اتصال به گیت‌هاب و گوگل درایو
-- Protagonist: به گیت‌هاب و گوگل درایوم وصلی؟
+- Protagonist: به گیت‌هاب و فضای ابری گوگل وصلی؟
   - Historical English translation (not spoken): Are you connected to GitHub and Google Drive?
 - رُزا: بله، هر دو وصل هستن.
   - Historical English translation (not spoken): Yes, both are connected.
@@ -48,3 +48,7 @@ The exact director-approved Persian lines below are both production dialogue and
 
 ### R02 director correction (2026-12-25)
 C02 Rosa: pronounce چَشم (chashm /tʃæʃm/, not cheshm). C03 male: Drive /draɪv/, with Persian possessive -am. Keep same dialogue and approved character voices. Director requests more lively continuity and a subtle original instrumental score added in post, not inside individual Flow dialogue shots. R01 picture generally accepted; no new final acceptance until R02 listening review.
+
+
+### R03 approved alternate dialogue (2026-12-26 Tehran)
+C02 Rosa: «حتماً، داده‌ها و ریسک‌ها رو بررسی می‌کنم.» C03 protagonist: «به گیت‌هاب و فضای ابری گوگل وصلی؟» The prior two mispronounced words are omitted; preserve title naming Google Drive, unchanged R02 visual timeline, score and all other lines.
