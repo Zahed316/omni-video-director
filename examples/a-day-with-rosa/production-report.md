@@ -124,3 +124,5 @@ C01 now explicitly keeps the same laptop closed at opening, ending and throughou
 Cafe direction selected: fictional traditional Balochi-inspired architecture and decor. Specific architectural details and actual master still pending.
 
 Cafe direction revised by director: modern, simple cafe, only a courtyard palm as the local cue; supersedes earlier traditional architecture. Actual reference not generated.
+
+Cafe composition accepted for reference generation, then director requested finalizing decisions before producing image batch. No generation submitted, no credits consumed. Continue street and prop design; review each actual reference after batch.

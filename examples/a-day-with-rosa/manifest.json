@@ -2,7 +2,7 @@
   "schema_version": 1,
   "title": "A Day with Rosa",
   "status": "planning",
-  "revision": 37,
+  "revision": 38,
   "profile": {
     "surface": "Google Flow",
     "model": "Omni 1.2 Flash",
@@ -51,7 +51,7 @@
     "assets": {
       "status": "pending",
       "evidence": null,
-      "note": "Director-approved Rosa v4/v7/v9/T04 and protagonist v1/T07 male Persian voice. Home v1 master layout approved. Next cafe design, evening street, prop continuity and boards."
+      "note": "Director-approved Rosa v4/v7/v9/T04 and protagonist v1/T07 male Persian voice. Home v1 master layout approved. Next cafe design, evening street, prop continuity and boards. Director requests completing remaining design choices first, then generating the agreed images together; cafe reference approved for generation but deferred until batch decisions are locked."
     },
     "storyboard": {
       "status": "pending",
@@ -143,8 +143,9 @@
     {
       "id": "@CafeDesk",
       "role": "location",
-      "description": "Fictional unbranded modern neighborhood cafe, simple and uncluttered; a single palm in the courtyard is the sole local cultural cue (director correction supersedes traditional architecture and decor). Maintain warm left-side natural daylight, wooden table, unbranded mug, same laptop and phone; exact composition pending. Proposed large window facing courtyard, neutral walls. Same master for C03–C05, later warmer light in C05. No legible private information.",
-      "status": "planned"
+      "description": "Fictional unbranded modern neighborhood cafe, simple and uncluttered; a single palm in the courtyard is the sole local cultural cue (director correction supersedes traditional architecture and decor). Maintain warm left-side natural daylight, wooden table, unbranded mug, same laptop and phone; director approved generation design: large left window facing courtyard, neutral walls, uncluttered wooden table. Exact generated composition not yet reviewed. Same master for C03–C05, later warmer light in C05. No legible private information.",
+      "status": "planned",
+      "evidence": "Director initially authorized one cafe reference and then requested completing remaining design decisions before generating images together. Generation deferred; no submission or debit occurred."
     },
     {
       "id": "@RosaBlush",
