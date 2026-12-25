@@ -2,7 +2,7 @@
   "schema_version": 1,
   "title": "A Day with Rosa",
   "status": "planning",
-  "revision": 41,
+  "revision": 42,
   "profile": {
     "surface": "Google Flow",
     "model": "Omni 1.2 Flash",
@@ -49,14 +49,14 @@
       "evidence": "Current Flow UI confirmed Omni 1.2 Flash, Ingredients, 9:16, 720p, x1, 10s, selectable maximum 15s, displayed quote 30 credits and voice picker. This validates the production profile, not generation permission or speech quality."
     },
     "assets": {
-      "status": "pending",
-      "evidence": null,
-      "note": "Both character identities and Persian voice signatures approved; home master approved. Four pending batch references produced, inspected, privately delivered and await director review. No production clip rendered."
+      "status": "approved",
+      "evidence": "Director explicitly approved all four batch images after delivery; all required character, voice, home, cafe, waterfront and prop references now accepted. This does not establish integration fidelity.",
+      "note": "All reference versions locked; visual boards next."
     },
     "storyboard": {
       "status": "pending",
       "evidence": null,
-      "note": "Written boards retained; original exact Persian dialogue restored in each production prompt; English drafts archived in dialogue records only. Visual boards pending."
+      "note": "Director approved proceeding to visual storyboard: six four-panel contact sheets, low-cost one output each for composition review only. Actual boards pending review."
     },
     "audit": {
       "status": "pending",
@@ -111,24 +111,24 @@
       "id": "@Phone",
       "role": "prop",
       "description": "Unbranded black smartphone matching Home Desk v1, separate clean prop reference retaining physical silhouette, matte/dark body and blank screen; no private data. Director selected.",
-      "status": "generated",
+      "status": "approved",
       "version": "v1-extracted-from-home",
-      "evidence": "Native editor on approved Home Desk v1: Smartphone segment > Extract > Extract NB3 > Done. Toast Extracted Smartphone; separate untitled project asset, renamed Phone v1 — Extracted from Home. Original PNG 756×1344 RGBA, alpha extrema 0–255, 911925 zero-alpha pixels of 1016064, 101471 opaque; dark blank screen, recognizable rectangular rounded phone and physical depth. AI extraction/reconstruction not a pixel-identical crop. Source retained; original delivered; director review pending. Numeric extraction quote not exposed; actual debit unverified."
+      "evidence": "Native editor on approved Home Desk v1: Smartphone segment > Extract > Extract NB3 > Done. Toast Extracted Smartphone; separate untitled project asset, renamed Phone v1 — Extracted from Home. Original PNG 756×1344 RGBA, alpha extrema 0–255, 911925 zero-alpha pixels of 1016064, 101471 opaque; dark blank screen, recognizable rectangular rounded phone and physical depth. AI extraction/reconstruction not a pixel-identical crop. Source retained; original delivered; director review pending. Numeric extraction quote not exposed; actual debit unverified. Director explicitly approved all four delivered reference images on 2026-12-25; lock current reference version."
     },
     {
       "id": "@Laptop",
       "role": "prop",
       "description": "Unbranded gray laptop matching Home Desk v1, separate clean prop reference retaining physical silhouette and finish. Closed C01, open C02–C04; do not make a new design. No account data. Director selected.",
-      "status": "generated",
+      "status": "approved",
       "version": "v1-extracted-from-home",
-      "evidence": "Native editor on approved Home Desk v1: Laptop segment > Extract > Extract NB3 > Done. Toast Extracted Laptop; separate untitled project asset, renamed Laptop v1 — Extracted from Home. Original PNG 756×1344 RGBA, alpha extrema 0–255, 827364 zero-alpha pixels of 1016064, 183443 opaque; gray open laptop, dark blank display and keyboard. AI extraction/reconstruction not a pixel-identical crop. Source retained; original delivered; director review pending. Numeric extraction quote not exposed; actual debit unverified."
+      "evidence": "Native editor on approved Home Desk v1: Laptop segment > Extract > Extract NB3 > Done. Toast Extracted Laptop; separate untitled project asset, renamed Laptop v1 — Extracted from Home. Original PNG 756×1344 RGBA, alpha extrema 0–255, 827364 zero-alpha pixels of 1016064, 183443 opaque; gray open laptop, dark blank display and keyboard. AI extraction/reconstruction not a pixel-identical crop. Source retained; original delivered; director review pending. Numeric extraction quote not exposed; actual debit unverified. Director explicitly approved all four delivered reference images on 2026-12-25; lock current reference version."
     },
     {
       "id": "@EveningStreet",
       "role": "location",
       "description": "Lipar Stone Park waterfront in Chabahar, Iran, blue hour: source-informed original reconstruction of a paved walkway with ornamental metal seafront railings, palms, globe-topped lamps, stone bench and glimpses of rocky coast and sea. Calm walking pace, safe path behind railing; keep sea and horizon visible, no unrelated landmarks or private data. Exact generated layout pending review.",
-      "status": "generated",
-      "evidence": "Nano Banana 3 Image, 9:16, 1K, Low thinking, x1, displayed 0 credits; original JPEG inspected 756×1344. Individual actual debit not independently checked. Director review pending. Source-informed original reconstruction based on observed public gallery features; no third-party photo uploaded or copied. Original shows paved beige/red path, ornamental black sea railing right, low stone wall, globe lamps, palms and bench to left, rocky shore, broad blue-hour sea. No identifiable people or text. Geographic likeness approximate, not surveyed. Named Lipar Waterfront v1 — Blue Hour; original delivered.",
+      "status": "approved",
+      "evidence": "Nano Banana 3 Image, 9:16, 1K, Low thinking, x1, displayed 0 credits; original JPEG inspected 756×1344. Individual actual debit not independently checked. Director review pending. Source-informed original reconstruction based on observed public gallery features; no third-party photo uploaded or copied. Original shows paved beige/red path, ornamental black sea railing right, low stone wall, globe lamps, palms and bench to left, rocky shore, broad blue-hour sea. No identifiable people or text. Geographic likeness approximate, not surveyed. Named Lipar Waterfront v1 — Blue Hour; original delivered. Director explicitly approved all four delivered reference images on 2026-12-25; lock current reference version.",
       "version": "v1-lipar-blue-hour",
       "image_credit_cost_displayed": 0
     },
@@ -151,8 +151,8 @@
       "id": "@CafeDesk",
       "role": "location",
       "description": "Fictional unbranded modern neighborhood cafe, simple and uncluttered; a single palm in the courtyard is the sole local cultural cue (director correction supersedes traditional architecture and decor). Maintain warm left-side natural daylight, wooden table, unbranded mug, same laptop and phone; director approved generation design: large left window facing courtyard, neutral walls, uncluttered wooden table. Exact generated composition not yet reviewed. Same master for C03–C05, later warmer light in C05. No legible private information.",
-      "status": "generated",
-      "evidence": "Nano Banana 3 Image, 9:16, 1K, Low thinking, x1, displayed 0 credits; original JPEG inspected 756×1344. Individual actual debit not independently checked. Director review pending. Two extracted prop images attached and visible in history; both rendered into scene with open gray laptop, dark blank smartphone on wooden table, plain mug left, clear air above screen-right, neutral walls, chairs, large left window showing one courtyard palm. Modern understated scene, no traditional decor or readable branding. Named Cafe Desk v1 — Courtyard Palm; original delivered. Prop geometry not proven pixel exact.",
+      "status": "approved",
+      "evidence": "Nano Banana 3 Image, 9:16, 1K, Low thinking, x1, displayed 0 credits; original JPEG inspected 756×1344. Individual actual debit not independently checked. Director review pending. Two extracted prop images attached and visible in history; both rendered into scene with open gray laptop, dark blank smartphone on wooden table, plain mug left, clear air above screen-right, neutral walls, chairs, large left window showing one courtyard palm. Modern understated scene, no traditional decor or readable branding. Named Cafe Desk v1 — Courtyard Palm; original delivered. Prop geometry not proven pixel exact. Director explicitly approved all four delivered reference images on 2026-12-25; lock current reference version.",
       "version": "v1-courtyard-palm",
       "image_credit_cost_displayed": 0
     },

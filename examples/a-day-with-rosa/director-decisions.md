@@ -72,3 +72,5 @@ Director approved the proposed cafe composition and creation of its reference, t
 Director changed environment 3 to an evening walk alongside the sea in Chabahar; research local visual features using web photos. Lipar Stone Park, Darya Kuchak and Darya Bozorg offered as distinct source-informed options; specific location pending. Use original reconstruction, no third-party image upload, no pretend exact spatial reconstruction.
 
 Director selected Lipar Stone Park waterfront. Use paved walkway, palms, ornamental seafront railings, globe lamps, stone bench and sea/rocky shore as locally observed anchors, blue-hour calm. He also selected separate prop references based on the existing black phone and gray laptop from approved Home Desk v1; preserve rather than redesign. Four pending references form the authorized batch (cafe, Lipar, phone, laptop); keep accepted home and characters unchanged.
+
+Director approved all four delivered references (cafe v1, Lipar v1, extracted phone and laptop v1), and selected visual storyboard preparation. Existing masters locked. Generate one four-panel contact sheet per planned scene for review, not production clips.

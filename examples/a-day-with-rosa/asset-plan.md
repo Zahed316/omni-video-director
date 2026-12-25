@@ -36,3 +36,5 @@ Director-approved Home v1 master layout: left window/curtain, cream walls, natur
 Complete design choices first. Generate the agreed pending images together after the decision batch is locked, one output per required image initially, and inspect each for identity, prop state, layout and continuity. Existing approved home/character masters are locked; no unnecessary regeneration. No video production is implied by permission for reference stills.
 
 Batch generated (pending actual review): modern cafe v1 with two extracted device ingredients; Lipar waterfront v1; black phone v1 and gray laptop v1 as transparent PNGs from native Extract NB3 on approved Home Desk v1. Keep source, props and originals; inspect results separately. No production video generated.
+
+Director approved all four delivered batch references. All required master images and voice identities locked. Build visual boards next with location, character and prop identity references; do not generate video until later pilot authorization.
