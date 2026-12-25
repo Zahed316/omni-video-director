@@ -15,6 +15,7 @@ The core is an index, a module ownership contract, and a router. It does not own
 | Quick interview and final copy-ready prompts | `ovd` | interview and prompt package compiled from selected decisions |
 | Thorough all-dimension review | `ovd-deep-director` | confirmation ledger for eleven dimensions |
 | End-to-end staged coordination | `flow-orchestrator` | execution gates and next step |
+| Flow native capability and tool selection | `flow-tools` | offline provider catalog, tested workflows and prerequisites; no creative decisions |
 | Actual Flow assets, boards, clips and edits | `flow-production` | verified production assets, provider settings, QA and export |
 | Decision history, progress, provenance, cost and report | `ovd-production-log` | append-only event history and reports |
 

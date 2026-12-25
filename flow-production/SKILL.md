@@ -68,3 +68,6 @@ Optional community examples (not authoritative; inspect source and license befor
 
 ## Learn from actual production
 Maintain the [knowledge registry](../docs/knowledge-registry.json) using the [evidence gate](../docs/knowledge-gate.md). Use only verified tools within their tested scope; use discovered/observed tools as optional test candidates. Recheck current settings and rights/approval prompts; do not infer authorization from a prior upload or tool test. When a reference contains incidental private content, prepare and inspect a minimal subject-only source before authorized transfer.
+
+## Provider tool routing and economical previews
+Use `flow-tools/SKILL.md` and its offline catalog for deciding prerequisites, not repeat browsing. For first video previews, use 360p if supported, x1, and shortest duration adequate to test the intended behavior. Preserve model, ratio, and needed dialogue timing. Recheck actual displayed quote before any authorized render. Increase resolution to final target only after director approves the low-quality preview; do not automatically repeat failed tests at higher quality.

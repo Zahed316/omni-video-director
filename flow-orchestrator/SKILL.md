@@ -38,3 +38,6 @@ Read `upstream/README.md` for source pins, source licenses and conflict resoluti
 ## Example
 
 A 60-second vertical film with six 10-second clips and Persian dialogue: OVD fixes story and dialogue; flow-production plans assets and storyboards; orchestrator validates 60=6×10, waits for actual reference approval, then proposes pilot generation with displayed cost. A request to pause or stop prevents further generation. Resume from the first blocked/incomplete stage without replaying finished work.
+
+## Flow capability and cost gates
+Route provider tool selection to `flow-tools/SKILL.md` and its offline prerequisite catalog. Record separate prototype and final profiles. Initial prototypes use lowest supported video quality (e.g. Omni 360p), x1 and shortest adequate duration. Do not apply a final 720p target to first-pass tests by default; raise quality only after director approves the preview. Live UI recheck is required for actual model, mode, entitlement and displayed credit quote before execution.

@@ -35,3 +35,5 @@ For a beginner, present the current step, one suggested next action and an acces
 
 ## Evidence-gated package improvements
 Follow [knowledge gate](docs/knowledge-gate.md) and maintain [registry](docs/knowledge-registry.json) for reusable findings and tools: discovered/observed/tested/verified/retired, limited eligible scope, expected and actual test result. Never promote untested listings into the default pipeline. Run `python scripts/check_knowledge.py` alongside the existing offline tests. A verified capability is not authorization for a new render, upload, rights attestation or publication.
+
+- Flow tool selection, known prerequisites, evidence and cost-aware tests: `flow-tools/SKILL.md`. Before executing a media action, recheck only current relevant settings. For first video previews use lowest supported quality (360p when available), x1, shortest adequate duration; only raise quality after director approval.

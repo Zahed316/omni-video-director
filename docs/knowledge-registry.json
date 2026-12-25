@@ -53,12 +53,17 @@
       "id": "flow-character",
       "kind": "provider-capability",
       "owner": "flow-production",
-      "status": "observed",
-      "eligible_scope": null,
+      "status": "verified",
+      "eligible_scope": "Create a private reusable native Character from existing portrait/body images, description and optional voice, verify the saved card and attach as an Ingredients chip; not visual/voice continuity approval.",
       "source": "https://support.google.com/flow/answer/16935308",
       "checked_on": "2026-12-25",
-      "test": null,
-      "limitations": "New Character form and upload/generation controls observed. Creation, attachment, voice behavior and neutral reference pairing not tested."
+      "test": {
+        "procedure": "Add existing approved front from New character; name, describe, add second image via Create body; configure custom voice; inspect both tabs and Done; select Character in Video Ingredients.",
+        "expected": "Both images and character description/voice visibly present; card selectable as Ingredient.",
+        "actual": "Portrait and Body displayed front/v6 side; description saved, Despina custom attached, character visible in project and Ingredient chip inserted.",
+        "result": "pass"
+      },
+      "limitations": "Test character and second view/voice are not director-approved; actual speech and animated rotation fidelity remain distinct tests."
     },
     {
       "id": "flow-character-x-ray",
@@ -250,6 +255,33 @@
         "result": "partial"
       },
       "limitations": "One image; do not treat numeric instructions as guarantees. Ask director before retaining a visible deviation; do not automatically rerender. Director accepted actual ~20% in this specific character; original quantitative test remains partial."
+    },
+    {
+      "id": "flow-custom-voice",
+      "kind": "provider-capability",
+      "owner": "flow-production",
+      "status": "verified",
+      "eligible_scope": "Select a speaker, enter sample and performance, save a custom voice and attach to private test character.",
+      "source": "https://support.google.com/flow/answer/16935308",
+      "checked_on": "2026-12-25",
+      "test": {
+        "procedure": "Select Despina; type Persian sample (46 of 120 characters) and performance; Play preview; save custom voice then Add to character; inspect assigned item.",
+        "expected": "Text accepted and a custom voice visibly attached.",
+        "actual": "Custom entry saved as Despina custom; visible performance and voice assignment. Play preview returned to enabled; audio not independently listened.",
+        "result": "pass"
+      },
+      "limitations": "Entered custom label reverted to Despina custom; preview sound quality and Persian pronunciation not independently verified. Do not call it final voice."
+    },
+    {
+      "id": "flow-lowres-prototype",
+      "kind": "director-policy",
+      "owner": "flow-production",
+      "status": "observed",
+      "eligible_scope": null,
+      "source": "https://support.google.com/flow/answer/16352836",
+      "checked_on": "2026-12-25",
+      "test": null,
+      "limitations": "User explicitly requires lowest supported video quality (360p observed available), x1, shortest adequate duration first. Actual 360p render/quote not yet tested on current project. Follow policy and verify quote at execution; approved final target can remain 720p."
     }
   ]
 }

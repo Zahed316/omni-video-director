@@ -2,7 +2,7 @@
   "schema_version": 1,
   "title": "A Day with Rosa",
   "status": "planning",
-  "revision": 10,
+  "revision": 11,
   "profile": {
     "surface": "Google Flow",
     "model": "Omni 1.2 Flash",
@@ -16,7 +16,8 @@
     },
     "credit_quote": 30,
     "mode_policy": "Ingredients selected; 9:16, 720p, 10s, x1 verified in current UI. Voice picker is present; simultaneous reference capacity, speaker assignment and actual Persian speech remain untested. C03→C04 intentional match cut. Recheck before rendering.",
-    "credit_quote_basis": "30 Flow credits per one 10s vertical 720p Ingredients output; 180 credits for six first attempts, excluding retakes. Observed in UI 2026-12-25; actual charges unverified; recheck before every render."
+    "credit_quote_basis": "30 Flow credits per one 10s vertical 720p Ingredients output; 180 credits for six first attempts, excluding retakes. Observed in UI 2026-12-25; actual charges unverified; recheck before every render.",
+    "prototype_policy": "Director requires lowest supported video settings for first pass: 360p where supported, x1, shortest adequate duration; check displayed quote and preserve ratio/model. Increase quality only after approval. Existing 720p is target final setting, not prototype default."
   },
   "constraints": {
     "language": "fa",
@@ -40,7 +41,7 @@
     "assets": {
       "status": "pending",
       "evidence": null,
-      "note": "Director approved v4 neutral front. v6 Shot Explorer side/oblique candidate generated, saved and inspected, clearly stronger depth than v5; alternate approval pending, praise still and other assets/voice pending."
+      "note": "Director approved v4 neutral front. v6 Shot Explorer side/oblique candidate generated, saved and inspected, clearly stronger depth than v5; alternate approval pending, praise still and other assets/voice pending. Private reusable test Character created from v4 and unapproved v6 with provisional Despina custom voice; actual binding in Ingredients observed, final approvals still pending."
     },
     "storyboard": {
       "status": "pending",
@@ -111,8 +112,9 @@
     {
       "id": "@RosaVoice",
       "role": "voice",
-      "description": "Calm warm Persian female voice, reference to be confirmed.",
-      "status": "planned"
+      "description": "Calm warm Persian female voice, reference to be confirmed. Provisional Despina custom attached to private test character with Persian sample and warm calm conversational instruction; not director-approved.",
+      "status": "generated",
+      "evidence": "Visible custom voice entry and assignment; audio not independently assessed."
     },
     {
       "id": "@NarratorVoice",

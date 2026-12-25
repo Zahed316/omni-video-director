@@ -4,7 +4,7 @@ Observed in the project's web UI 2026-12-25. Availability, model versions and cr
 
 | Feature | Use in this project | Status |
 |---|---|---|
-| Characters | Reusable character description, neutral front and 3/4 reference images, named voice. Keep praise blush separate; first make and review both neutral views. | New Character form inspected; no character generated yet. |
+| Characters | Reusable character description, neutral front and 3/4 reference images, named voice. Keep praise blush separate; first make and review both neutral views. | Native test Character created from v4/v6, description and Despina custom voice attached, then selectable in Ingredients; no final approval. |
 | Character X-Ray | Targeted optional critique and prompt refinement; compare suggestions with director-approved traits. | Template opened; private copy visible in My Tools; not run. Older model banner and potential credit warning observed. |
 | Shot Explorer | Explore preset alternative camera angles from approved reference, save useful results to gallery. | Verified scoped test: Pro > Perspective > side on v4; stronger oblique v6, identity retained, saved and downloaded. Exact angle and other presets untested. |
 | Scene Explorer | Establish consistent locations and related environment views. | Listed; not tested. |
@@ -33,3 +33,5 @@ Tools create queries have separate quota; UI stated creation currently costs no 
 
 ### Reproducible Shot Explorer test
 Open template, select an approved neutral reference, choose Pro, inspect model mapping and credit warning, then run one approved Perspective > side test. Compare to the original before saving; both eyes and shape should remain plausible under turn; no automatic use as master. The UI offers presets overhead/side/back, pan and zoom, not an exact-degree slider. This run returned a landscape 1344×756 still. It demonstrated alternate-view exploration but not 3D geometry or arbitrary angles. See Google image pricing: https://support.google.com/flow/answer/16729550.
+
+See [reusable Flow Tools skill](../../flow-tools/SKILL.md) and its catalog for offline routing. Lowest-quality prototype policy: 360p where supported, x1, shortest adequate duration, increase only after director approval; first 6s 720p test was initiated before this new instruction.

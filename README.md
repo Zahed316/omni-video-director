@@ -69,3 +69,5 @@ Professional workflow: [real case studies and actionable upgrades](docs/professi
 
 ## Verified learning and tool registry
 [Evidence gate](docs/knowledge-gate.md) · [Knowledge registry](docs/knowledge-registry.json). New discoveries enter as candidates; only passing, scoped tests permit promotion. Run `python scripts/check_knowledge.py`.
+
+- [Flow Tools](flow-tools/SKILL.md) — offline capability map, native Character/Voice and Shot Explorer recipes, evidence-gated tool selection and lowest-cost first-pass policy.

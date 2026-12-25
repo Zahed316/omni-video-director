@@ -28,3 +28,5 @@ Each project uses its own folder containing approved module-specific docs, manif
 
 ## Tests
 Check that standalone targeted modifications preserve unrelated data; a candidate review doesn't approve a decision; a rejected/failed downstream artifact can't mark its stage complete; revisiting a property produces a scoped delta and flags direct dependencies; finish doesn't force other modules to complete. Existing local manifest validator checks mechanical stage order, totals and reference IDs only, not this full semantic contract.
+
+- Flow Tools owns the provider capability catalog and scoped recipes/evidence, not project media or creative approvals. It proposes tool selection and prerequisites to Flow Production. Low-resolution prototype and final production profiles are distinct.

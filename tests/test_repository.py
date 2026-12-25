@@ -8,7 +8,7 @@ ROOT = Path(__file__).resolve().parents[1]
 PROJECT = ROOT / "examples" / "a-day-with-rosa"
 MODULES = ("ovd", "ovd-deep-director", "ovd-studio", "ovd-character-lab",
            "ovd-design-lab", "ovd-story-lab", "flow-orchestrator", "flow-production",
-           "ovd-production-log")
+           "ovd-production-log", "flow-tools")
 
 class RepositoryIntegrity(unittest.TestCase):
     def test_skill_entrypoints(self):
@@ -21,6 +21,7 @@ class RepositoryIntegrity(unittest.TestCase):
                      "ovd-character-lab/references/review-and-sheets.md",
                      "ovd-design-lab/references/craft-map.md",
                      "ovd-story-lab/references/story-tree.md",
+                     "flow-tools/references/catalog.md", "flow-tools/references/verified-workflows.md",
                      "docs/module-contract.md", "AGENTS.md"):
             self.assertTrue((ROOT / path).is_file(), path)
 
