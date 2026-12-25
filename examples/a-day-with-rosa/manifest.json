@@ -2,7 +2,7 @@
   "schema_version": 1,
   "title": "A Day with Rosa",
   "status": "planning",
-  "revision": 17,
+  "revision": 18,
   "profile": {
     "surface": "Google Flow",
     "model": "Omni 1.2 Flash",
@@ -50,7 +50,7 @@
     "assets": {
       "status": "pending",
       "evidence": null,
-      "note": "v4/v7 neutral pair approved. v9 stronger praise expression generated after director requested higher pink intensity; awaiting review. Native test Character still v4/v6, must replace Body with v7 and test English voice; other scene assets pending."
+      "note": "Director approved all three stills: v4 neutral front, v7 alternate, v9 praise-expression separate. Native Character updated: existing v4 Portrait retained, old v6 Body removed from character only (library still visible), approved v7 Body added; English description and new custom English voice assigned. T03 English speaking test completed: validated visual and audio stream; director listening review pending; remaining approval of speech, protagonist voice/identity and scene references pending."
     },
     "storyboard": {
       "status": "pending",
@@ -121,9 +121,9 @@
     {
       "id": "@RosaVoice",
       "role": "voice",
-      "description": "Warm calm adult feminine English speaking reference, suitable for later Persian dub; English voice not selected. Historical Despina custom Persian voice test T01 approved as heard by director, not the English production voice.",
-      "status": "planned",
-      "evidence": "Director praised actual Persian T01 voice; independently untranscribed. English production voice still needs pilot."
+      "description": "Rosa English — Despina custom: smooth mid-pitch warm calm adult female conversational English, medium-slow pace, exact sample “Hi, I’m Rosa. Whatever you need, leave it to me.” Attached to native character with v4 Portrait and approved v7 Body; pending director listening approval.",
+      "status": "generated",
+      "evidence": "Selected base Despina, entered English sample and performance, typed unique voice name, Save new voice; observed selected named custom voice, previous Persian custom voice still present. Add to character; attachment visible, Character picker showed custom English voice and two variants, added to Ingredients. T03 original rendered, verified video/audio metadata and approximate audio timing; director listening review pending."
     },
     {
       "id": "@NarratorVoice",
@@ -141,9 +141,9 @@
       "id": "@RosaBlush",
       "role": "expression reference",
       "description": "v9 praise-only expression candidate edited from v8 at director request: distinctly stronger rose-pink cheek glows with soft edges, same small smile, dark plum eyes, softened brows, white lobed form, halo and background. 1024×1024 JPEG. v8 history retained. Only after explicit praise; director review pending.",
-      "status": "generated",
+      "status": "approved",
       "version": "v9-vivid-praise-blush",
-      "evidence": "Director requested stronger cheek pink, not changes to identity or expression shape. Native Edit from v8 with Nano Banana 3, 1K original square, displayed 0 credits; original downloaded and inspected at 1024×1024. v9 visibly increases localized rose-pink glow with soft edges; face, smile, lobes, camera and halo visually consistent (not pixel-identical). Approximate measured red-minus-green average in 61×61 pixel cheek-center patches at (380,535) and (642,533) in the two original 1024² images rose from 30.6/32.0 to 86.6/88.0 RGB code units, confirming direction not a calibrated measure of perceptual strength. v8 retained in history; separate blush asset renamed v9, neutral v4/v7 untouched. No animation trigger tested; director approval pending."
+      "evidence": "Director requested stronger cheek pink, not changes to identity or expression shape. Native Edit from v8 with Nano Banana 3, 1K original square, displayed 0 credits; original downloaded and inspected at 1024×1024. v9 visibly increases localized rose-pink glow with soft edges; face, smile, lobes, camera and halo visually consistent (not pixel-identical). Approximate measured red-minus-green average in 61×61 pixel cheek-center patches at (380,535) and (642,533) in the two original 1024² images rose from 30.6/32.0 to 86.6/88.0 RGB code units, confirming direction not a calibrated measure of perceptual strength. v8 retained in history; separate blush asset renamed v9, neutral v4/v7 untouched. No animation trigger tested; director approval pending. Director chose v9, explicitly approved 2026-12-25; use only for C06 after praise, not a persistent character image."
     },
     {
       "id": "@RosaTurn",
@@ -472,6 +472,20 @@
       "audio": "Original AAC stereo signal measured; delivered silent track-only version.",
       "evidence": "12 sample frames plus near-end frame, decoded original. Approved front-only ingredient, no candidate v6 or provisional voice. Not a production clip.",
       "director_visual_review": "Approved as exploration/softer rear direction; measured full-turn and silent-source test remains partial."
+    },
+    {
+      "id": "T03-english-voice",
+      "status": "partial",
+      "model": "Omni 1.2 Flash",
+      "resolution": "360p",
+      "seconds": 6,
+      "aspect_ratio": "9:16",
+      "mode": "Ingredients",
+      "credits_displayed": 6,
+      "credit_balance_change_observed": null,
+      "visual": "Stable recognizable neutral front, visible mouth movement and return to neutral, no cuts/extra subjects.",
+      "audio": "Stereo AAC, non-silence measured ~1.10–5.38s with pauses. Exact utterance and subjective voice not independently verified.",
+      "evidence": "Original MP4 decoded: 360×640 H264 at 24fps for 6.000s, AAC stereo 48kHz 6.037s. Twelve sampled half-second frames: front-facing recognizable white six-lobed form, stable simple eyes and unblushed cheeks, small mouth opens/closes during approximate speech interval and returns neutral at end; no cuts or extra visible subject. Signal above -35dB at approximately 1.10–1.47, 2.03–2.68, 3.36–4.23, 4.59–5.38s; mean -16.6dB, peak -0.1dB. Exact spoken words, voice identity, pronunciation, timbre and background-audio content not independently listened/transcribed. Director listening review pending. Original delivered without re-encoding. Quote 6 credits, actual debited amount not independently verified."
     }
   ]
 }

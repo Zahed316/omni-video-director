@@ -267,10 +267,10 @@
       "test": {
         "procedure": "Select Despina; type Persian sample (46 of 120 characters) and performance; Play preview; save custom voice then Add to character; inspect assigned item.",
         "expected": "Text accepted and a custom voice visibly attached.",
-        "actual": "Custom entry saved as Despina custom; visible performance and voice assignment. Play preview returned to enabled; audio not independently listened.",
+        "actual": "Custom entry saved as Despina custom; visible performance and voice assignment. Play preview returned to enabled; audio not independently listened. Follow-up: named custom voice Rosa English — Despina created via Save new voice with separate English sample/performance and then Add to character, previous Persian voice retained; label persisted in picker.",
         "result": "pass"
       },
-      "limitations": "Entered custom label reverted to Despina custom; preview sound quality and Persian pronunciation not independently verified. Do not call it final voice."
+      "limitations": "Entered custom label reverted to Despina custom; preview sound quality and Persian pronunciation not independently verified. Do not call it final voice. English sample assignment is verified, audible voice quality requires listening to actual rendered clip."
     },
     {
       "id": "flow-lowres-prototype",
@@ -367,6 +367,38 @@
         "result": "pass"
       },
       "limitations": "Save action can create a copy even if toast is delayed; do not retry before checking gallery, title inherited from parent. Static expression not timing or animation proof. Director approval still required."
+    },
+    {
+      "id": "flow-character-body-replacement",
+      "kind": "provider-capability",
+      "owner": "flow-production",
+      "status": "verified",
+      "eligible_scope": "Replace only a native Character Body slot using an approved existing project image without rerendering identity or deleting the library source; verify old asset remains, portrait untouched and new Body visible.",
+      "source": "examples/a-day-with-rosa/production-report.md",
+      "checked_on": "2026-12-25",
+      "test": {
+        "procedure": "Open native Character, select Body, hover Delete image; confirm dialog says removes image from character; choose Add from project, select approved v7, Add media; inspect new Body, Portrait thumbnail and old v6 in picker.",
+        "expected": "Body association changes to approved v7, portrait and original source remain separately available.",
+        "actual": "Delete image dialog explicitly removed image from character only; add from project v7, toast Image added to character and visual verification. Both approved views visible; v6 still in picker. Save new voice then Add to character; named English and prior Persian custom entries visible, Character picker shows English voice and two images.",
+        "result": "pass"
+      },
+      "limitations": "Verified one replacement; do not delete the whole Character or library source. Character association not proof of generation consistency, use a small pilot."
+    },
+    {
+      "id": "flow-english-voice-pilot",
+      "kind": "workflow",
+      "owner": "flow-production",
+      "status": "tested",
+      "eligible_scope": null,
+      "source": "examples/a-day-with-rosa/production-report.md",
+      "checked_on": "2026-12-25",
+      "test": {
+        "procedure": "Bind approved neutral v4/v7 to native Character, attach separately customized English Despina voice; Omni Ingredients 360p vertical 6s x1, fixed frontal pose, one exact line and no music. Download original; inspect frames and audio stream/non-silence.",
+        "expected": "Stable character, neutral cheeks, mouth movement during speech; English line and appropriate voice; no other audible content.",
+        "actual": "Original MP4 decoded: 360×640 H264 at 24fps for 6.000s, AAC stereo 48kHz 6.037s. Twelve sampled half-second frames: front-facing recognizable white six-lobed form, stable simple eyes and unblushed cheeks, small mouth opens/closes during approximate speech interval and returns neutral at end; no cuts or extra visible subject. Signal above -35dB at approximately 1.10–1.47, 2.03–2.68, 3.36–4.23, 4.59–5.38s; mean -16.6dB, peak -0.1dB. Exact spoken words, voice identity, pronunciation, timbre and background-audio content not independently listened/transcribed. Director listening review pending. Original delivered without re-encoding. Quote 6 credits, actual debited amount not independently verified.",
+        "result": "partial"
+      },
+      "limitations": "Only visual and signal timing verified; exact utterance, sound identity, music absence and performance need listening. Do not equate active track or attached voice selection with semantic speech quality."
     }
   ]
 }

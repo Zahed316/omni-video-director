@@ -23,3 +23,5 @@ Director approved the T02 preview after viewing on 2026-12-25: retain its smooth
 Director accepted v7 alternate reference. The v8 blush still is a separate candidate for C06 only; no new final expression approval yet.
 
 Director requested stronger pink cheeks within the existing v8 expression; v9 candidate generated without changing approved neutral masters. Await approval.
+
+Director approved the vivid v9 expression; only apply after praise. English voice pilot requested.
