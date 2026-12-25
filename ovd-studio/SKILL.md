@@ -26,3 +26,6 @@ Flow is the current supported workflow; future providers may be connected via do
 
 ## Beginner navigation
 Default to a guided companion: (1) start an idea, (2) continue current project, (3) refine one component, or (4) review/finish. Ask a single high-impact question, explain the term and why it matters, offer a practical recommendation, and indicate the current step and next action. If exploring nested branches, show a breadcrumb like `Character > Face > Eyes`, not the complete inventory. Do not require the user to learn tool names, remember file names, or complete every branch. Always allow back, review, skip, delegate and finish; preserve chosen decisions in state. Advanced users can jump directly to a module or leaf. Use professional workflow case studies in `docs/professional-workflows.md` only as needed; do not make a complex workflow mandatory for a small project.
+
+## Package learning
+When a reusable finding or tool emerges, follow [evidence gate](../docs/knowledge-gate.md) and register the source and scoped test evidence before incorporating it into the default path. Prefer small authorized tests and preserve failed/partial findings without treating them as recommendations.

@@ -66,3 +66,6 @@ Run the read-only local validator: `python scripts/next_stage.py examples/a-day-
 Use [Character Lab](ovd-character-lab/SKILL.md) to review or refine a single character trait; [Design Lab](ovd-design-lab/SKILL.md) to explore any selected craft branch (without mandatory questions); [Story Lab](ovd-story-lab/SKILL.md) for scenario, storytelling, hook and dialogue; [Production Log](ovd-production-log/SKILL.md) for versioned project decisions, evidence and reports. All independently callable, or coordinate through the router. Every module owns its own data and references. See [Rosa example progress](examples/a-day-with-rosa/production-report.md) and [event log](examples/a-day-with-rosa/production-log.jsonl).
 
 Professional workflow: [real case studies and actionable upgrades](docs/professional-workflows.md) · [pilot review scorecard](templates/pilot-review.md). Beginner users can follow one guided step at a time; experts can open a specific branch directly.
+
+## Verified learning and tool registry
+[Evidence gate](docs/knowledge-gate.md) · [Knowledge registry](docs/knowledge-registry.json). New discoveries enter as candidates; only passing, scoped tests permit promotion. Run `python scripts/check_knowledge.py`.

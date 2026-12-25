@@ -1,0 +1,229 @@
+{
+  "schema_version": 1,
+  "entries": [
+    {
+      "id": "flow-omni-profile",
+      "kind": "provider-capability",
+      "owner": "flow-production",
+      "status": "verified",
+      "eligible_scope": "Select/recheck the observed 10s, 720p, vertical Ingredients settings; not a media-quality or spend approval.",
+      "source": "https://support.google.com/flow/answer/16352836",
+      "checked_on": "2026-12-25",
+      "test": {
+        "procedure": "Open the project composer, select Omni 1.2 Flash, Ingredients, 9:16, 720p, x1, and set length 10 seconds.",
+        "expected": "Controls accept settings and quote displayed.",
+        "actual": "Controls accepted; 30 credits displayed; picker allowed up to 15 seconds and showed voice category.",
+        "result": "pass"
+      },
+      "limitations": "Actual generation, Persian voices, simultaneous references and account pricing changes untested. Recheck before each use."
+    },
+    {
+      "id": "ovd-shot-inspector-v1",
+      "kind": "tool",
+      "owner": "ovd-production-log",
+      "status": "verified",
+      "eligible_scope": "Supplementary text-only shot review and sample prompt/JSON preview; manual arithmetic only.",
+      "source": "examples/a-day-with-rosa/flow-feature-map.md",
+      "checked_on": "2026-12-25",
+      "test": {
+        "procedure": "Open tool; inspect blank form; load fictional sample; open JSON; exit and reopen.",
+        "expected": "11 criteria, missing essentials for blank; 9 confirmed + 2 optional and 24 × 2 = 48 for sample; exact Persian lines in prompt and JSON; form persists.",
+        "actual": "All those visible UI checks passed, including half-spaces and reopening.",
+        "result": "pass"
+      },
+      "limitations": "No full source/network audit, no clipboard or file-download test, no semantic QA or media generation. The app is private; never publish without permission."
+    },
+    {
+      "id": "flow-reference-upload",
+      "kind": "workflow",
+      "owner": "flow-production",
+      "status": "verified",
+      "eligible_scope": "Attach a rights-cleared private source reference via standard UI; obtain explicit attestation when requested.",
+      "source": "https://support.google.com/flow/answer/16729550",
+      "checked_on": "2026-12-25",
+      "test": {
+        "procedure": "Prepare a minimal source-only crop, obtain explicit rights-use authorization at the visible dialog, upload and select that file, add to prompt.",
+        "expected": "Uploaded reference appears in project and composer as an Ingredient.",
+        "actual": "Upload completed and cropped reference appeared in project and composer. Full screenshot not uploaded.",
+        "result": "pass"
+      },
+      "limitations": "Rights confirmation is specific to the source; not blanket consent. No claim about fidelity or final asset approval."
+    },
+    {
+      "id": "flow-character",
+      "kind": "provider-capability",
+      "owner": "flow-production",
+      "status": "observed",
+      "eligible_scope": null,
+      "source": "https://support.google.com/flow/answer/16935308",
+      "checked_on": "2026-12-25",
+      "test": null,
+      "limitations": "New Character form and upload/generation controls observed. Creation, attachment, voice behavior and neutral reference pairing not tested."
+    },
+    {
+      "id": "flow-character-x-ray",
+      "kind": "tool",
+      "owner": "flow-production",
+      "status": "observed",
+      "eligible_scope": null,
+      "source": "examples/a-day-with-rosa/flow-feature-map.md",
+      "checked_on": "2026-12-25",
+      "test": null,
+      "limitations": "Template opened and added privately; not run; older model banner and potential credit warning observed."
+    },
+    {
+      "id": "flow-shot-explorer",
+      "kind": "tool",
+      "owner": "flow-production",
+      "status": "observed",
+      "eligible_scope": null,
+      "source": "examples/a-day-with-rosa/flow-feature-map.md",
+      "checked_on": "2026-12-25",
+      "test": null,
+      "limitations": "Listed in UI. Not executed or evaluated; test only when useful."
+    },
+    {
+      "id": "flow-scene-explorer",
+      "kind": "tool",
+      "owner": "flow-production",
+      "status": "observed",
+      "eligible_scope": null,
+      "source": "examples/a-day-with-rosa/flow-feature-map.md",
+      "checked_on": "2026-12-25",
+      "test": null,
+      "limitations": "Listed in UI. Not executed or evaluated; test only when useful."
+    },
+    {
+      "id": "flow-storyboard-studio",
+      "kind": "tool",
+      "owner": "flow-production",
+      "status": "observed",
+      "eligible_scope": null,
+      "source": "examples/a-day-with-rosa/flow-feature-map.md",
+      "checked_on": "2026-12-25",
+      "test": null,
+      "limitations": "Listed in UI. Not executed or evaluated; test only when useful."
+    },
+    {
+      "id": "flow-story-sketch",
+      "kind": "tool",
+      "owner": "flow-production",
+      "status": "observed",
+      "eligible_scope": null,
+      "source": "examples/a-day-with-rosa/flow-feature-map.md",
+      "checked_on": "2026-12-25",
+      "test": null,
+      "limitations": "Listed in UI. Not executed or evaluated; test only when useful."
+    },
+    {
+      "id": "flow-grid-architect",
+      "kind": "tool",
+      "owner": "flow-production",
+      "status": "observed",
+      "eligible_scope": null,
+      "source": "examples/a-day-with-rosa/flow-feature-map.md",
+      "checked_on": "2026-12-25",
+      "test": null,
+      "limitations": "Listed in UI. Not executed or evaluated; test only when useful."
+    },
+    {
+      "id": "flow-prompt-tree",
+      "kind": "tool",
+      "owner": "flow-production",
+      "status": "observed",
+      "eligible_scope": null,
+      "source": "examples/a-day-with-rosa/flow-feature-map.md",
+      "checked_on": "2026-12-25",
+      "test": null,
+      "limitations": "Listed in UI. Not executed or evaluated; test only when useful."
+    },
+    {
+      "id": "flow-style-writer",
+      "kind": "tool",
+      "owner": "flow-production",
+      "status": "observed",
+      "eligible_scope": null,
+      "source": "examples/a-day-with-rosa/flow-feature-map.md",
+      "checked_on": "2026-12-25",
+      "test": null,
+      "limitations": "Listed in UI. Not executed or evaluated; test only when useful."
+    },
+    {
+      "id": "flow-3d-model-visualizer",
+      "kind": "tool",
+      "owner": "flow-production",
+      "status": "observed",
+      "eligible_scope": null,
+      "source": "examples/a-day-with-rosa/flow-feature-map.md",
+      "checked_on": "2026-12-25",
+      "test": null,
+      "limitations": "Listed in UI. Not executed or evaluated; test only when useful."
+    },
+    {
+      "id": "flow-image-extract",
+      "kind": "tool",
+      "owner": "flow-production",
+      "status": "observed",
+      "eligible_scope": null,
+      "source": "examples/a-day-with-rosa/flow-feature-map.md",
+      "checked_on": "2026-12-25",
+      "test": null,
+      "limitations": "Listed in UI. Not executed or evaluated; test only when useful."
+    },
+    {
+      "id": "flow-mask-magic",
+      "kind": "tool",
+      "owner": "flow-production",
+      "status": "observed",
+      "eligible_scope": null,
+      "source": "examples/a-day-with-rosa/flow-feature-map.md",
+      "checked_on": "2026-12-25",
+      "test": null,
+      "limitations": "Listed in UI. Not executed or evaluated; test only when useful."
+    },
+    {
+      "id": "flow-image-editor",
+      "kind": "tool",
+      "owner": "flow-production",
+      "status": "observed",
+      "eligible_scope": null,
+      "source": "examples/a-day-with-rosa/flow-feature-map.md",
+      "checked_on": "2026-12-25",
+      "test": null,
+      "limitations": "Listed in UI. Not executed or evaluated; test only when useful."
+    },
+    {
+      "id": "flow-stringout-creator",
+      "kind": "tool",
+      "owner": "flow-production",
+      "status": "observed",
+      "eligible_scope": null,
+      "source": "examples/a-day-with-rosa/flow-feature-map.md",
+      "checked_on": "2026-12-25",
+      "test": null,
+      "limitations": "Listed in UI. Not executed or evaluated; test only when useful."
+    },
+    {
+      "id": "flow-type-overlays",
+      "kind": "tool",
+      "owner": "flow-production",
+      "status": "observed",
+      "eligible_scope": null,
+      "source": "examples/a-day-with-rosa/flow-feature-map.md",
+      "checked_on": "2026-12-25",
+      "test": null,
+      "limitations": "Listed in UI. Not executed or evaluated; test only when useful."
+    },
+    {
+      "id": "two-neutral-views",
+      "kind": "hypothesis",
+      "owner": "ovd-character-lab",
+      "status": "discovered",
+      "eligible_scope": null,
+      "source": "https://support.google.com/flow/answer/16935308",
+      "checked_on": "2026-12-25",
+      "test": null,
+      "limitations": "Proposed neutral front + 3/4 visual references and separate conditional blush. Actual multi-angle and facial-state consistency untested."
+    }
+  ]
+}
