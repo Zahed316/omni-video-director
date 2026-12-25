@@ -13,7 +13,7 @@ The exact director-approved Persian lines below are both production dialogue and
 - Title: تحلیل بازار
 - Protagonist: کل بازار اختیار معامله رو بررسی کن.
   - Historical English translation (not spoken): Check the whole options market.
-- رُزا: چشم، داده‌ها و ریسک‌ها رو بررسی می‌کنم.
+- رُزا: چَشم، داده‌ها و ریسک‌ها رو بررسی می‌کنم.
   - Historical English translation (not spoken): Sure. I'll review the data and risks.
 
 ## C03 | اتصال به گیت‌هاب و گوگل درایو
@@ -44,3 +44,7 @@ The exact director-approved Persian lines below are both production dialogue and
 - رُزا: من همین‌جام، کنار تو.
   - Historical English translation (not spoken): I'm right here, beside you.
 
+
+
+### R02 director correction (2026-12-25)
+C02 Rosa: pronounce چَشم (chashm /tʃæʃm/, not cheshm). C03 male: Drive /draɪv/, with Persian possessive -am. Keep same dialogue and approved character voices. Director requests more lively continuity and a subtle original instrumental score added in post, not inside individual Flow dialogue shots. R01 picture generally accepted; no new final acceptance until R02 listening review.

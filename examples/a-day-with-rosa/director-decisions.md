@@ -83,3 +83,7 @@ Director requested authentic Chabahar Balochi attire before pilot, then selected
 Director rejected v2 costume and requested actual photos attached. v5 garment-led generation accepted explicitly, native character portrait replaced, unchanged T07 verified. User requested clearing extra unapproved images; moved nine definite rejected/superseded drafts to trash only, retaining sources/approved assets. Pilot C01 offered and awaits new authorization.
 
 Director approved the C01 P01 voices and dialogue; requested only smaller Rosa and removal of the ring above her head. Keep 8 cm physical width (roughly short side of the phone at equal depth), faint contour illumination only, and original approved audio/timing. One targeted native edit, not an authorization for later clips.
+
+
+### R02 director correction (2026-12-25)
+C02 Rosa: pronounce چَشم (chashm /tʃæʃm/, not cheshm). C03 male: Drive /draɪv/, with Persian possessive -am. Keep same dialogue and approved character voices. Director requests more lively continuity and a subtle original instrumental score added in post, not inside individual Flow dialogue shots. R01 picture generally accepted; no new final acceptance until R02 listening review.

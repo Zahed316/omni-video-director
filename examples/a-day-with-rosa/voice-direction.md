@@ -45,3 +45,7 @@ Director requested slightly deeper, more natural voice after T06. Chose Algieba 
 Director explicitly selected T07 as production voice after delivery. Use Protagonist Persian — Natural Mid-Low (Algieba); retain T05 and T06 only as history. Both references now approved; final two-speaker voice assignment, timing, exact words and optional dub sync still need pilot listening.
 
 Wardrobe updated to director-approved v5 ivory Balochi reference. Native Protagonist portrait replaced while current saved voice Protagonist Persian — Natural Mid-Low (T07) remained attached and verified after reopen. Historical auditions showing charcoal clothing are voice-only evidence, not current visual reference.
+
+
+### R02 director correction (2026-12-25)
+C02 Rosa: pronounce چَشم (chashm /tʃæʃm/, not cheshm). C03 male: Drive /draɪv/, with Persian possessive -am. Keep same dialogue and approved character voices. Director requests more lively continuity and a subtle original instrumental score added in post, not inside individual Flow dialogue shots. R01 picture generally accepted; no new final acceptance until R02 listening review.

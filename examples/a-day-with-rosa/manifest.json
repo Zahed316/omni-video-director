@@ -2,7 +2,7 @@
   "schema_version": 1,
   "title": "A Day with Rosa",
   "status": "planning",
-  "revision": 52,
+  "revision": 53,
   "profile": {
     "surface": "Google Flow",
     "model": "Omni 1.2 Flash",
@@ -28,7 +28,7 @@
   },
   "constraints": {
     "language": "fa",
-    "music": false,
+    "music": true,
     "subtitles": true,
     "privacy": "Fictional non-identifiable protagonist; director accepted limited rear-three-quarter side profile in v2 boards, no frontal view or look at camera, no actual likeness or account data, no actual financial claims.",
     "feature_titles": true,
@@ -37,7 +37,12 @@
     "blush_policy": "Neutral white cheeks in C01–C05 and C06 opening; distinct pink glow on both cheeks only after protagonist's compliment in C06.",
     "dub_language": "fa",
     "dub_owner": "director (optional same-language replacement)",
-    "lip_sync_policy": "Persian speech during video generation; verify audible exact words, mouth shapes/timing and speaker attribution. Same text does not guarantee lip-sync; align final optional Persian dub and verify."
+    "lip_sync_policy": "Persian speech during video generation; verify audible exact words, mouth shapes/timing and speaker attribution. Same text does not guarantee lip-sync; align final optional Persian dub and verify.",
+    "music_policy": "Director requested a subtle original instrumental background score in post only. Do not generate music inside Flow dialogue clips. Keep dialogue intelligible and lower music during speech; retain separate score and original sources.",
+    "pronunciation_notes": {
+      "Rosa": "چَشم, chashm /tʃæʃm/, not cheshm /tʃeʃm/",
+      "Protagonist": "Google Drive: Drive /draɪv/ + Persian possessive -am in گوگل درایوم."
+    }
   },
   "stages": {
     "brief": {
@@ -66,7 +71,7 @@
     "pilot": {
       "status": "in_progress",
       "evidence": null,
-      "note": "P01 audio and dialogue director-approved; P02 no detached ring, size unresolved, original AAC preserved; P03 rejected internally due to unchanged size and premature blush. Director explicitly approved batch preview of all six clips without individual review; pilot visual acceptance deferred to combined review."
+      "note": "P01 audio and dialogue director-approved; P02 no detached ring, size unresolved, original AAC preserved; P03 rejected internally due to unchanged size and premature blush. Director explicitly approved batch preview of all six clips without individual review; pilot visual acceptance deferred to combined review. R01 director stated other items good and requested two specific pronunciation corrections, smoother and livelier dialogue continuity and background music."
     },
     "clips": {
       "status": "in_progress",
@@ -74,11 +79,11 @@
     },
     "assembly": {
       "status": "in_progress",
-      "evidence": "Six exact 10-second video and audio segments trimmed and concatenated at 360×640 24fps, H264/AAC stereo 48 kHz, all 60.000s, 4,684,262 bytes; Persian ASS RTL titles/dialogue overlaid at approximate timing, quiet end fade. Full video decoded and sampled. No added music. Exact spoken words, voice and lip-sync require director review."
+      "evidence": "R02 local edit retained six original visual sources, patched only C02 female and C03 male audio from aligned Flow edits. Trimmed to 58.083333s (1394 frames at 24fps), two short scene-change dissolves and natural hard cuts, level balancing, Persian caption retiming, original sample-free instrumental score ducked under dialogue, final video H264 360×640 and AAC stereo 48 kHz, full decode. Mix measured mean -19.8 dBFS and peak -1.0 dBFS. Pending director listening and visual approval."
     },
     "delivery": {
       "status": "in_progress",
-      "evidence": "Complete private 60-second draft delivered to director; awaiting one consolidated revision list. No public media upload or final acceptance."
+      "evidence": "R02 private 58-second combined preview sent; await director pronunciation, music and pacing review. No escalation or publication."
     }
   },
   "assets": [
@@ -249,7 +254,7 @@
         },
         {
           "speaker": "Rosa",
-          "text": "چشم، داده‌ها و ریسک‌ها رو بررسی می‌کنم.",
+          "text": "چَشم، داده‌ها و ریسک‌ها رو بررسی می‌کنم.",
           "translation_en": "Sure. I'll review the data and risks."
         }
       ],
@@ -271,7 +276,7 @@
           "description": "reaction and readable ending state"
         }
       ],
-      "evidence": "Native original 360×640 H264 24fps 10.000s; AAC stereo 48 kHz 10.026667s. Twenty sampled half-second frames. Home anchors, open gray laptop, abstract chart, ivory Balochi wardrobe, gesture and neutral Rosa visible, no detached ring. Rosa too large and partly clipped at right edge near close view. Broad speaker animation approximately as prompted; ongoing background signal prevents exact dialogue timing inference. Exact Persian content, voice assignments, background audio, mouth synchronization not independently transcribed/listened. Quote 10 credits; actual debit unverified. Not director-accepted."
+      "evidence": "Native original 360×640 H264 24fps 10.000s; AAC stereo 48 kHz 10.026667s. Twenty sampled half-second frames. Home anchors, open gray laptop, abstract chart, ivory Balochi wardrobe, gesture and neutral Rosa visible, no detached ring. Rosa too large and partly clipped at right edge near close view. Broad speaker animation approximately as prompted; ongoing background signal prevents exact dialogue timing inference. Exact Persian content, voice assignments, background audio, mouth synchronization not independently transcribed/listened. Quote 10 credits; actual debit unverified. Not director-accepted. Director flagged pronunciation چَشم vs چِشم. Native audio-only prompt edit generated a 10s candidate; actual waveform lag approximately 0.04267 seconds; original visuals kept and only female reply interval 5.06–8.85s patched from aligned edited audio. Correction audibly unverified, pending director listening."
     },
     {
       "id": "C03",
@@ -319,7 +324,7 @@
           "description": "reaction and readable ending state"
         }
       ],
-      "evidence": "Native original 360×640 H264 24fps 10.000s; AAC stereo 48 kHz 10.026667s. Twenty sampled half-second frames. Cafe palm-window, same gray laptop/phone/mug, abstract connections diagram, same wardrobe and neutral Rosa. No detached ring. Rosa smaller than prior close shots but larger than 8 cm target. Hand approaches touchpad by end. Signal near 2.42–4.63s and 5.20–7.13s. Exact Persian content, voice assignments, background audio, mouth synchronization not independently transcribed/listened. Quote 10 credits; actual debit unverified. Not director-accepted."
+      "evidence": "Native original 360×640 H264 24fps 10.000s; AAC stereo 48 kHz 10.026667s. Twenty sampled half-second frames. Cafe palm-window, same gray laptop/phone/mug, abstract connections diagram, same wardrobe and neutral Rosa. No detached ring. Rosa smaller than prior close shots but larger than 8 cm target. Hand approaches touchpad by end. Signal near 2.42–4.63s and 5.20–7.13s. Exact Persian content, voice assignments, background audio, mouth synchronization not independently transcribed/listened. Quote 10 credits; actual debit unverified. Not director-accepted. Director flagged pronunciation of Drive in male question. Native audio-only prompt edit generated a 10s candidate; actual waveform lag approximately 0.04267 seconds; original visuals kept and only male question 2.21–4.92s patched from aligned edited audio; approved female reply preserved. Correction audibly unverified, pending director listening."
     },
     {
       "id": "C04",

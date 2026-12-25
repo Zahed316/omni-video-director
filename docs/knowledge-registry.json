@@ -543,6 +543,38 @@
         "result": "partial"
       },
       "limitations": "Two Character bindings can be attached in UI, but correct spoken voice assignments and Persian accuracy not yet proven. Correct literal halo ambiguity and physical scale before final. Quote 10 not actual independent debit."
+    },
+    {
+      "id": "flow-native-phonetic-edit-local-audio-patch",
+      "kind": "workflow",
+      "owner": "ovd-voice-lab",
+      "status": "tested",
+      "eligible_scope": null,
+      "source": "examples/a-day-with-rosa/batch-review-R02.md",
+      "checked_on": "2026-12-25",
+      "test": {
+        "procedure": "Native Omni audio-only edit per wrong pronunciation with exact target, phonetic contrast, original voice/timing instructions. Download 360p candidate, measure sample correlation lag versus original, patch only affected utterance with tapered boundaries; keep original video and other approved utterance.",
+        "expected": "Correct targeted phonetic utterance without changing visuals/other voice; alignment and full export decode.",
+        "actual": "Two native edits, audio lag 0.04267s each, similar samples, local patch and full decode succeeded. Actual corrected phonemes still await director listening.",
+        "result": "partial"
+      },
+      "limitations": "Do not infer correct pronunciation from waveform similarity or syntactically valid prompt. Verify phoneme, voice identity and lip-sync with listening. Numeric native edit quote not exposed."
+    },
+    {
+      "id": "local-dialogue-score-ducked-preview-assembly",
+      "kind": "workflow",
+      "owner": "flow-orchestrator",
+      "status": "tested",
+      "eligible_scope": null,
+      "source": "examples/a-day-with-rosa/batch-review-R02.md",
+      "checked_on": "2026-12-25",
+      "test": {
+        "procedure": "Frame-boundary trims, two short location dissolves, audio-edge fades, modest level balancing, source-preserving utterance patches, original sample-free score under dialogue with smooth adaptive gain, retimed RTL subtitles; validate decode, dimensions, duration, level and sampled visuals.",
+        "expected": "Shorter coherent preview with preserved image identity, quieter background score, readable subtitles, no clipping.",
+        "actual": "58.083s 360×640/24fps H264/AAC; decoded, all source scenes present; music RMS -31.4 vs dialogue -18.7 dBFS before headroom, final peak -1.0 dBFS, caption samples valid. Subjective listening/continuity awaits director.",
+        "result": "partial"
+      },
+      "limitations": "Technical measurements do not prove subjective mix, spoken accuracy or good editorial rhythm. Preserve original sources and music stem; use only original or authorized music."
     }
   ]
 }

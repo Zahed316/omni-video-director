@@ -21,7 +21,7 @@ Photorealistic cinematic vertical 9:16, one coherent 10-second scene. A fictiona
 Setting: the same approved home desk, same left window and accent in late-morning sunlight; same laptop now open with abstract, non-legible market graphs and rows.
 0–2 seconds: Late morning in home, phone placed on wooden desk off-screen, laptop open, neutral Rosa floating screen-right. The protagonist briefly points to key shapes on a simulated options dashboard. Rosa hovers beside the laptop and looks at the screen, with a thoughtful brow and neutral cheeks.
 2–8 seconds: Shift focus from the abstract dashboard to Rosa as she answers; preserve screen direction. Let the first speaker finish before the second speaks. In conversational Iranian Persian, the protagonist asks/says: کل بازار اختیار معامله رو بررسی کن.
-Rosa replies: چشم، داده‌ها و ریسک‌ها رو بررسی می‌کنم.
+Rosa replies: چَشم، داده‌ها و ریسک‌ها رو بررسی می‌کنم.
 8–10 seconds: The pointing hand lowers; Rosa shows a reassuring neutral smile.
 Audio: soft keyboard sounds and quiet room tone; preserve clear speech at natural pace with a brief pause. Her cheeks stay pearl-white for the entire clip. No invented additional actions, speech, titles, or on-screen legible data.
 ```
@@ -74,3 +74,7 @@ Immediately after the protagonist's explicit compliment finishes, Rosa's cheeks 
 8–10 seconds: Hold that praise-specific glow. Her eyes and brows soften and mouth smiles naturally; keep rim-light intensity and identity unchanged. Hold the reaction as both continue walking; fade out in post, not as a second generated scene.
 Audio: gentle footsteps, soft shore waves and light coastal breeze; preserve clear speech at natural pace with a brief pause. Her blush develops only after the compliment finishes, remains distinct and stays within the approved expression. No invented additional actions, speech, titles, or on-screen legible data.
 ```
+
+
+### R02 director correction (2026-12-25)
+C02 Rosa: pronounce چَشم (chashm /tʃæʃm/, not cheshm). C03 male: Drive /draɪv/, with Persian possessive -am. Keep same dialogue and approved character voices. Director requests more lively continuity and a subtle original instrumental score added in post, not inside individual Flow dialogue shots. R01 picture generally accepted; no new final acceptance until R02 listening review.
