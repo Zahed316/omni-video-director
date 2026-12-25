@@ -11,8 +11,10 @@
 - [ ] Authorize one intended asset generation or edit with visible settings; avoid extra output count. Nano Banana 3 makes still references, Omni makes video.
 - [ ] Review actual generated images; preserve version and actual asset ID, distinguish neutral and expression variants. Obtain meaningful user approval for design.
 - [ ] Prepare each storyboard as authored visual states; use smallest useful panel count, separate image-generation prompt and operator notes. Crop/prepare single approved frame(s) only when appropriate.
+- [ ] For scenes where timing/movement is uncertain, make a simple timed still-board/animatic or approved motion reference before video; skip unnecessary previs for straightforward scenes.
 - [ ] Validate attachment support for actual chosen mode. Current Flow voice reference feature is Ingredients-only; no silent mode changes.
 - [ ] Check the six-clip workload and display cost estimate. Ask for explicit pilot generation if not already given. Prefer a representative risky scene first; no batch until pilot viewed/listened to and accepted.
+- [ ] Complete `templates/pilot-review.md` on actual pilot media; require review evidence, not a mere score.
 - [ ] Inspect each accepted result for story, expressions, identity continuity, timing, private data, undesired additions and intelligible Persian dialogue. If rejected, correct the specific issue; do not regenerate endlessly.
 
 ## C. Edit, deliver, version

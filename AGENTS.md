@@ -30,3 +30,5 @@ python scripts/next_stage.py examples/a-day-with-rosa/manifest.json
 python -m unittest discover -s tests -v
 ```
 A passing test checks mechanical consistency, not cinematic quality or speech fidelity. Before each authorized render, inspect active service model, mode, reference support, length, resolution, and displayed cost/quota; preserve all constraints and stop on incompatibility. Never run paid generation just for planning or silently substitute a model. Review actual visuals/audio and the user-approved budget; no unrequested publishing. Maintain asset and clip evidence, exact dialogue, version lineage, actual costs where known, and next stage.
+
+For a beginner, present the current step, one suggested next action and an accessible short explanation. Do not expose the entire craft catalog unless asked. When deciding how much previsualization and pilot verification a project needs, consult `docs/professional-workflows.md` and `templates/pilot-review.md`.
