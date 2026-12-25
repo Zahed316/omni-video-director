@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "title": "A Day with Rosa",
-  "status": "planning",
-  "revision": 55,
+  "status": "complete",
+  "revision": 56,
   "profile": {
     "surface": "Google Flow",
     "model": "Omni 1.2 Flash",
@@ -24,6 +24,16 @@
       "output_count": 1,
       "displayed_credit_quote": 10,
       "evidence": "Live final composer selected Omni 1.2 Flash Ingredients 9:16, 360p, 10 Sec, x1, displayed 10 credits before submission. Four ingredients verified. Actual debit unverified."
+    },
+    "final_delivery": {
+      "resolution": "720p (upscaled from approved 360p sources)",
+      "seconds": 58.083333,
+      "fps": 24,
+      "video_codec": "H264",
+      "audio_codec": "AAC unchanged packet stream",
+      "audio_stream_sha256": "445a44ae8214358a8ead560abc07063e80a87d6313ac90dfb8ab264c6017adad",
+      "final_bytes": 13756472,
+      "additional_generation_credits": 0
     }
   },
   "constraints": {
@@ -70,23 +80,20 @@
       "note": "Audit validates settings and reference bindings, not actual output or exact spoken words."
     },
     "pilot": {
-      "status": "in_progress",
-      "evidence": null,
-      "note": "P01 audio and dialogue director-approved; P02 no detached ring, size unresolved, original AAC preserved; P03 rejected internally due to unchanged size and premature blush. Director explicitly approved batch preview of all six clips without individual review; pilot visual acceptance deferred to combined review. R01 director stated other items good and requested two specific pronunciation corrections, smoother and livelier dialogue continuity and background music."
+      "status": "approved",
+      "evidence": "Director accepted R03 combined preview on 2026-12-26 Tehran, after two dialogue substitutions. P02 accepted as opening within complete preview."
     },
     "clips": {
-      "status": "in_progress",
-      "evidence": "C01 P02 chosen for combined draft (not final accepted); C02–C06 generated with four verified native character/location/prop references each, Omni 1.2 Flash 360p/10s vertical x1, quote 10 credits each. Five original clips decoded and reviewed via 20 sampled frames each. All six awaiting combined director review."
+      "status": "approved",
+      "evidence": "Director approved R03 combined six-shot preview. All six clips accepted as used in R03; isolated ADR only used as sound. Literal 8cm physical scale not proven, earlier size limitation retained as a lesson."
     },
     "assembly": {
-      "status": "in_progress",
-      "evidence": "R03 58.083333s MP4 H264 360×640/24 fps AAC stereo 48 kHz, fully decoded. R02 picture sources and frame timeline unchanged; two subtitle strings retimed and changed. Fresh standalone ADR fitted to target source windows; prior R02 score gain envelope and scene/master gains preserved. Pre-encode PCM sample comparison: differences only 14.477–18.276s and 21.056–23.925s; all others exact. Mix mean -19.7 dBFS, peak -1.0 dBFS.",
-      "note": "R03 director alternate wording applied; verify spoken words, voice and visible mouth timing with director."
+      "status": "approved",
+      "evidence": "Director approved R03 58.083333s combined timeline, 360p source. Final 720×1280 24 fps delivery upscale (Lanczos and gentle sharpening with native-resolution subtitle redraw), same cut timeline, 58.083333s H264 and AAC stereo 48 kHz. Exact AAC stream copied from approved R03 and SHA-256 equal 445a44ae8214358a8ead560abc07063e80a87d6313ac90dfb8ab264c6017adad. Full decode and sampled caption verified. Not native 720p generation; no additional credits."
     },
     "delivery": {
-      "status": "in_progress",
-      "evidence": "R03 private 58-second combined preview sent; await director listening review; no final quality escalation or publication.",
-      "note": "R02 superseded by R03; no more repeated retakes unless explicitly requested."
+      "status": "approved",
+      "evidence": "Final 720p delivery sent privately to director. Public sample separate: awaiting explicit public-media sharing approval. No public media uploaded."
     }
   },
   "assets": [
@@ -188,7 +195,7 @@
       "id": "C01",
       "seconds": 10,
       "mode": "Ingredients",
-      "status": "generated",
+      "status": "accepted",
       "references": [
         "@Protagonist",
         "@Rosa",
@@ -231,13 +238,13 @@
           "description": "reaction and readable ending state"
         }
       ],
-      "evidence": "P01 original MP4 inspected: 360×640 H264 24fps video 10.000s, AAC stereo 48 kHz audio 10.026667s. Four ingredients confirmed in actual history. Twenty sampled half-second frames: ivory Balochi outfit, same room anchors, closed laptop throughout, phone lifts in right hand by ~1.5–2s and held; gentle camera push-in, limited fictional profile becomes more visible near left edge, no frontal gaze. Neutral Rosa stays beside phone and appears animated for response, but too large relative to phone short width; detached glowing violet ring above head (wrong, should be subtle rim light along blossom contour). No blush observed. Audio above -35dB windows approx 1.13–1.37, 2.94–3.42, 4.02–5.45, 6.18–7.29, 7.56–8.32s; mean −18.2 dB and peak near 0 dB. Speech content, voice assignments, exact pronunciation, lip sync, music/extra audio not independently listened/transcribed; director listening review pending. Displayed quote 10 credits, actual debit unverified. No production acceptance. Director explicitly approved voices and dialogue and requested visual-only changes (size smaller, no ring above head); no independent audio/lip-sync verification. Keep original approved audio. P02 native edit 360×640 24fps 10s: visual comparison of 20 half-second frames confirms ring absent, character body apparent scale essentially unchanged, same scene/framing and broadly same sampled mouth animation. Native audio differs (hash); remuxed original P01 AAC without re-encoding and hash verified. Exact phoneme-level sync not independently verified. P02 delivered; partial; no escalation. P03 360×640/24fps 10s edit requested 45% of current width and height, 13–14% frame width at start. In 20 half-second frames apparent body width essentially unchanged; unwanted pink cheeks and pronounced brows appear about 2.5s onward. Ring remains absent. P03 rejected internally as poorer than P02; preserve P02 exact original audio, no further retakes without authorization. P02 exact original-audio candidate selected for combined draft per director batch authorization; approximate subtitle timing."
+      "evidence": "P01 original MP4 inspected: 360×640 H264 24fps video 10.000s, AAC stereo 48 kHz audio 10.026667s. Four ingredients confirmed in actual history. Twenty sampled half-second frames: ivory Balochi outfit, same room anchors, closed laptop throughout, phone lifts in right hand by ~1.5–2s and held; gentle camera push-in, limited fictional profile becomes more visible near left edge, no frontal gaze. Neutral Rosa stays beside phone and appears animated for response, but too large relative to phone short width; detached glowing violet ring above head (wrong, should be subtle rim light along blossom contour). No blush observed. Audio above -35dB windows approx 1.13–1.37, 2.94–3.42, 4.02–5.45, 6.18–7.29, 7.56–8.32s; mean −18.2 dB and peak near 0 dB. Speech content, voice assignments, exact pronunciation, lip sync, music/extra audio not independently listened/transcribed; director listening review pending. Displayed quote 10 credits, actual debit unverified. No production acceptance. Director explicitly approved voices and dialogue and requested visual-only changes (size smaller, no ring above head); no independent audio/lip-sync verification. Keep original approved audio. P02 native edit 360×640 24fps 10s: visual comparison of 20 half-second frames confirms ring absent, character body apparent scale essentially unchanged, same scene/framing and broadly same sampled mouth animation. Native audio differs (hash); remuxed original P01 AAC without re-encoding and hash verified. Exact phoneme-level sync not independently verified. P02 delivered; partial; no escalation. P03 360×640/24fps 10s edit requested 45% of current width and height, 13–14% frame width at start. In 20 half-second frames apparent body width essentially unchanged; unwanted pink cheeks and pronounced brows appear about 2.5s onward. Ring remains absent. P03 rejected internally as poorer than P02; preserve P02 exact original audio, no further retakes without authorization. P02 exact original-audio candidate selected for combined draft per director batch authorization; approximate subtitle timing. Director approved combined R03 after review of revised dialogue on 2026-12-26 Tehran time; acceptance applies to this edited 360p source and creative composition, not independent proof of exact phoneme sync or scale."
     },
     {
       "id": "C02",
       "seconds": 10,
       "mode": "Ingredients",
-      "status": "generated",
+      "status": "accepted",
       "references": [
         "@Protagonist",
         "@Rosa",
@@ -279,13 +286,13 @@
           "description": "reaction and readable ending state"
         }
       ],
-      "evidence": "Native original 360×640 H264 24fps 10.000s; AAC stereo 48 kHz 10.026667s. Twenty sampled half-second frames. Home anchors, open gray laptop, abstract chart, ivory Balochi wardrobe, gesture and neutral Rosa visible, no detached ring. Rosa too large and partly clipped at right edge near close view. Broad speaker animation approximately as prompted; ongoing background signal prevents exact dialogue timing inference. Exact Persian content, voice assignments, background audio, mouth synchronization not independently transcribed/listened. Quote 10 credits; actual debit unverified. Not director-accepted. Director flagged pronunciation چَشم vs چِشم. Native audio-only prompt edit generated a 10s candidate; actual waveform lag approximately 0.04267 seconds; original visuals kept and only female reply interval 5.06–8.85s patched from aligned edited audio. Correction audibly unverified, pending director listening. R02 director listening confirmed the چَشم error persists; attempted patch did not resolve it. R03 director-approved alternate sentence freshly generated using Rosa native character and saved voice, 6s 360p; speech-like window 0.65–4.12s. Extracted 0.58–4.20s, pitch-preserving 1.043x duration fit to 5.23–8.70s source timeline; only female dialogue region 5.06–8.86s replaced with tapered edges and sampled quiet scene ambience. Exact content/voice/sync require listening."
+      "evidence": "Native original 360×640 H264 24fps 10.000s; AAC stereo 48 kHz 10.026667s. Twenty sampled half-second frames. Home anchors, open gray laptop, abstract chart, ivory Balochi wardrobe, gesture and neutral Rosa visible, no detached ring. Rosa too large and partly clipped at right edge near close view. Broad speaker animation approximately as prompted; ongoing background signal prevents exact dialogue timing inference. Exact Persian content, voice assignments, background audio, mouth synchronization not independently transcribed/listened. Quote 10 credits; actual debit unverified. Not director-accepted. Director flagged pronunciation چَشم vs چِشم. Native audio-only prompt edit generated a 10s candidate; actual waveform lag approximately 0.04267 seconds; original visuals kept and only female reply interval 5.06–8.85s patched from aligned edited audio. Correction audibly unverified, pending director listening. R02 director listening confirmed the چَشم error persists; attempted patch did not resolve it. R03 director-approved alternate sentence freshly generated using Rosa native character and saved voice, 6s 360p; speech-like window 0.65–4.12s. Extracted 0.58–4.20s, pitch-preserving 1.043x duration fit to 5.23–8.70s source timeline; only female dialogue region 5.06–8.86s replaced with tapered edges and sampled quiet scene ambience. Exact content/voice/sync require listening. Director approved combined R03 after review of revised dialogue on 2026-12-26 Tehran time; acceptance applies to this edited 360p source and creative composition, not independent proof of exact phoneme sync or scale."
     },
     {
       "id": "C03",
       "seconds": 10,
       "mode": "Ingredients",
-      "status": "generated",
+      "status": "accepted",
       "references": [
         "@Protagonist",
         "@Rosa",
@@ -327,13 +334,13 @@
           "description": "reaction and readable ending state"
         }
       ],
-      "evidence": "Native original 360×640 H264 24fps 10.000s; AAC stereo 48 kHz 10.026667s. Twenty sampled half-second frames. Cafe palm-window, same gray laptop/phone/mug, abstract connections diagram, same wardrobe and neutral Rosa. No detached ring. Rosa smaller than prior close shots but larger than 8 cm target. Hand approaches touchpad by end. Signal near 2.42–4.63s and 5.20–7.13s. Exact Persian content, voice assignments, background audio, mouth synchronization not independently transcribed/listened. Quote 10 credits; actual debit unverified. Not director-accepted. Director flagged pronunciation of Drive in male question. Native audio-only prompt edit generated a 10s candidate; actual waveform lag approximately 0.04267 seconds; original visuals kept and only male question 2.21–4.92s patched from aligned edited audio; approved female reply preserved. Correction audibly unverified, pending director listening. R02 director listening confirmed the Drive pronunciation error persists; attempted patch did not resolve it. R03 director-approved alternate question freshly generated using male native character and saved voice, 6s 360p; speech-like window 0.83–3.43s. Extracted 0.75–3.51s, pitch-preserving 1.034x duration fit to 2.27–4.94s source timeline; only male dialogue region 2.18–5.05s patched with tapered edges and quiet scene ambience. Exact content/voice/sync require listening."
+      "evidence": "Native original 360×640 H264 24fps 10.000s; AAC stereo 48 kHz 10.026667s. Twenty sampled half-second frames. Cafe palm-window, same gray laptop/phone/mug, abstract connections diagram, same wardrobe and neutral Rosa. No detached ring. Rosa smaller than prior close shots but larger than 8 cm target. Hand approaches touchpad by end. Signal near 2.42–4.63s and 5.20–7.13s. Exact Persian content, voice assignments, background audio, mouth synchronization not independently transcribed/listened. Quote 10 credits; actual debit unverified. Not director-accepted. Director flagged pronunciation of Drive in male question. Native audio-only prompt edit generated a 10s candidate; actual waveform lag approximately 0.04267 seconds; original visuals kept and only male question 2.21–4.92s patched from aligned edited audio; approved female reply preserved. Correction audibly unverified, pending director listening. R02 director listening confirmed the Drive pronunciation error persists; attempted patch did not resolve it. R03 director-approved alternate question freshly generated using male native character and saved voice, 6s 360p; speech-like window 0.83–3.43s. Extracted 0.75–3.51s, pitch-preserving 1.034x duration fit to 2.27–4.94s source timeline; only male dialogue region 2.18–5.05s patched with tapered edges and quiet scene ambience. Exact content/voice/sync require listening. Director approved combined R03 after review of revised dialogue on 2026-12-26 Tehran time; acceptance applies to this edited 360p source and creative composition, not independent proof of exact phoneme sync or scale."
     },
     {
       "id": "C04",
       "seconds": 10,
       "mode": "Ingredients",
-      "status": "generated",
+      "status": "accepted",
       "references": [
         "@Protagonist",
         "@Rosa",
@@ -375,13 +382,13 @@
           "description": "reaction and readable ending state"
         }
       ],
-      "evidence": "Native original 360×640 H264 24fps 10.000s; AAC stereo 48 kHz 10.026667s. Twenty sampled half-second frames. Cafe repeated with palm, mug and same laptop, abstract colorful video-editing panels. No detached ring or blush; Rosa still too large. End C03 and opening C04 have similar subject locations but noticeable camera jump and hand-state change, not exact match cut. Signal spans roughly 1.31–5.09s and 5.60–7.53s. Exact Persian content, voice assignments, background audio, mouth synchronization not independently transcribed/listened. Quote 10 credits; actual debit unverified. Not director-accepted."
+      "evidence": "Native original 360×640 H264 24fps 10.000s; AAC stereo 48 kHz 10.026667s. Twenty sampled half-second frames. Cafe repeated with palm, mug and same laptop, abstract colorful video-editing panels. No detached ring or blush; Rosa still too large. End C03 and opening C04 have similar subject locations but noticeable camera jump and hand-state change, not exact match cut. Signal spans roughly 1.31–5.09s and 5.60–7.53s. Exact Persian content, voice assignments, background audio, mouth synchronization not independently transcribed/listened. Quote 10 credits; actual debit unverified. Not director-accepted. Director approved combined R03 after review of revised dialogue on 2026-12-26 Tehran time; acceptance applies to this edited 360p source and creative composition, not independent proof of exact phoneme sync or scale."
     },
     {
       "id": "C05",
       "seconds": 10,
       "mode": "Ingredients",
-      "status": "generated",
+      "status": "accepted",
       "references": [
         "@Protagonist",
         "@Rosa",
@@ -423,13 +430,13 @@
           "description": "reaction and readable ending state"
         }
       ],
-      "evidence": "Native original 360×640 H264 24fps 10.000s; AAC stereo 48 kHz 10.026667s. Twenty sampled half-second frames. Cafe, green check on held phone, same garment, relief gesture and phone lowers at end. No ring/blush; Rosa comparatively smaller in opening then seems larger. Reverse camera side relative to C04 and more revealing fictional side profile. Signal near 2.24–3.98 and 5.14–8.20s. Exact Persian content, voice assignments, background audio, mouth synchronization not independently transcribed/listened. Quote 10 credits; actual debit unverified. Not director-accepted."
+      "evidence": "Native original 360×640 H264 24fps 10.000s; AAC stereo 48 kHz 10.026667s. Twenty sampled half-second frames. Cafe, green check on held phone, same garment, relief gesture and phone lowers at end. No ring/blush; Rosa comparatively smaller in opening then seems larger. Reverse camera side relative to C04 and more revealing fictional side profile. Signal near 2.24–3.98 and 5.14–8.20s. Exact Persian content, voice assignments, background audio, mouth synchronization not independently transcribed/listened. Quote 10 credits; actual debit unverified. Not director-accepted. Director approved combined R03 after review of revised dialogue on 2026-12-26 Tehran time; acceptance applies to this edited 360p source and creative composition, not independent proof of exact phoneme sync or scale."
     },
     {
       "id": "C06",
       "seconds": 10,
       "mode": "Ingredients",
-      "status": "generated",
+      "status": "accepted",
       "references": [
         "@Protagonist",
         "@Rosa",
@@ -472,7 +479,7 @@
           "description": "blush after compliment, affectionate reaction and fade planned in post"
         }
       ],
-      "evidence": "Native original 360×640 H264 24fps 10.000s; AAC stereo 48 kHz 10.026667s. Twenty sampled half-second frames. Lipar-inspired paved waterfront, railing, palm, sea at blue hour; protagonist walks behind railing with phone and ivory outfit. Rosa oversized and floats at railing/water edge, no ring. White cheeks until approximately 5.0s then clear pink glow, smile and continuing walk. Signal near 1.40–5.16 and 5.55–7.92s, approximate compliment/reply windows. Exact Persian content, voice assignments, background audio, mouth synchronization not independently transcribed/listened. Quote 10 credits; actual debit unverified. Not director-accepted."
+      "evidence": "Native original 360×640 H264 24fps 10.000s; AAC stereo 48 kHz 10.026667s. Twenty sampled half-second frames. Lipar-inspired paved waterfront, railing, palm, sea at blue hour; protagonist walks behind railing with phone and ivory outfit. Rosa oversized and floats at railing/water edge, no ring. White cheeks until approximately 5.0s then clear pink glow, smile and continuing walk. Signal near 1.40–5.16 and 5.55–7.92s, approximate compliment/reply windows. Exact Persian content, voice assignments, background audio, mouth synchronization not independently transcribed/listened. Quote 10 credits; actual debit unverified. Not director-accepted. Director approved combined R03 after review of revised dialogue on 2026-12-26 Tehran time; acceptance applies to this edited 360p source and creative composition, not independent proof of exact phoneme sync or scale."
     }
   ],
   "director_decisions": "director-decisions.md",

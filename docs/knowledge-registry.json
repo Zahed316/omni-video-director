@@ -580,17 +580,33 @@
       "id": "flow-standalone-alternate-adr-local-insertion",
       "kind": "workflow",
       "owner": "ovd-voice-lab",
-      "status": "tested",
-      "eligible_scope": null,
+      "status": "verified",
+      "eligible_scope": "Director-approved alternate script recorded with same saved native Character, fitted locally to original picture; preserve audio outside target utterances, use only after listening acceptance. Not proof of general phonetic correction or exact lip-sync.",
       "source": "examples/a-day-with-rosa/batch-review-R03.md",
       "checked_on": "2026-12-25",
       "test": {
         "procedure": "After failed pronunciation edit and director authorized script change, generate one 6s 360p isolated stand-alone voice audition per utterance with its native Character. Measure non-silent interval, pitch-preserving time fit, roomtone and crossfade locally; preserve source images, prior score envelope and untouched utterances; revise caption and compare PCM.",
         "expected": "Two alternate lines replace only requested utterances, with consistent voice and suitable sync; full decode, no other changes.",
-        "actual": "Two six-second original recordings from native saved characters, audio timed at 1.043x and 1.034x. Full 58.083s draft decoded; PCM differs only in two intended windows, R02 timeline preserved. Exact spoken words, voice and sync still require director listening.",
-        "result": "partial"
+        "actual": "Two six-second original recordings from native saved characters, audio timed at 1.043x and 1.034x. Full 58.083s draft decoded; PCM differs only in two intended windows, R02 timeline preserved. Exact spoken words, voice and sync still require director listening. Director listened to R03 and accepted it; technical comparison confirms unchanged audio outside edited windows.",
+        "result": "pass"
       },
       "limitations": "Technical isolation and different waveform do not prove linguistic correctness. Changing words while retaining picture may affect lip-sync. No repeat paid generation without director decision."
+    },
+    {
+      "id": "approved-preview-upscale-audio-bit-copy",
+      "kind": "workflow",
+      "owner": "flow-orchestrator",
+      "status": "verified",
+      "eligible_scope": "720p delivery upscale from accepted 360p visual sources, exact approved audio stream preserved; do not claim new native image detail.",
+      "source": "examples/a-day-with-rosa/batch-review-R03.md",
+      "checked_on": "2026-12-26",
+      "test": {
+        "procedure": "After director acceptance, reconstruct approved cut timeline using all original shots, Lanczos scale 720×1280 + gentle sharpen, redraw RTL subtitle at target resolution, mux AAC from accepted R03 with stream copy; compare hash and full decode.",
+        "expected": "Same timing, accepted audio stream bit-identical, readable 720p delivery without additional generation.",
+        "actual": "58.083333s H264 720×1280 24fps AAC stereo. Audio stream SHA-256 exactly matched R03, full decode and caption sample verified, zero additional Flow generation.",
+        "result": "pass"
+      },
+      "limitations": "Upscale does not recreate missing native 720p detail; no new provider render. User accepted 360p source, not a separate native visual version."
     }
   ]
 }
