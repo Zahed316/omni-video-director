@@ -2,7 +2,7 @@
   "schema_version": 1,
   "title": "A Day with Rosa",
   "status": "planning",
-  "revision": 9,
+  "revision": 10,
   "profile": {
     "surface": "Google Flow",
     "model": "Omni 1.2 Flash",
@@ -40,7 +40,7 @@
     "assets": {
       "status": "pending",
       "evidence": null,
-      "note": "Director approved v4 neutral front and actual approx. 20% eye spacing; independent v5 turn draft generated, identity retained but less than intended three-quarter angle. Alternate view and praise reference, other assets and voice pending."
+      "note": "Director approved v4 neutral front. v6 Shot Explorer side/oblique candidate generated, saved and inspected, clearly stronger depth than v5; alternate approval pending, praise still and other assets/voice pending."
     },
     "storyboard": {
       "status": "pending",
@@ -138,10 +138,9 @@
       "id": "@RosaTurn",
       "role": "neutral alternate view",
       "status": "generated",
-      "version": "v5-neutral-turn-draft",
-      "description": "Same approved v4 identity at a slight to moderate left turn, white cheeks; intended 35–45° three-quarter but actual visible turn is too slight, not yet approved.",
-      "evidence": "Generated as a separate Nano Banana 3 still with v4 as sole reference; direct inspection confirms close identity and neutral state but insufficient turn/depth. Await director decision.",
-      "image_credit_cost_displayed": 0
+      "version": "v6-shot-explorer-side",
+      "description": "Candidate neutral oblique/side view from approved v4; stronger visibly volumetric turn with both eyes still visible, glossy white lobed body, faint violet halo, unblushed cheeks, small faint mouth. Landscape 1344×756.",
+      "evidence": "Shot Explorer Pro selected; UI states legacy Nano Banana Pro requests map to Nano Banana 3. Selected v4, clicked Perspective > side once, observed output and Saved to gallery, downloaded original 1344×756 JPEG. Greater side depth than v5; exact angle not verified; visually approved by director still pending. v5 retained as history."
     }
   ],
   "clips": [

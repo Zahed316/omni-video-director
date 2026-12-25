@@ -1,6 +1,6 @@
 # Production report — A Day with Rosa
 
-**Current status:** creative design and video production profile verified; written storyboard and video prompt package prepared. No clip has been rendered. Historical sphere images v2/v3 were generated and reviewed; the director has changed the form to Dot-like Blossie. Neutral frontal v4 approved by director; v5 alternate turn generated, review pending.
+**Current status:** creative design and video production profile verified; written storyboard and video prompt package prepared. No clip has been rendered. Historical sphere images v2/v3 were generated and reviewed; the director has changed the form to Dot-like Blossie. Neutral frontal v4 approved by director; v6 Shot Explorer side/oblique candidate generated, review pending.
 
 ## Approved creative result
 - 60 seconds, 9:16, six ten-second clips; home → cafe → evening walk.
@@ -15,16 +15,16 @@
 |---|---|
 | Detailed brief | Approved |
 | Profile | Verified: Omni 1.2 Flash, Ingredients, 9:16, 720p, 10s, x1; 30 credits per clip |
-| Assets | v4 neutral front approved; v5 turn draft needs review; praise state pending |
+| Assets | v4 neutral front approved; v6 side candidate ready for director review; praise state pending |
 | Boards | Written drafts refreshed with approved v4; visual boards still pending |
 | Pilot / clips | No video generated |
 | Assembly / public release | Pending |
 
 ## Costs and provenance
-Five successful reference still generations/edits in Google Flow via Nano Banana 3, at 1K. Each displayed 0 Flow credits. Actual monetary debit and remaining image quota were not independently verified. Video generation has not started. The displayed quote for one 10-second clip is 30 credits; six first attempts would be 180 credits before retakes. The voice picker is available; actual speaker assignment and Persian pronunciation remain untested. No private login details, personal images or sensitive project account identifiers are retained in this public sample.
+Five successful standard-composer reference still generations/edits (plus one separate Shot Explorer output) in Google Flow via Nano Banana 3, at 1K. Each displayed 0 Flow credits. Actual monetary debit and remaining image quota were not independently verified. Video generation has not started. The displayed quote for one 10-second clip is 30 credits; six first attempts would be 180 credits before retakes. The voice picker is available; actual speaker assignment and Persian pronunciation remain untested. No private login details, personal images or sensitive project account identifiers are retained in this public sample.
 
 ## Next
-Review v5 turn draft (insufficient side depth) and decide whether to test stronger camera turn; then separate praise and reusable character setup, then ask which selected reference/scene direction to refine or create. Build approved storyboard stills in small batches, test one authorized pilot after checking displayed credit cost, review voice/identity/continuity, and only then produce remaining clips. User may independently revisit a character or story branch without restarting every dimension.
+Review v6 Shot Explorer side candidate; then separate praise and reusable character setup, then ask which selected reference/scene direction to refine or create. Build approved storyboard stills in small batches, test one authorized pilot after checking displayed credit cost, review voice/identity/continuity, and only then produce remaining clips. User may independently revisit a character or story branch without restarting every dimension.
 
 ## Independent director's review — proposals (not approved changes)
 - On a small vertical phone display an 8 cm mascot may become too small to read. In the first board/pilot, review facial expression, device context and subtitle safe area at phone size; preserve the approved physical scale through composition rather than enlargement.
@@ -41,3 +41,6 @@ Nano Banana 3 produced one 1024×1024 neutral front image; uploaded reference wa
 
 ## Director approval and v5 angle review
 v4 front approved, including the actual ~20% eye spacing over the original 32% target. v5 alternate generated as separate image with v4 ingredient, 1K, one output and displayed zero credits; similar identity, neutral cheeks, but less rotation than requested. Recorded as partial, not director-approved. Written shot/board character descriptions now match v4; no video rendered.
+
+## Shot Explorer validation
+One Pro / side test on approved v4: output v6 displayed stronger side depth and foreshortening, preserved recognizable glossy white mascot, simple eyes, neutral cheeks and halo. It is not a measured 90° profile or editable mesh. Original 1344×756 saved to gallery and downloaded; no video run. Official image credit price 0, generic tool warning but no tool-specific numeric quote; actual individual debit unverified. Technical validation limited to one alternate still; director approval pending. Registry now promotes Shot Explorer only for this scoped use.

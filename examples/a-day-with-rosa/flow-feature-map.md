@@ -6,7 +6,7 @@ Observed in the project's web UI 2026-12-25. Availability, model versions and cr
 |---|---|---|
 | Characters | Reusable character description, neutral front and 3/4 reference images, named voice. Keep praise blush separate; first make and review both neutral views. | New Character form inspected; no character generated yet. |
 | Character X-Ray | Targeted optional critique and prompt refinement; compare suggestions with director-approved traits. | Template opened; private copy visible in My Tools; not run. Older model banner and potential credit warning observed. |
-| Shot Explorer | Explore alternate views and camera angles for an approved scene. | Template listed; not tested. |
+| Shot Explorer | Explore preset alternative camera angles from approved reference, save useful results to gallery. | Verified scoped test: Pro > Perspective > side on v4; stronger oblique v6, identity retained, saved and downloaded. Exact angle and other presets untested. |
 | Scene Explorer | Establish consistent locations and related environment views. | Listed; not tested. |
 | Storyboard Studio / Story Sketch | Visualize written boards after identity and scene references approved. Do not let auto-generated suggestions replace exact approved dialogue or story. | Listed; not tested. |
 | Grid Architect | Extract individual frames from a review storyboard grid. | Listed; not tested. |
@@ -30,3 +30,6 @@ Observed sample check: 9 confirmed, 2 optional, no missing essentials, manual qu
 - Video editing and Scenebuilder: https://support.google.com/flow/answer/16935718
 
 Tools create queries have separate quota; UI stated creation currently costs no credits. Generating media through Tools or Agent may spend credits: inspect each actual operation and obtain approval first.
+
+### Reproducible Shot Explorer test
+Open template, select an approved neutral reference, choose Pro, inspect model mapping and credit warning, then run one approved Perspective > side test. Compare to the original before saving; both eyes and shape should remain plausible under turn; no automatic use as master. The UI offers presets overhead/side/back, pan and zoom, not an exact-degree slider. This run returned a landscape 1344×756 still. It demonstrated alternate-view exploration but not 3D geometry or arbitrary angles. See Google image pricing: https://support.google.com/flow/answer/16729550.

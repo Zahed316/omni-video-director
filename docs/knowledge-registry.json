@@ -75,12 +75,17 @@
       "id": "flow-shot-explorer",
       "kind": "tool",
       "owner": "flow-production",
-      "status": "observed",
-      "eligible_scope": null,
+      "status": "verified",
+      "eligible_scope": "Generate one alternate oblique/side still from an approved character reference using Pro preset and save it to gallery, subject to current approval and visual review; not a precise camera-angle or 3D reconstruction tool.",
       "source": "examples/a-day-with-rosa/flow-feature-map.md",
       "checked_on": "2026-12-25",
-      "test": null,
-      "limitations": "Listed in UI. Not executed or evaluated; test only when useful."
+      "test": {
+        "procedure": "Flow Tools > Shot Explorer; select Pro and approved neutral front image; inspect banner/cost guidance; click Perspective > side once, compare original and result, save to gallery, open and download original.",
+        "expected": "Distinct stronger oblique view, retained core identity and neutral cheeks, saved visible result.",
+        "actual": "v6 visibly stronger side depth and perspective than v5, recognizable white lobed mascot, dark eyes and neutral cheeks, subtle halo; saved-to-gallery confirmation and original 1344×756 JPEG downloaded.",
+        "result": "pass"
+      },
+      "limitations": "Legacy Pro requests mapped by UI to Nano Banana 3. Official Flow image generations currently 0 credits, no tool-specific numeric quote, generic warning; actual individual debit unverified. Only side preset tested once, exact angle not measured, faint mouth slightly more visible; not visual approval or 3D mesh/animation evidence."
     },
     {
       "id": "flow-scene-explorer",
@@ -225,10 +230,10 @@
       "test": {
         "procedure": "Approve a neutral front reference, use it as sole ingredient to generate a separate neutral 35–45 degree turn still, visually compare identity and depth.",
         "expected": "Same recognizable mascot with full three-quarter foreshortening, neutral cheeks.",
-        "actual": "v5 preserves recognizable form/face, white cheeks and halo; rotation and visible side depth weaker than requested.",
+        "actual": "v5 preserves recognizable form/face, white cheeks and halo; rotation and visible side depth weaker than requested. Follow-up Shot Explorer v6 has substantially stronger side depth; retained white cheeks and stable features, but user visual approval and native Character binding still pending.",
         "result": "partial"
       },
-      "limitations": "One static alternate still; actual character binding, strong alternate angle and animated rotation remain untested. Do not mark complete or generalize. Consider a targeted subsequent test if needed."
+      "limitations": "Two methods compared; first v5 under-rotated, second v6 suitable candidate, director approval and reusable Character binding/animated rotation untested. Do not equate still examples with video continuity."
     },
     {
       "id": "reference-quantitative-proportions",
