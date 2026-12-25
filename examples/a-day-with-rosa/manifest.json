@@ -2,20 +2,21 @@
   "schema_version": 1,
   "title": "A Day with Rosa",
   "status": "planning",
-  "revision": 4,
+  "revision": 5,
   "profile": {
     "surface": "Google Flow",
-    "model": "Omni Flash 1.2",
+    "model": "Omni 1.2 Flash",
     "aspect_ratio": "9:16",
     "total_seconds": 60,
-    "resolution": "unconfirmed",
-    "capabilities_verified": false,
+    "resolution": "720p",
+    "capabilities_verified": true,
     "duration_limits": {
       "min": 3,
-      "max": 10
+      "max": 15
     },
-    "credit_quote": null,
-    "mode_policy": "Ingredients for all six provisional clips to retain voice references; C03→C04 is an intentional match cut, no exact pixel-match promise; actual mode, voice support, resolution and displayed price still need validation."
+    "credit_quote": 30,
+    "mode_policy": "Ingredients selected; 9:16, 720p, 10s, x1 verified in current UI. Voice picker is present; simultaneous reference capacity, speaker assignment and actual Persian speech remain untested. C03→C04 intentional match cut. Recheck before rendering.",
+    "credit_quote_basis": "30 Flow credits per one 10s vertical 720p Ingredients output; 180 credits for six first attempts, excluding retakes. Observed in UI 2026-12-25; actual charges unverified; recheck before every render."
   },
   "constraints": {
     "language": "fa",
@@ -33,8 +34,8 @@
       "evidence": "User confirmed detailed 11-dimension brief on 2026-12-25; corrected Persian pronunciation رُزا."
     },
     "profile": {
-      "status": "pending",
-      "evidence": null
+      "status": "approved",
+      "evidence": "Current Flow UI confirmed Omni 1.2 Flash, Ingredients, 9:16, 720p, x1, 10s, selectable maximum 15s, displayed quote 30 credits and voice picker. This validates the production profile, not generation permission or speech quality."
     },
     "assets": {
       "status": "pending",
